@@ -1,0 +1,13 @@
+{
+  "kind": "repository-configuration-recovery",
+  "mode": "auto",
+  "planId": "sha256:13b9c90b9be29aa28543b5bea37e762dd7cab58a5ca8a69bf87f20b5e8e689a9",
+  "repositoryIdentity": "sha256:973ca16216613e3d3cfa2ec57d7066cc44bf773d9c6bcb5a2315e07e058f7c99",
+  "schemaVersion": 1,
+  "sourceDigest": "sha256:7f0193fe1541b8f36077c7b05477c6215c9724a9ce65c2e4eaf478fc6abdc7d8",
+  "state": {
+    "branch": "state",
+    "commit": null,
+    "sourceCommit": null
+  }
+}
