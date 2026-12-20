@@ -139,6 +139,14 @@ ledger:
   enabled: true
   branch: state
   remote: origin
+  behind: warn
+  enforcement: shadow
+  maxRetries: 4
+  pinTransport: branches
+  publication: warn
+  retentionDays: 2555
+  signing: off
+  trustTier: T0
 
 templatesRoot: singularity/templates
 
@@ -655,18 +663,6 @@ workTypes:
           generation.producer: SFlow runs the quick fix's checks itself and records what they found.
           approval.mode: The low-risk rule approves a small change whose checks pass; anything else goes to a person.
           repositoryTests: It runs the checks named in its quality commands, which a repository replaces or extends with its own test command.
-
-  careful-change:
-    label: Careful change
-    description: Careful change, run as one step (user-defined agent).
-    phases: [careful-change]
-    omits:
-      - responsibility: scope
-        reason: Careful change is a user-defined agent run as one step; it defines no requirement clauses.
-        authority: engineering-reviewers
-      - responsibility: plan
-        reason: Careful change plans and makes the change itself, in its one step, from its own instructions.
-        authority: engineering-reviewers
 
   test-run:
     label: Test run
