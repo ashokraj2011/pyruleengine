@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-interval-baseline",
+  "intervalId": "INT-implementation-G1-001",
+  "workId": "conert-pyhton",
+  "workType": "spec-driven-standard",
+  "railId": "spec-driven-standard",
+  "phaseId": "implementation",
+  "generation": 1,
+  "branch": "conert-pyhton",
+  "sourceBaseCommit": "66eb7151a21ab24209e8bc4fa4802cfd8ffd1e4c",
+  "configurationSha256": "7d5e9f202128ae31f2c33702a860d87d81a17b0649dfe8db7fdb0d54fcc43222",
+  "sourceSha256": "b30b02a126b79230ff5ec4893ade55b6f432ec310a3daae05754884d1c8985fa",
+  "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+  "workflowSubjectRevision": "sha256:b02072d5823667b1ce5dd5d20d2da99fc6e51ff3cf78b8a547e19b0c0f068a4e",
+  "protectedPaths": [
+    ".github/agents",
+    ".github/skills",
+    "plugin/agents",
+    "plugin/skills",
+    "singularity/agent-mappings.yml",
+    "singularity/agents",
+    "singularity/agents.lock.yml",
+    "singularity/impact.yml",
+    "singularity/prompts",
+    "singularity/templates",
+    "singularity/workflow.yml"
+  ],
+  "requiredChecks": [],
+  "requiredChecksSha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "policySha256": "sha256:b61c8f5c3ba68876cc97ca5c5210a98f7db4c7fee8f26b42d8af6d1b020cfc80",
+  "escalationLadderSha256": null,
+  "reconciliationPolicy": {
+    "changedPathLimit": 5,
+    "escalationTarget": null,
+    "localProvidersOnly": true
+  },
+  "baselineSha256": "c9fabf4a6b45e00ad9a549a6e4358a4bde7d8cff4c292ee9b19372d983519a6f",
+  "createdAt": "2026-12-20T22:23:34.681Z",
+  "path": "context/work-intervals/implementation-gen1-baseline.json",
+  "status": "open"
+}
