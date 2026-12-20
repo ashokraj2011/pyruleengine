@@ -3235,6 +3235,14 @@
       "event": "decision_settled",
       "phase": "implementation",
       "detail": "STL-002 (plan-accounting) settled by SFlow: Listed tests/__pycache__/test_rule_evaluator.cpython-312-pytest-9.0.3.pyc in the plan as a supporting test file: it sits in the test folder tests/__pycache__ and is no test itself, so it supports the tests. Evidence: tests/__pycache__/test_rule_evaluator.cpython-312-pytest-9.0.3.pyc is inside tests/__pycache__, a test folder (tests/__pycache__); it declares no test of its own (tests/__pycache__/test_rule_evaluator.cpython-312-pytest-9.0.3.pyc)"
+    },
+    {
+      "at": "2026-12-20T22:27:24.664Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "departure_recorded",
+      "phase": "implementation",
+      "detail": "DEP-001 (supporting): pyproject.toml changed as a supporting change (build-configuration). Python package metadata and declared FastAPI and test dependencies are required to build and test the converted rule engine."
     }
   ],
   "measurement": {
@@ -4500,6 +4508,147 @@
         },
         "createdAt": "2026-12-20T22:26:27.651Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "02bca119-acbd-4d2a-9952-f4d06971c598",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "conert-pyhton",
+          "branch": "conert-pyhton"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "departure",
+          "reviewPacketSha256": null,
+          "departures": [
+            "DEP-001"
+          ]
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-20T22:27:24.735Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "02bca119-acbd-4d2a-9952-f4d06971c598",
+        "eventType": "decision-made",
+        "capabilityId": "pythonr-ruleegine",
+        "subject": {
+          "aliases": [
+            "conert-pyhton"
+          ],
+          "branch": "conert-pyhton",
+          "canonicalBranch": "conert-pyhton",
+          "createdAt": "2026-12-20T22:15:03.975Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "convert tp puthon",
+          "updatedAt": "2026-12-20T22:27:24.664Z",
+          "workId": "conert-pyhton",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a552850007ea4ca8dbbcf0cb430c48db429992437535445a4098d16ac8bc28e1",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "7d5e9f202128ae31f2c33702a860d87d81a17b0649dfe8db7fdb0d54fcc43222",
+          "lifecycleEventId": "02bca119-acbd-4d2a-9952-f4d06971c598",
+          "lifecyclePayload": {
+            "decision": "departure",
+            "reviewPacketSha256": null,
+            "departures": [
+              "DEP-001"
+            ]
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "02bca119-acbd-4d2a-9952-f4d06971c598",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "conert-pyhton",
+              "branch": "conert-pyhton"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "departure",
+              "reviewPacketSha256": null,
+              "departures": [
+                "DEP-001"
+              ]
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-20T22:27:24.735Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/conert-pyhton",
+            "parent": "d6453cd3b4125034435d702bfe9545460662f6b3"
+          }
+        },
+        "createdAt": "2026-12-20T22:27:24.735Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -4634,21 +4783,28 @@
       "storyIdentity": "e805dbe09de8d8b556a67aea298af9527decc330345bebaa282371e875b93193",
       "id": "WT-791af0b55b28e9323f5176168ea1337f2fec1bcc747f4130e59b377aba08c22c",
       "inputSha256": "b04a0164c70b2946fb3aa232d3379a496626add96490894bf3bd4775b6c20e9c",
-      "revision": 1,
-      "state": "author-draft",
+      "revision": 2,
+      "state": "repair-draft",
       "continuations": 0,
       "maximumContinuations": 3,
       "repairConsumed": 0,
-      "conditions": [],
+      "conditions": [
+        "e3461c4cd425359794c66f3b9f771a74ddc94a32611c46c3ef175a8da93c5643"
+      ],
       "checkpoints": [
         {
           "kind": "prepared",
           "inputSha256": "b04a0164c70b2946fb3aa232d3379a496626add96490894bf3bd4775b6c20e9c",
           "fingerprint": "4f7287b14f6f0a0d0f8d79c822715cc678fb245027e13b91015854859a92492d"
+        },
+        {
+          "kind": "validation",
+          "inputSha256": "b04a0164c70b2946fb3aa232d3379a496626add96490894bf3bd4775b6c20e9c",
+          "fingerprint": "e3461c4cd425359794c66f3b9f771a74ddc94a32611c46c3ef175a8da93c5643"
         }
       ],
       "blockedCode": null,
-      "recordSha256": "590289f79b0d620f6ed508ea0a0b3f7c98266923bb49c02c92e63a868d4042aa"
+      "recordSha256": "d8614ed8443e04d5ce6d8801c1920b3e1a2477c761aab0cbcb49f6300eaff176"
     }
   },
   "scopeRevisions": [
@@ -4825,6 +4981,44 @@
       "actor": "ashokraj2011",
       "agent": "developer",
       "at": "2026-12-20T22:26:27.589Z"
+    }
+  ],
+  "departures": [
+    {
+      "id": "DEP-001",
+      "kind": "supporting",
+      "phase": "implementation",
+      "generation": 1,
+      "paths": [
+        "pyproject.toml"
+      ],
+      "contentHashes": {
+        "pyproject.toml": "9d7f6d41334c1bf2104d522cc3938f7c08654d779139fdb0ecd76d2ee3e706a3"
+      },
+      "baseHashes": {
+        "pyproject.toml": null
+      },
+      "target": {
+        "phase": "planning",
+        "generation": 1,
+        "sha256": "257742a1e236a4c231871c5024dfd767b6b247ab91bbdcc3677f5a5d951d1fb7",
+        "path": ".sflow-state/artifacts/planning/plan.md"
+      },
+      "diff": null,
+      "clauses": [],
+      "class": "build-configuration",
+      "reason": "Python package metadata and declared FastAPI and test dependencies are required to build and test the converted rule engine.",
+      "findings": [
+        "d23a8f6a129490424edf46a94156b8abddc64246025a4a5fe0b4e077e0190ff0"
+      ],
+      "recordedBy": "agent",
+      "author": {
+        "producer": "governed-agent",
+        "actor": "ashokraj2011",
+        "agent": "developer"
+      },
+      "supersedes": null,
+      "at": "2026-12-20T22:27:24.664Z"
     }
   ]
 }
