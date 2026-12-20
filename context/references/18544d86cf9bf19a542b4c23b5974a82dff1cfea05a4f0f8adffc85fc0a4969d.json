@@ -1,0 +1,28 @@
+{
+  "artifact": {
+    "generation": 1,
+    "mediaType": "text/markdown",
+    "outputId": "document",
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "phaseId": "planning"
+  },
+  "createdAt": "2026-12-20T22:23:30.802Z",
+  "kind": "governed-reference",
+  "repository": {
+    "id": ".w-ed137ceec8fad61a0f30826a",
+    "origin": "https://github.com/ashokraj2011/pyruleengine.git"
+  },
+  "revision": {
+    "bytes": 18100,
+    "commitSha": "c53bbb4f51cab7a6354ff5ca660a719e129dcde4",
+    "sha256": "257742a1e236a4c231871c5024dfd767b6b247ab91bbdcc3677f5a5d951d1fb7"
+  },
+  "schemaVersion": 1,
+  "subject": {
+    "branch": "conert-pyhton",
+    "id": "conert-pyhton",
+    "kind": "story",
+    "subjectRevision": 1
+  },
+  "visibility": "model"
+}
