@@ -2875,7 +2875,52 @@
       "artifactRegistrationRepairs": [],
       "artifacts": [],
       "checks": [],
-      "remoteOutputs": []
+      "remoteOutputs": [],
+      "generationIntent": {
+        "id": "909d9822-bd6e-4a03-a486-c6bfce273798",
+        "generation": 1,
+        "status": "open",
+        "path": "context/generation-start/implementation-gen1.json",
+        "receiptSha256": "sha256:a1e3ca37b6d3b5fd9691235dfa62dadbcf5f14729393a588bffb86e663a6ba0c",
+        "baseline": {
+          "commit": "66eb7151a21ab24209e8bc4fa4802cfd8ffd1e4c",
+          "tree": "fce4c3904a2037220001b66d3469646c9c9156c0",
+          "initialChangeSetDigest": "sha256:97a1246fca3b6fb02c8bcd6d66efe8f1eb676ef5fd31fae0afd1131ddb27ebc6",
+          "mode": "clean",
+          "previousGenerationCommit": null
+        },
+        "startedAt": "2026-12-20T22:23:45.258Z",
+        "startedBy": {
+          "actor": {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "login": "ashokraj2011",
+            "githubLookup": "resolved"
+          },
+          "agent": "developer"
+        },
+        "scopeRevision": {
+          "revision": 1,
+          "revisionSha256": "sha256:1790ed32ef08369c8172f03e6163278937a015e9aa187e8e9ba6e8e20be91e69",
+          "amendment": null
+        },
+        "publication": null
+      },
+      "versionOpening": {
+        "operationId": "vo-d9b3209e518172ec85ec119e2d4d0474",
+        "version": 1,
+        "highWatermark": 1,
+        "reason": "initial",
+        "path": "context/version-openings/implementation-v1.json",
+        "sha256": "sha256:3e34bee53dc590e08b897dab3ef108f522acc26f33069bae76ff9ef15f092a5a",
+        "consent": null,
+        "writer": {
+          "fence": 1,
+          "writerId": "vw-f11ba605a2e8c7ceb2d03a01d37d0a72",
+          "operationId": "vo-d9b3209e518172ec85ec119e2d4d0474"
+        },
+        "openedAt": "2026-12-20T22:23:44.336Z"
+      }
     },
     "release": {
       "id": "release",
@@ -3153,6 +3198,14 @@
       "event": "work_interval_started",
       "phase": "implementation",
       "detail": "baseline c9fabf4a6b45 at 66eb7151a21a"
+    },
+    {
+      "at": "2026-12-20T22:23:44.336Z",
+      "actor": "88361104+ashokraj2011@users.noreply.github.com",
+      "agent": "developer",
+      "event": "version_opened",
+      "phase": "implementation",
+      "detail": "version 1 opened (initial)"
     }
   ],
   "measurement": {
@@ -4117,6 +4170,159 @@
           }
         },
         "createdAt": "2026-12-20T22:23:33.717Z"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "1e7e5ccc-d654-4563-8d22-43e68dfc64b9",
+        "type": "version-opened",
+        "subject": {
+          "kind": "story",
+          "id": "conert-pyhton",
+          "branch": "conert-pyhton"
+        },
+        "phaseId": "implementation",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "operationId": "vo-d9b3209e518172ec85ec119e2d4d0474",
+          "version": 1,
+          "from": 0,
+          "reason": "initial",
+          "proposalDigest": "sha256:962b835c9a70fae5fa462c0a77e03d412e58547852041b309684ab5e520fdf7a",
+          "consentReceiptId": null,
+          "writerFence": 1,
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-20T22:23:44.382Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "1e7e5ccc-d654-4563-8d22-43e68dfc64b9",
+        "eventType": "version-opened",
+        "capabilityId": "pythonr-ruleegine",
+        "subject": {
+          "aliases": [
+            "conert-pyhton"
+          ],
+          "branch": "conert-pyhton",
+          "canonicalBranch": "conert-pyhton",
+          "createdAt": "2026-12-20T22:15:03.975Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 1,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "convert tp puthon",
+          "updatedAt": "2026-12-20T22:23:44.336Z",
+          "workId": "conert-pyhton",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a552850007ea4ca8dbbcf0cb430c48db429992437535445a4098d16ac8bc28e1",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "7d5e9f202128ae31f2c33702a860d87d81a17b0649dfe8db7fdb0d54fcc43222",
+          "lifecycleEventId": "1e7e5ccc-d654-4563-8d22-43e68dfc64b9",
+          "lifecyclePayload": {
+            "consentReceiptId": null,
+            "decision": null,
+            "from": 0,
+            "operationId": "vo-d9b3209e518172ec85ec119e2d4d0474",
+            "proposalDigest": "sha256:962b835c9a70fae5fa462c0a77e03d412e58547852041b309684ab5e520fdf7a",
+            "reason": "initial",
+            "reviewPacketSha256": null,
+            "version": 1,
+            "writerFence": 1
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "1e7e5ccc-d654-4563-8d22-43e68dfc64b9",
+            "type": "version-opened",
+            "subject": {
+              "kind": "story",
+              "id": "conert-pyhton",
+              "branch": "conert-pyhton"
+            },
+            "phaseId": "implementation",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "operationId": "vo-d9b3209e518172ec85ec119e2d4d0474",
+              "version": 1,
+              "from": 0,
+              "reason": "initial",
+              "proposalDigest": "sha256:962b835c9a70fae5fa462c0a77e03d412e58547852041b309684ab5e520fdf7a",
+              "consentReceiptId": null,
+              "writerFence": 1,
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-20T22:23:44.382Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/conert-pyhton",
+            "parent": "aa4e71b17e1ba22999ff4416b77ff1c07a8d6069"
+          }
+        },
+        "createdAt": "2026-12-20T22:23:44.382Z"
       }
     }
   ],

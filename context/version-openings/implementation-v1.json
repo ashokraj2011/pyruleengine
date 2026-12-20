@@ -1,0 +1,46 @@
+{
+  "schema": "version-opening/v1",
+  "operationId": "vo-d9b3209e518172ec85ec119e2d4d0474",
+  "payloadDigest": "sha256:d82f5ee39d4535d0998744d6d669d8341520c5553b027ba7f9739db854e7332d",
+  "proposal": {
+    "schema": "version-opening-proposal/v1",
+    "operation": "version-opening/v1",
+    "workId": "conert-pyhton",
+    "phase": "implementation",
+    "step": "Build & review",
+    "kind": "code",
+    "version": 1,
+    "highWatermark": 0,
+    "from": {
+      "published": 0,
+      "publicationDigest": null
+    },
+    "abandoned": null,
+    "reason": "initial",
+    "consent": "not-required",
+    "evidence": {
+      "testsRecorded": false
+    },
+    "confirmation": null,
+    "adoption": null,
+    "configurationRevision": "7d5e9f202128ae31f2c33702a860d87d81a17b0649dfe8db7fdb0d54fcc43222",
+    "lifecycleRevision": "aa4e71b17e1ba22999ff4416b77ff1c07a8d6069"
+  },
+  "proposalDigest": "sha256:962b835c9a70fae5fa462c0a77e03d412e58547852041b309684ab5e520fdf7a",
+  "consent": null,
+  "writer": {
+    "fence": 1,
+    "writerId": "vw-f11ba605a2e8c7ceb2d03a01d37d0a72",
+    "operationId": "vo-d9b3209e518172ec85ec119e2d4d0474",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011"
+    }
+  },
+  "intent": {
+    "id": "909d9822-bd6e-4a03-a486-c6bfce273798",
+    "receiptSha256": "sha256:a1e3ca37b6d3b5fd9691235dfa62dadbcf5f14729393a588bffb86e663a6ba0c"
+  },
+  "openedAt": "2026-12-20T22:23:44.336Z"
+}
