@@ -1815,7 +1815,7 @@
     "policySha256": "sha256:60de4a85a8ecd8829214cb3bca3e2f8ed409dbd65e626d44f4811ad9a225c0bb"
   },
   "status": "in_progress",
-  "currentPhase": "specification",
+  "currentPhase": "planning",
   "phaseOrder": [
     "specification",
     "planning",
@@ -1828,7 +1828,7 @@
       "label": "Specification",
       "order": 0,
       "defaultAgent": "product-owner",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "requirements",
         "path": "artifacts/specification/spec.md",
@@ -1880,7 +1880,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-20T22:15:03.975Z",
       "submittedAt": "2026-12-20T22:20:13.418Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-20T22:20:17.828Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -1998,12 +1998,14 @@
         {
           "path": ".sflow-state/artifacts/specification/spec.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
           "size": 9956,
           "sha256": "39d78ec742553a90b328dfa629ce0574430068be114f889fb828ebf74c2bf21c",
           "registeredAt": "2026-12-20T22:20:06.341Z",
-          "updatedAt": "2026-12-20T22:20:13.419Z"
+          "updatedAt": "2026-12-20T22:20:13.419Z",
+          "approvedAt": "2026-12-20T22:20:17.828Z",
+          "approvedBy": null
         }
       ],
       "checks": [],
@@ -2140,14 +2142,69 @@
       ],
       "generationCommit": "40a04c7e0bc113b099e0047eee90f267db22710a",
       "publicationCommit": "40a04c7e0bc113b099e0047eee90f267db22710a",
-      "validationVerdict": "not-required"
+      "validationVerdict": "not-required",
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "verificationDecision": {
+          "kind": "DecisionV1",
+          "story": "conert-pyhton",
+          "phase": "specification",
+          "generation": 1,
+          "action": "approve",
+          "requirements": "58df1090758dacdd32241e6fecfcc5f4997c8fc55e72cd1e8ad49154460d7fcf",
+          "candidate": null,
+          "evidence": [],
+          "review": null,
+          "autonomy": "hands-free",
+          "permitted": true,
+          "approvalActor": "SFlow",
+          "flags": [],
+          "route": {
+            "actionId": "approve",
+            "args": {
+              "workId": "conert-pyhton",
+              "phase": "specification"
+            },
+            "prerequisites": []
+          },
+          "id": "1609b5fac4ab1ece301902279c8a259e348bb834f1c274a57ff8c16c52498a0f"
+        },
+        "rule": "when-ready-v1",
+        "predicates": {
+          "reviewReady": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "no reviewer reviews this step (hands-free)",
+          "its checks passed",
+          "nothing was open for it"
+        ],
+        "handsFree": true,
+        "review": {
+          "status": "not-required",
+          "reportSha256": null,
+          "reportPath": null
+        },
+        "checksSha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "decisionListSha256": "sha256:6f131350d0d96a65c0b4f9b01c63600e5e0102576b43843e3030683c5a283774",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-20T22:20:17.828Z",
+        "reviewPacketSha256": "3b806f6b6b58f5ca4351f960112e4587c0d811ce6c5e39671b7708086981f4c2",
+        "evidenceCommit": "bf44a901cecca707f31155e5919455be390da652"
+      }
     },
     "planning": {
       "id": "planning",
       "label": "Planning",
       "order": 1,
       "defaultAgent": "architect",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "design",
         "path": "artifacts/planning/plan.md",
@@ -2219,7 +2276,7 @@
         }
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-20T22:20:17.828Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -2555,6 +2612,26 @@
       "event": "phase_submitted",
       "phase": "specification",
       "detail": "1 artifacts"
+    },
+    {
+      "at": "2026-12-20T22:20:17.828Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "specification",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "3b806f6b6b58f5ca4351f960112e4587c0d811ce6c5e39671b7708086981f4c2",
+      "predicates": {
+        "reviewReady": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; advanced to planning"
     }
   ],
   "measurement": {
@@ -2980,6 +3057,144 @@
         },
         "createdAt": "2026-12-20T22:20:12.460Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "b3359cf3-44d2-48c3-ac41-482234846110",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "conert-pyhton",
+          "branch": "conert-pyhton"
+        },
+        "phaseId": "specification",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "3b806f6b6b58f5ca4351f960112e4587c0d811ce6c5e39671b7708086981f4c2",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-20T22:20:17.011Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "b3359cf3-44d2-48c3-ac41-482234846110",
+        "eventType": "phase-approved",
+        "capabilityId": "pythonr-ruleegine",
+        "subject": {
+          "aliases": [
+            "conert-pyhton"
+          ],
+          "branch": "conert-pyhton",
+          "canonicalBranch": "conert-pyhton",
+          "createdAt": "2026-12-20T22:15:03.975Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "planning",
+          "generation": 1,
+          "phase": "specification",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 1,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 2,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 1,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "planning",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "convert tp puthon",
+          "updatedAt": "2026-12-20T22:20:17.828Z",
+          "workId": "conert-pyhton",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a552850007ea4ca8dbbcf0cb430c48db429992437535445a4098d16ac8bc28e1",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "7d5e9f202128ae31f2c33702a860d87d81a17b0649dfe8db7fdb0d54fcc43222",
+          "lifecycleEventId": "b3359cf3-44d2-48c3-ac41-482234846110",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "3b806f6b6b58f5ca4351f960112e4587c0d811ce6c5e39671b7708086981f4c2",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "c880e8e5563e3d4e9ca7a0effd903b4a7eacd87a75fd46b064a8d1b4fdb1cd7c",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "b3359cf3-44d2-48c3-ac41-482234846110",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "conert-pyhton",
+              "branch": "conert-pyhton"
+            },
+            "phaseId": "specification",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "3b806f6b6b58f5ca4351f960112e4587c0d811ce6c5e39671b7708086981f4c2",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-20T22:20:17.011Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/conert-pyhton",
+            "parent": "bf44a901cecca707f31155e5919455be390da652"
+          }
+        },
+        "createdAt": "2026-12-20T22:20:17.011Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -3036,5 +3251,121 @@
       "blockedCode": null,
       "recordSha256": "e7b254508398ea0ac9ed541b34690ed57aad891cf14435a25543bdc8a9555eee"
     }
-  }
+  },
+  "scopeRevisions": [
+    {
+      "schema": "scope-revision/v2",
+      "revision": 1,
+      "clauses": [
+        {
+          "id": "CONERT-PYHTON:AC-001",
+          "bodySha256": "767d2f17b9ac41b5a8e13b4cbcffe2725b0ac0728bb2b7d96ade336faf393bb3",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CONERT-PYHTON:AC-002",
+          "bodySha256": "cab30d3b42e4e24f4931b2fd308183fa2ac6d8dde214a352c81ceef270a470e8",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CONERT-PYHTON:BEH-001",
+          "bodySha256": "375ec2bb801f625dcb73a5b5ecfab4fb16961bda8795523ccbb6979dc1a43a25",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CONERT-PYHTON:CON-001",
+          "bodySha256": "49e800309d146be1280d6ca0473f277c3e2e0e0f67a3b98001293cef91ad4b64",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CONERT-PYHTON:IFC-001",
+          "bodySha256": "a4364f1230ccb1fdb325941f60d179d05ea421b64da673308c2cf2dca7807325",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CONERT-PYHTON:REQ-001",
+          "bodySha256": "432b0cdc11be4b788b75901e746a0dbeb83520e983a4da824a5d8ad2e651e8e6",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CONERT-PYHTON:REQ-002",
+          "bodySha256": "95ded84cee487e81a30ce10809cdaaab708e938f180fbe40a7d158379e1019de",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CONERT-PYHTON:REQ-003",
+          "bodySha256": "a900c7993df7154ef8c64db1b50b749f32cea4052e1a41417cb8f4a0f5422045",
+          "definedIn": "specification",
+          "generation": 1
+        },
+        {
+          "id": "CONERT-PYHTON:REQ-004",
+          "bodySha256": "5ef8b23729e55b283d06a03d9899d11beef04d6393527746f7816b0e265086d6",
+          "definedIn": "specification",
+          "generation": 1
+        }
+      ],
+      "clausesSha256": "sha256:30afe34d8dc41c2ca2ad4d24540222f9e589226fcd24dd6e6adca3ba8594151e",
+      "changes": null,
+      "origin": {
+        "kind": "approval",
+        "phase": "specification",
+        "generation": 1
+      },
+      "dependentGenerations": {
+        "planning": 0,
+        "implementation": 0,
+        "release": 0
+      },
+      "previousRevisionSha256": null,
+      "at": "2026-12-20T22:20:17.828Z",
+      "stale": [
+        {
+          "clause": "CONERT-PYHTON:AC-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CONERT-PYHTON:AC-002",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CONERT-PYHTON:BEH-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CONERT-PYHTON:CON-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CONERT-PYHTON:IFC-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CONERT-PYHTON:REQ-001",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CONERT-PYHTON:REQ-002",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CONERT-PYHTON:REQ-003",
+          "reason": "unrecorded"
+        },
+        {
+          "clause": "CONERT-PYHTON:REQ-004",
+          "reason": "unrecorded"
+        }
+      ],
+      "edges": [],
+      "revisionSha256": "sha256:1790ed32ef08369c8172f03e6163278937a015e9aa187e8e9ba6e8e20be91e69"
+    }
+  ]
 }
