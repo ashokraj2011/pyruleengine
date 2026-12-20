@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "kind": "story-reference-repository-set",
+  "workId": "conert-pyhton",
+  "repositories": [
+    {
+      "schemaVersion": 1,
+      "id": "java-rule",
+      "repository": "https://github.com/ashokraj2011/springRuleEngine.git",
+      "repositorySha256": "sha256:77367659def0a5bab72b0bc9dd957cb3247477661cdf501b0ed45a302ecae2dd",
+      "requestedBranch": "main",
+      "commit": "b5510979b346186da936990613781eb71f1ac0dc",
+      "tree": "b698968cc548c9a9d368d952757042839b295768",
+      "required": true,
+      "localPath": ".singularity-flow/reference-repositories/conert-pyhton/java-rule",
+      "pinnedAt": "2026-12-20T22:14:54.608Z"
+    }
+  ],
+  "setSha256": "sha256:f362c2d1721940be215bfd1f19b46de904fb227b36eae119347b237b5eb2021e"
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "kind": "return-locator",
+  "workId": "conert-pyhton",
+  "capabilityId": "pythonr-ruleegine",
+  "originRepositoryId": "pyruleengine",
+  "repositories": [
+    {
+      "id": "pyruleengine",
+      "remote": "origin",
+      "required": true,
+      "url": "https://github.com/ashokraj2011/pyruleengine.git",
+      "fingerprint": "075cf5dcc00458f98d5b9c53d5e2a895ae182993206c8dca093e35fc7ea13534",
+      "portability": "portable"
+    }
+  ],
+  "lifecycleRef": "refs/heads/conert-pyhton",
+  "workBranchRef": "refs/heads/conert-pyhton",
+  "configuration": {
+    "sha256": "7d5e9f202128ae31f2c33702a860d87d81a17b0649dfe8db7fdb0d54fcc43222",
+    "branch": "sflow/config",
+    "commit": "9f163c069ba0cdb50044833741578349a1b54551"
+  },
+  "cloneStrategy": "existing-or-clone",
+  "integritySha256": "aaacbea6071fcad998bf7b8f5ba2fcc397cc3ac0446ac3c70e2f17ef5895cdea"
+}
