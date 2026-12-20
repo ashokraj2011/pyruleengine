@@ -2920,6 +2920,19 @@
           "operationId": "vo-d9b3209e518172ec85ec119e2d4d0474"
         },
         "openedAt": "2026-12-20T22:23:44.336Z"
+      },
+      "authoringBaseline": {
+        "generation": 1,
+        "path": "artifacts/implementation/implementation-summary.md",
+        "fingerprint": "sha256:b0f4301631f141ff0ccbda529870d77b019e549038647c3a6cd553a5a0786420",
+        "bytes": 2577
+      },
+      "inputContext": {
+        "generation": 1,
+        "path": "context/inputs-implementation-gen1.json",
+        "sha256": "bcd6494b1a526b719b370295ccc24b193461627a24435cc6192b5b2b2fddbff8",
+        "renderedSha256": "4f7287b14f6f0a0d0f8d79c822715cc678fb245027e13b91015854859a92492d",
+        "mode": "enforce"
       }
     },
     "release": {
@@ -3206,6 +3219,22 @@
       "event": "version_opened",
       "phase": "implementation",
       "detail": "version 1 opened (initial)"
+    },
+    {
+      "at": "2026-12-20T22:26:27.589Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "decision_settled",
+      "phase": "implementation",
+      "detail": "STL-001 (plan-accounting) settled by SFlow: Listed tests/__pycache__/test_api.cpython-312-pytest-9.0.3.pyc in the plan as a supporting test file: it sits in the test folder tests/__pycache__ and is no test itself, so it supports the tests. Evidence: tests/__pycache__/test_api.cpython-312-pytest-9.0.3.pyc is inside tests/__pycache__, a test folder (tests/__pycache__); it declares no test of its own (tests/__pycache__/test_api.cpython-312-pytest-9.0.3.pyc)"
+    },
+    {
+      "at": "2026-12-20T22:26:27.589Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "decision_settled",
+      "phase": "implementation",
+      "detail": "STL-002 (plan-accounting) settled by SFlow: Listed tests/__pycache__/test_rule_evaluator.cpython-312-pytest-9.0.3.pyc in the plan as a supporting test file: it sits in the test folder tests/__pycache__ and is no test itself, so it supports the tests. Evidence: tests/__pycache__/test_rule_evaluator.cpython-312-pytest-9.0.3.pyc is inside tests/__pycache__, a test folder (tests/__pycache__); it declares no test of its own (tests/__pycache__/test_rule_evaluator.cpython-312-pytest-9.0.3.pyc)"
     }
   ],
   "measurement": {
@@ -4324,6 +4353,153 @@
         },
         "createdAt": "2026-12-20T22:23:44.382Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "a981e55c-433c-45a5-86b0-3aa329da76f2",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "conert-pyhton",
+          "branch": "conert-pyhton"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "settled",
+          "reviewPacketSha256": null,
+          "settledIds": [
+            "STL-001",
+            "STL-002"
+          ],
+          "kind": "plan-accounting"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-20T22:26:27.651Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "a981e55c-433c-45a5-86b0-3aa329da76f2",
+        "eventType": "decision-made",
+        "capabilityId": "pythonr-ruleegine",
+        "subject": {
+          "aliases": [
+            "conert-pyhton"
+          ],
+          "branch": "conert-pyhton",
+          "canonicalBranch": "conert-pyhton",
+          "createdAt": "2026-12-20T22:15:03.975Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "convert tp puthon",
+          "updatedAt": "2026-12-20T22:26:27.589Z",
+          "workId": "conert-pyhton",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a552850007ea4ca8dbbcf0cb430c48db429992437535445a4098d16ac8bc28e1",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "7d5e9f202128ae31f2c33702a860d87d81a17b0649dfe8db7fdb0d54fcc43222",
+          "lifecycleEventId": "a981e55c-433c-45a5-86b0-3aa329da76f2",
+          "lifecyclePayload": {
+            "decision": "settled",
+            "reviewPacketSha256": null,
+            "settledIds": [
+              "STL-001",
+              "STL-002"
+            ],
+            "kind": "plan-accounting"
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "a981e55c-433c-45a5-86b0-3aa329da76f2",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "conert-pyhton",
+              "branch": "conert-pyhton"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "settled",
+              "reviewPacketSha256": null,
+              "settledIds": [
+                "STL-001",
+                "STL-002"
+              ],
+              "kind": "plan-accounting"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-20T22:26:27.651Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/conert-pyhton",
+            "parent": "a750b57b888c15a5d0c28a82ab93531a2c52b9a6"
+          }
+        },
+        "createdAt": "2026-12-20T22:26:27.651Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -4445,6 +4621,34 @@
       ],
       "blockedCode": null,
       "recordSha256": "8f928eb70a6a6b394141ec70f800431a58688e55f31f6718affeb33da8b55622"
+    },
+    "WT-791af0b55b28e9323f5176168ea1337f2fec1bcc747f4130e59b377aba08c22c": {
+      "schemaVersion": 1,
+      "kind": "workflow-task-record",
+      "authority": "progress-only",
+      "workId": "conert-pyhton",
+      "phaseId": "implementation",
+      "generation": 1,
+      "role": "author",
+      "repositoryIdentity": "ed7a33aee290d9c8edb47ac675f96842429375794c66cf7f81906f55ad5d5388",
+      "storyIdentity": "e805dbe09de8d8b556a67aea298af9527decc330345bebaa282371e875b93193",
+      "id": "WT-791af0b55b28e9323f5176168ea1337f2fec1bcc747f4130e59b377aba08c22c",
+      "inputSha256": "b04a0164c70b2946fb3aa232d3379a496626add96490894bf3bd4775b6c20e9c",
+      "revision": 1,
+      "state": "author-draft",
+      "continuations": 0,
+      "maximumContinuations": 3,
+      "repairConsumed": 0,
+      "conditions": [],
+      "checkpoints": [
+        {
+          "kind": "prepared",
+          "inputSha256": "b04a0164c70b2946fb3aa232d3379a496626add96490894bf3bd4775b6c20e9c",
+          "fingerprint": "4f7287b14f6f0a0d0f8d79c822715cc678fb245027e13b91015854859a92492d"
+        }
+      ],
+      "blockedCode": null,
+      "recordSha256": "590289f79b0d620f6ed508ea0a0b3f7c98266923bb49c02c92e63a868d4042aa"
     }
   },
   "scopeRevisions": [
@@ -4561,6 +4765,66 @@
       ],
       "edges": [],
       "revisionSha256": "sha256:1790ed32ef08369c8172f03e6163278937a015e9aa187e8e9ba6e8e20be91e69"
+    }
+  ],
+  "settledDecisions": [
+    {
+      "id": "STL-001",
+      "kind": "plan-accounting",
+      "subject": "file:tests/__pycache__/test_api.cpython-312-pytest-9.0.3.pyc",
+      "phase": "implementation",
+      "answer": "Listed tests/__pycache__/test_api.cpython-312-pytest-9.0.3.pyc in the plan as a supporting test file: it sits in the test folder tests/__pycache__ and is no test itself, so it supports the tests.",
+      "evidence": [
+        {
+          "what": "tests/__pycache__/test_api.cpython-312-pytest-9.0.3.pyc is inside tests/__pycache__, a test folder",
+          "where": "tests/__pycache__"
+        },
+        {
+          "what": "it declares no test of its own",
+          "where": "tests/__pycache__/test_api.cpython-312-pytest-9.0.3.pyc"
+        }
+      ],
+      "by": "sflow",
+      "effect": {
+        "file": "tests/__pycache__/test_api.cpython-312-pytest-9.0.3.pyc",
+        "class": "test-support",
+        "rule": "test-folder",
+        "why": "it sits in the test folder tests/__pycache__ and is no test itself, so it supports the tests",
+        "writer": "copilot",
+        "basis": "shell-write"
+      },
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "at": "2026-12-20T22:26:27.589Z"
+    },
+    {
+      "id": "STL-002",
+      "kind": "plan-accounting",
+      "subject": "file:tests/__pycache__/test_rule_evaluator.cpython-312-pytest-9.0.3.pyc",
+      "phase": "implementation",
+      "answer": "Listed tests/__pycache__/test_rule_evaluator.cpython-312-pytest-9.0.3.pyc in the plan as a supporting test file: it sits in the test folder tests/__pycache__ and is no test itself, so it supports the tests.",
+      "evidence": [
+        {
+          "what": "tests/__pycache__/test_rule_evaluator.cpython-312-pytest-9.0.3.pyc is inside tests/__pycache__, a test folder",
+          "where": "tests/__pycache__"
+        },
+        {
+          "what": "it declares no test of its own",
+          "where": "tests/__pycache__/test_rule_evaluator.cpython-312-pytest-9.0.3.pyc"
+        }
+      ],
+      "by": "sflow",
+      "effect": {
+        "file": "tests/__pycache__/test_rule_evaluator.cpython-312-pytest-9.0.3.pyc",
+        "class": "test-support",
+        "rule": "test-folder",
+        "why": "it sits in the test folder tests/__pycache__ and is no test itself, so it supports the tests",
+        "writer": "copilot",
+        "basis": "shell-write"
+      },
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "at": "2026-12-20T22:26:27.589Z"
     }
   ]
 }

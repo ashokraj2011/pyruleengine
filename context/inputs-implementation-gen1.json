@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "workId": "conert-pyhton",
+  "workType": "spec-driven-standard",
+  "phase": "implementation",
+  "generation": 1,
+  "mode": "enforce",
+  "recordedAt": "2026-12-20T22:24:34.300Z",
+  "renderedSha256": "4f7287b14f6f0a0d0f8d79c822715cc678fb245027e13b91015854859a92492d",
+  "warnings": [],
+  "inputs": [
+    {
+      "phase": "specification",
+      "path": "artifacts/specification/spec.md",
+      "repositoryPath": ".sflow-state/artifacts/specification/spec.md",
+      "optional": false,
+      "maxBytes": null,
+      "status": "captured",
+      "producerStatus": "approved",
+      "producerGeneration": 1,
+      "approvedAt": "2026-12-20T22:20:17.828Z",
+      "approvedBy": null,
+      "approvedSha256": "39d78ec742553a90b328dfa629ce0574430068be114f889fb828ebf74c2bf21c",
+      "sha256": "39d78ec742553a90b328dfa629ce0574430068be114f889fb828ebf74c2bf21c",
+      "bytes": 9956,
+      "source": {
+        "path": ".sflow-state/artifacts/specification/spec.md",
+        "rawSha256": "sha256:39d78ec742553a90b328dfa629ce0574430068be114f889fb828ebf74c2bf21c"
+      },
+      "representation": {
+        "kind": "summary",
+        "sha256": "sha256:d883083993180b725fda8f998b0f1aa2e41ca5def62fd4c757b61351559e18fc",
+        "bytes": 7521,
+        "complete": false,
+        "expansionHandle": "sfref:v1:story:conert-pyhton:a97228699392c85b482ba37955a9e739ed53c64ee828b5a8285635959b7f93e8"
+      },
+      "injectedBytes": 7521,
+      "truncated": false,
+      "authoredBytes": 9956,
+      "managedBytesExcluded": 0,
+      "projection": {
+        "kind": "approved-summary",
+        "preserve": [
+          "Actors",
+          "User scenarios",
+          "Failure and empty states",
+          "Permissions",
+          "Boundary conditions",
+          "Requirements",
+          "Non-functional requirements",
+          "Assumptions",
+          "Out of scope"
+        ],
+        "maximumSummaryBytes": 32768,
+        "expansion": "hash-bound-reference",
+        "fallback": "block",
+        "briefPath": "context/briefs/specification-gen1-for-implementation.md",
+        "briefSha256": "d883083993180b725fda8f998b0f1aa2e41ca5def62fd4c757b61351559e18fc",
+        "expansionHandle": "sfref:v1:story:conert-pyhton:a97228699392c85b482ba37955a9e739ed53c64ee828b5a8285635959b7f93e8"
+      }
+    },
+    {
+      "phase": "planning",
+      "path": "artifacts/planning/plan.md",
+      "repositoryPath": ".sflow-state/artifacts/planning/plan.md",
+      "optional": false,
+      "maxBytes": null,
+      "status": "captured",
+      "producerStatus": "approved",
+      "producerGeneration": 1,
+      "approvedAt": "2026-12-20T22:23:34.607Z",
+      "approvedBy": null,
+      "approvedSha256": "257742a1e236a4c231871c5024dfd767b6b247ab91bbdcc3677f5a5d951d1fb7",
+      "sha256": "257742a1e236a4c231871c5024dfd767b6b247ab91bbdcc3677f5a5d951d1fb7",
+      "bytes": 18100,
+      "source": {
+        "path": ".sflow-state/artifacts/planning/plan.md",
+        "rawSha256": "sha256:257742a1e236a4c231871c5024dfd767b6b247ab91bbdcc3677f5a5d951d1fb7"
+      },
+      "representation": {
+        "kind": "summary",
+        "sha256": "sha256:4b8710a4e6818974c32880f9ad08866e97d74a7753b77b82a38fe455f9a1eacf",
+        "bytes": 4312,
+        "complete": false,
+        "expansionHandle": "sfref:v1:story:conert-pyhton:18544d86cf9bf19a542b4c23b5974a82dff1cfea05a4f0f8adffc85fc0a4969d"
+      },
+      "injectedBytes": 4312,
+      "truncated": false,
+      "authoredBytes": 9686,
+      "managedBytesExcluded": 8414,
+      "projection": {
+        "kind": "approved-summary",
+        "preserve": [
+          "Test strategy",
+          "Risks and rollback"
+        ],
+        "maximumSummaryBytes": 24576,
+        "expansion": "hash-bound-reference",
+        "fallback": "block",
+        "briefPath": "context/briefs/planning-gen1-for-implementation.md",
+        "briefSha256": "4b8710a4e6818974c32880f9ad08866e97d74a7753b77b82a38fe455f9a1eacf",
+        "expansionHandle": "sfref:v1:story:conert-pyhton:18544d86cf9bf19a542b4c23b5974a82dff1cfea05a4f0f8adffc85fc0a4969d"
+      }
+    }
+  ]
+}

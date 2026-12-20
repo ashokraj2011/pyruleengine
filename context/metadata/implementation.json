@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "conert-pyhton",
+  "workType": "spec-driven-standard",
+  "phase": "implementation",
+  "generation": 0,
+  "status": "in_progress",
+  "generatedBy": null,
+  "generatedAgent": null,
+  "authorship": {
+    "schemaVersion": 1,
+    "producer": "legacy-unspecified",
+    "channel": "legacy",
+    "governedAgentContext": null,
+    "kernelModel": {
+      "invoked": false,
+      "status": "unavailable",
+      "invocationIds": []
+    },
+    "externalAiUse": {
+      "value": "unknown",
+      "status": "unavailable"
+    },
+    "source": null
+  },
+  "sourceCommit": null,
+  "generationCommit": null,
+  "publicationCommit": null,
+  "configSha256": "7d5e9f202128ae31f2c33702a860d87d81a17b0649dfe8db7fdb0d54fcc43222",
+  "sourceSha256": "b30b02a126b79230ff5ec4893ade55b6f432ec310a3daae05754884d1c8985fa",
+  "template": {
+    "path": "config/wfa/blobs/sha256/1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+    "sha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+    "source": "workflow-snapshot",
+    "sourcePath": "singularity/templates/common/implementation.md"
+  },
+  "inputs": {
+    "generation": 1,
+    "path": "context/inputs-implementation-gen1.json",
+    "sha256": "bcd6494b1a526b719b370295ccc24b193461627a24435cc6192b5b2b2fddbff8",
+    "renderedSha256": "4f7287b14f6f0a0d0f8d79c822715cc678fb245027e13b91015854859a92492d",
+    "mode": "enforce"
+  },
+  "designSources": {
+    "sets": [],
+    "approved": null
+  },
+  "remoteAgent": null,
+  "clarification": null,
+  "telemetry": [],
+  "remoteOutputs": [],
+  "usage": [],
+  "sequenceOverrides": [],
+  "approvals": [],
+  "selfApproval": false,
+  "conformanceTree": null
+}
