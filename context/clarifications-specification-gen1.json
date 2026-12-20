@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "conert-pyhton",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "64a76a5e0ac33c014f226710a43cb028b27a708de67643eda88ea058b6d9c53a",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "31bd2dd5af08619ec4adcff8d61f7090bbdfa33bd9a56ca46ed6f26b16a98403",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Should the specification require converting the full Java rule engine, or only the behavior represented by existing Java tests and source under src/?",
+      "answer": "yes to fast api",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "What measurable proof should count as complete: matching a named Java API/behavior, passing ported Python tests, or both?",
+      "answer": "both",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "Should the result preserve Java-style concepts as a Python package API, or is the preferred package/module names and entry points unspecified?",
+      "answer": "yes",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "How should migration handle unsupported Java features, framework dependencies, runtime configuration, and incompatibilities: defer explicitly or require a Python equivalent?",
+      "answer": "it suould adapt to python and use fast api",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "Which constraints matter for the conversion (supported Python versions, performance, dependencies, compatibility)? Answer unknown if not established.",
+      "answer": "functionality parity",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-20T22:18:15.644Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}

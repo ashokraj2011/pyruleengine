@@ -1,0 +1,198 @@
+{
+  "clauses": [
+    {
+      "anchor": "[CONERT-PYHTON:REQ-001]",
+      "body": "Convert the Java rule engine behavior represented by the pinned `src` source into the Python implementation in the current Story repository. *(S1)*",
+      "bodySha256": "432b0cdc11be4b788b75901e746a0dbeb83520e983a4da824a5d8ad2e651e8e6",
+      "dependsOn": [],
+      "id": "CONERT-PYHTON:REQ-001",
+      "namespace": "CONERT-PYHTON",
+      "number": 1,
+      "source": {
+        "line": 95,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "CONERT-PYHTON:AC-001",
+        "methods": [
+          "inspection",
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CONERT-PYHTON:REQ-002]",
+      "body": "Adapt Java dependencies and runtime conventions to Python rather than retaining Java-only runtime requirements. *(S1)*",
+      "bodySha256": "95ded84cee487e81a30ce10809cdaaab708e938f180fbe40a7d158379e1019de",
+      "dependsOn": [],
+      "id": "CONERT-PYHTON:REQ-002",
+      "namespace": "CONERT-PYHTON",
+      "number": 2,
+      "source": {
+        "line": 96,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "CONERT-PYHTON:AC-001",
+        "methods": [
+          "inspection",
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CONERT-PYHTON:REQ-003]",
+      "body": "When a Java-specific construct has no direct Python equivalent, preserve the construct's observable rule-engine outcome and document the adaptation in implementation planning. *(S1)*",
+      "bodySha256": "a900c7993df7154ef8c64db1b50b749f32cea4052e1a41417cb8f4a0f5422045",
+      "dependsOn": [],
+      "id": "CONERT-PYHTON:REQ-003",
+      "namespace": "CONERT-PYHTON",
+      "number": 3,
+      "source": {
+        "line": 97,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "CONERT-PYHTON:AC-001",
+        "methods": [
+          "inspection",
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CONERT-PYHTON:IFC-001]",
+      "body": "Expose the converted rule-engine behavior through a FastAPI service while retaining an importable Python package interface. *(S1, S2)*",
+      "bodySha256": "a4364f1230ccb1fdb325941f60d179d05ea421b64da673308c2cf2dca7807325",
+      "dependsOn": [],
+      "id": "CONERT-PYHTON:IFC-001",
+      "namespace": "CONERT-PYHTON",
+      "number": 1,
+      "source": {
+        "line": 98,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "IFC",
+      "verification": {
+        "criterionId": "CONERT-PYHTON:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CONERT-PYHTON:BEH-001]",
+      "body": "The Python package and FastAPI service must produce functionally equivalent outcomes for the same representative rule inputs covered by the conversion. *(S1, S2)*",
+      "bodySha256": "375ec2bb801f625dcb73a5b5ecfab4fb16961bda8795523ccbb6979dc1a43a25",
+      "dependsOn": [],
+      "id": "CONERT-PYHTON:BEH-001",
+      "namespace": "CONERT-PYHTON",
+      "number": 1,
+      "source": {
+        "line": 99,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "BEH",
+      "verification": {
+        "criterionId": "CONERT-PYHTON:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CONERT-PYHTON:CON-001]",
+      "body": "The conversion must remain in the current Story checkout; the pinned Java reference repository is read-only and is not delivered as application code. *(S1)*",
+      "bodySha256": "49e800309d146be1280d6ca0473f277c3e2e0e0f67a3b98001293cef91ad4b64",
+      "dependsOn": [],
+      "id": "CONERT-PYHTON:CON-001",
+      "namespace": "CONERT-PYHTON",
+      "number": 1,
+      "source": {
+        "line": 100,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "CON",
+      "verification": {
+        "criterionId": "CONERT-PYHTON:AC-001",
+        "methods": [
+          "inspection"
+        ]
+      }
+    },
+    {
+      "anchor": "[CONERT-PYHTON:REQ-004]",
+      "body": "Functional parity is the governing non-functional result: the converted behavior must match the pinned Java behavior for covered cases. *(S1, S2)*",
+      "bodySha256": "5ef8b23729e55b283d06a03d9899d11beef04d6393527746f7816b0e265086d6",
+      "dependsOn": [],
+      "id": "CONERT-PYHTON:REQ-004",
+      "namespace": "CONERT-PYHTON",
+      "number": 4,
+      "source": {
+        "line": 101,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "CONERT-PYHTON:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CONERT-PYHTON:AC-001]",
+      "body": "Java behavior evidence and corresponding Python test cases must both pass for a converted behavior, or the behavior remains incomplete rather than accepted. *(S1, S2)* [scope:SRI-e155647bff9b]",
+      "bodySha256": "767d2f17b9ac41b5a8e13b4cbcffe2725b0ac0728bb2b7d96ade336faf393bb3",
+      "dependsOn": [],
+      "id": "CONERT-PYHTON:AC-001",
+      "namespace": "CONERT-PYHTON",
+      "number": 1,
+      "source": {
+        "line": 102,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "CONERT-PYHTON:AC-001",
+        "methods": [
+          "inspection",
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[CONERT-PYHTON:AC-002]",
+      "body": "The converted Python package and FastAPI service must agree for all representative inputs used in the parity checks. *(S1, S2)*",
+      "bodySha256": "cab30d3b42e4e24f4931b2fd308183fa2ac6d8dde214a352c81ceef270a470e8",
+      "dependsOn": [],
+      "id": "CONERT-PYHTON:AC-002",
+      "namespace": "CONERT-PYHTON",
+      "number": 2,
+      "source": {
+        "line": 103,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "CONERT-PYHTON:AC-002",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "639887bc16da153d88b1dcbcbd87852cfb570b44c9e89de0ca0c50015f3dcf4f",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 9956,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "39d78ec742553a90b328dfa629ce0574430068be114f889fb828ebf74c2bf21c"
+  },
+  "workId": "conert-pyhton"
+}

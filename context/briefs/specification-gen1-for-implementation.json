@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "workId": "conert-pyhton",
+  "producer": {
+    "phase": "specification",
+    "generation": 1
+  },
+  "consumer": {
+    "phase": "implementation"
+  },
+  "source": {
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "39d78ec742553a90b328dfa629ce0574430068be114f889fb828ebf74c2bf21c",
+    "bytes": 9956
+  },
+  "policy": {
+    "projection": "approved-summary",
+    "preserve": [
+      "Actors",
+      "User scenarios",
+      "Failure and empty states",
+      "Permissions",
+      "Boundary conditions",
+      "Requirements",
+      "Non-functional requirements",
+      "Assumptions",
+      "Out of scope"
+    ],
+    "maximumSummaryBytes": 32768,
+    "expansion": "hash-bound-reference",
+    "fallback": "block"
+  },
+  "policySha256": "ad9f77ec2409a7c7e71d3a2e6e96018c815245c3c21845f78d811f212b7d1db7",
+  "status": "ready",
+  "summary": {
+    "heading": "Agent brief"
+  },
+  "preserved": [
+    "Actors",
+    "User scenarios",
+    "Failure and empty states",
+    "Permissions",
+    "Boundary conditions",
+    "Requirements",
+    "Non-functional requirements",
+    "Assumptions",
+    "Out of scope"
+  ],
+  "rendered": {
+    "path": "context/briefs/specification-gen1-for-implementation.md",
+    "sha256": "d883083993180b725fda8f998b0f1aa2e41ca5def62fd4c757b61351559e18fc",
+    "bytes": 7521
+  },
+  "generatedAt": "2026-12-20T22:20:08.413Z",
+  "integritySha256": "69ea02b95d2c7832f61f21956c1ba46df27528cf8216e1e43eb83cfa7f4975ec"
+}

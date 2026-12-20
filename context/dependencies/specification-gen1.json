@@ -1,0 +1,21 @@
+{
+  "schema": "step-dependencies/v1",
+  "workId": "conert-pyhton",
+  "phase": "specification",
+  "generation": 1,
+  "publishedAt": "2026-12-20T22:20:08.377Z",
+  "scopeRevision": null,
+  "receipt": {
+    "path": "context/specification-gen1.json",
+    "sha256": "sha256:31bd2dd5af08619ec4adcff8d61f7090bbdfa33bd9a56ca46ed6f26b16a98403"
+  },
+  "claimMaps": [],
+  "changeSet": null,
+  "edges": [],
+  "unclaimedPaths": [],
+  "coverage": {
+    "state": "resolved",
+    "reasons": []
+  },
+  "recordSha256": "sha256:2c0410a428415ecc2182bc2c9378ea19ff996d81467d84a0295b43d9a42eedab"
+}

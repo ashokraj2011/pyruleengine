@@ -1,0 +1,35 @@
+{
+  "artifact": {
+    "bytes": 9956,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "role": "document",
+    "sha256": "39d78ec742553a90b328dfa629ce0574430068be114f889fb828ebf74c2bf21c"
+  },
+  "configuration": {
+    "revision": "9f163c069ba0cdb50044833741578349a1b54551",
+    "sha256": "7d5e9f202128ae31f2c33702a860d87d81a17b0649dfe8db7fdb0d54fcc43222"
+  },
+  "generation": 1,
+  "inputs": [],
+  "integritySha256": "5a92a84fcbb08d9298d47acc0782da2fb80e413fd99db585a83640fa0338fbd6",
+  "phase": "specification",
+  "producer": {
+    "actor": "88361104+ashokraj2011@users.noreply.github.com",
+    "agent": "product-owner",
+    "kind": "governed-agent"
+  },
+  "publication": {
+    "branch": "conert-pyhton",
+    "commit": null,
+    "publishedAt": "2026-12-20T22:20:08.377Z"
+  },
+  "schemaVersion": 1,
+  "subject": {
+    "id": "conert-pyhton",
+    "kind": "story"
+  },
+  "template": {
+    "path": "config/wfa/blobs/sha256/c880e8e5563e3d4e9ca7a0effd903b4a7eacd87a75fd46b064a8d1b4fdb1cd7c",
+    "sha256": "c880e8e5563e3d4e9ca7a0effd903b4a7eacd87a75fd46b064a8d1b4fdb1cd7c"
+  }
+}

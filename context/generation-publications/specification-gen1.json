@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "kind": "generation-publication",
+  "workId": "conert-pyhton",
+  "phase": "specification",
+  "generation": 1,
+  "generationIntentId": null,
+  "generationStart": null,
+  "changeSet": {
+    "path": null,
+    "digest": null
+  },
+  "resultDigest": "sha256:0b55894e7f9e9ce256617e85448441d761a9fa0c6009167a41f206fd03e5ac3a",
+  "architectureIntent": null,
+  "architectureDecision": null,
+  "baseline": {
+    "commit": "87d09cbb844dde3c5a4aaa94f94a07fd740ccaee",
+    "tree": "68bd5ac6a785a9e4e0baba06f24ed33c0fd2016c"
+  },
+  "transactionId": "6a5bfbbb-310b-499b-9bd0-09e78acec2e3",
+  "eventId": "0be989d2-90e2-4a7a-bd63-a2cc1c7f1f76",
+  "eventSha256": "sha256:e064fcdd975fcebf7d144bf518304f29d4e69755e514368c2c5a15b873398a29",
+  "commitBinding": {
+    "method": "containing-governed-transaction",
+    "commit": "$self",
+    "tree": "$self",
+    "parent": "87d09cbb844dde3c5a4aaa94f94a07fd740ccaee"
+  },
+  "publishedAt": "2026-12-20T22:20:08.377Z",
+  "recordSha256": "sha256:11de0a5d958a6cb121ae51f67f6f935f7f32d5b9670a23e817c71c7bc824f127"
+}
