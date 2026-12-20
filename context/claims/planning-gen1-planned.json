@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-20T22:23:25.349Z",
+  "claims": {
+    "CONERT-PYHTON:AC-001": {
+      "expectedPaths": [
+        "ruleengine/evaluator.py",
+        "ruleengine/service.py"
+      ],
+      "tests": [
+        "tests/test_api.py",
+        "tests/test_rule_evaluator.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Java behavior checks and Python tests pass for nested conditions, wildcard paths, invalid rules, and stored-rule lifecycle."
+    },
+    "CONERT-PYHTON:AC-002": {
+      "expectedPaths": [
+        "app/main.py",
+        "ruleengine/evaluator.py",
+        "ruleengine/service.py"
+      ],
+      "tests": [
+        "tests/test_api.py",
+        "tests/test_rule_evaluator.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "The Python package and FastAPI service agree in matched, output, and status outcomes for the same representative inputs."
+    },
+    "CONERT-PYHTON:BEH-001": {
+      "expectedPaths": [
+        "app/main.py",
+        "ruleengine/evaluator.py",
+        "ruleengine/service.py"
+      ],
+      "tests": [
+        "tests/test_api.py",
+        "tests/test_rule_evaluator.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Covered rule inputs produce the same match/no-match and resolved-output behavior in package and HTTP surfaces."
+    },
+    "CONERT-PYHTON:CON-001": {
+      "expectedPaths": [
+        ".sflow-state/artifacts/evidence/conert-pyhton-con-001.txt"
+      ],
+      "tests": [],
+      "testDisposition": "non-test",
+      "testReason": null,
+      "verificationCriterion": "CONERT-PYHTON:AC-001",
+      "deviation": null,
+      "fulfillment": "evidence",
+      "observableResult": "Source inspection and Git reconciliation show delivery changes occur in the current checkout and the pinned reference remains unchanged."
+    },
+    "CONERT-PYHTON:IFC-001": {
+      "expectedPaths": [
+        "app/main.py"
+      ],
+      "tests": [
+        "tests/test_api.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "FastAPI exposes the converted behavior at the Java-compatible `/api` routes with covered JSON bodies and status codes."
+    },
+    "CONERT-PYHTON:REQ-001": {
+      "expectedPaths": [
+        "ruleengine/evaluator.py",
+        "ruleengine/models.py",
+        "ruleengine/repository.py",
+        "ruleengine/service.py"
+      ],
+      "tests": [
+        "tests/test_api.py",
+        "tests/test_rule_evaluator.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Java rule-engine behavior is represented by importable Python modules and tested in package and API flows."
+    },
+    "CONERT-PYHTON:REQ-002": {
+      "expectedPaths": [
+        "app/main.py",
+        "ruleengine/models.py",
+        "ruleengine/service.py"
+      ],
+      "tests": [
+        "tests/test_api.py",
+        "tests/test_rule_evaluator.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "The implementation uses Python/FastAPI dependencies and no Java runtime requirement."
+    },
+    "CONERT-PYHTON:REQ-003": {
+      "expectedPaths": [
+        "ruleengine/evaluator.py",
+        "ruleengine/models.py"
+      ],
+      "tests": [
+        "tests/test_rule_evaluator.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Java constructs without direct Python equivalents preserve observable match/output behavior and are documented in implementation planning."
+    },
+    "CONERT-PYHTON:REQ-004": {
+      "expectedPaths": [
+        "app/main.py",
+        "ruleengine/evaluator.py",
+        "ruleengine/service.py"
+      ],
+      "tests": [
+        "tests/test_api.py",
+        "tests/test_rule_evaluator.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Corresponding Java and Python parity cases produce equivalent outcomes for covered behavior."
+    }
+  },
+  "supportingFiles": [
+    "pyproject.toml"
+  ],
+  "supportingFileDetails": [
+    {
+      "path": "pyproject.toml",
+      "class": "build-configuration",
+      "reason": "defines the Python package, FastAPI and test dependencies, and Python tooling."
+    }
+  ],
+  "verificationContracts": [
+    {
+      "clauseId": "CONERT-PYHTON:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "api-parity",
+          "method": "test",
+          "role": "supporting",
+          "witness": {
+            "path": "tests/test_api.py"
+          },
+          "requiredAssurance": "module-observed"
+        },
+        {
+          "slot": "checkout-boundary",
+          "method": "inspection",
+          "role": "primary",
+          "witness": {
+            "path": "ruleengine/evaluator.py"
+          },
+          "requiredAssurance": "source-bound"
+        },
+        {
+          "slot": "evaluator",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "tests/test_rule_evaluator.py"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    },
+    {
+      "clauseId": "CONERT-PYHTON:AC-002",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "http-api-parity",
+          "method": "test",
+          "role": "supporting",
+          "witness": {
+            "path": "tests/test_api.py"
+          },
+          "requiredAssurance": "module-observed"
+        },
+        {
+          "slot": "package-api-parity",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "tests/test_rule_evaluator.py"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "conert-pyhton",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "257742a1e236a4c231871c5024dfd767b6b247ab91bbdcc3677f5a5d951d1fb7",
+    "bytes": 18100
+  }
+}

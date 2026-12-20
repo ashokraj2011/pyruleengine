@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "workId": "conert-pyhton",
+  "producer": {
+    "phase": "planning",
+    "generation": 1
+  },
+  "consumer": {
+    "phase": "implementation"
+  },
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "257742a1e236a4c231871c5024dfd767b6b247ab91bbdcc3677f5a5d951d1fb7",
+    "bytes": 18100
+  },
+  "policy": {
+    "projection": "approved-summary",
+    "preserve": [
+      "Test strategy",
+      "Risks and rollback"
+    ],
+    "maximumSummaryBytes": 24576,
+    "expansion": "hash-bound-reference",
+    "fallback": "block"
+  },
+  "policySha256": "8c5a791d726ae572bf97fd0139dc9cde5eb51e4c2299c73932aa6860d56e7407",
+  "status": "ready",
+  "summary": {
+    "heading": "Agent brief"
+  },
+  "preserved": [
+    "Test strategy",
+    "Risks and rollback"
+  ],
+  "rendered": {
+    "path": "context/briefs/planning-gen1-for-implementation.md",
+    "sha256": "4b8710a4e6818974c32880f9ad08866e97d74a7753b77b82a38fe455f9a1eacf",
+    "bytes": 4312
+  },
+  "generatedAt": "2026-12-20T22:23:25.330Z",
+  "integritySha256": "2dae8a1ef2ec1170bb9376663dbc548b97012c7b8a54521819316e79dba234fc"
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "workId": "conert-pyhton",
+  "workType": "spec-driven-standard",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "enforce",
+  "recordedAt": "2026-12-20T22:23:25.232Z",
+  "renderedSha256": "f3aa3a6258b070d42b16a8f886a857dae720f98539e4241d8e0088278ca05bf7",
+  "warnings": [],
+  "inputs": [
+    {
+      "phase": "specification",
+      "path": "artifacts/specification/spec.md",
+      "repositoryPath": ".sflow-state/artifacts/specification/spec.md",
+      "optional": false,
+      "maxBytes": null,
+      "status": "captured",
+      "producerStatus": "approved",
+      "producerGeneration": 1,
+      "approvedAt": "2026-12-20T22:20:17.828Z",
+      "approvedBy": null,
+      "approvedSha256": "39d78ec742553a90b328dfa629ce0574430068be114f889fb828ebf74c2bf21c",
+      "sha256": "39d78ec742553a90b328dfa629ce0574430068be114f889fb828ebf74c2bf21c",
+      "bytes": 9956,
+      "source": {
+        "path": ".sflow-state/artifacts/specification/spec.md",
+        "rawSha256": "sha256:39d78ec742553a90b328dfa629ce0574430068be114f889fb828ebf74c2bf21c"
+      },
+      "representation": {
+        "kind": "summary",
+        "sha256": "sha256:cf44df2d36774efd94432aeaf29439c8fa2208471965274563b5d7f2f170289a",
+        "bytes": 7515,
+        "complete": false,
+        "expansionHandle": "sfref:v1:story:conert-pyhton:a97228699392c85b482ba37955a9e739ed53c64ee828b5a8285635959b7f93e8"
+      },
+      "injectedBytes": 7515,
+      "truncated": false,
+      "authoredBytes": 9956,
+      "managedBytesExcluded": 0,
+      "projection": {
+        "kind": "approved-summary",
+        "preserve": [
+          "Actors",
+          "User scenarios",
+          "Failure and empty states",
+          "Permissions",
+          "Boundary conditions",
+          "Requirements",
+          "Non-functional requirements",
+          "Assumptions",
+          "Out of scope"
+        ],
+        "maximumSummaryBytes": 32768,
+        "expansion": "hash-bound-reference",
+        "fallback": "block",
+        "briefPath": "context/briefs/specification-gen1-for-planning.md",
+        "briefSha256": "cf44df2d36774efd94432aeaf29439c8fa2208471965274563b5d7f2f170289a",
+        "expansionHandle": "sfref:v1:story:conert-pyhton:a97228699392c85b482ba37955a9e739ed53c64ee828b5a8285635959b7f93e8"
+      }
+    }
+  ]
+}
