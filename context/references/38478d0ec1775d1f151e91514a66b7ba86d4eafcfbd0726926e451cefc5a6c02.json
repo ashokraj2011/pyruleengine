@@ -1,0 +1,28 @@
+{
+  "artifact": {
+    "generation": 1,
+    "mediaType": "text/markdown",
+    "outputId": "document",
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "phaseId": "specification"
+  },
+  "createdAt": "2026-12-21T12:26:34.840Z",
+  "kind": "governed-reference",
+  "repository": {
+    "id": ".w-6e980b68464f6105094d1225",
+    "origin": "https://github.com/ashokraj2011/pyruleengine.git"
+  },
+  "revision": {
+    "bytes": 13650,
+    "commitSha": "2022390f6b1bff76e407a750d236e84ad763f9b8",
+    "sha256": "f2a9c48869dbf6fb2d1867afe160696cc385e54b8fe69ba35e86c473dd62d955"
+  },
+  "schemaVersion": 1,
+  "subject": {
+    "branch": "migration",
+    "id": "migration",
+    "kind": "story",
+    "subjectRevision": 1
+  },
+  "visibility": "model"
+}
