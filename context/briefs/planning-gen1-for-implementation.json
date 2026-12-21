@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "workId": "x-man",
+  "producer": {
+    "phase": "planning",
+    "generation": 1
+  },
+  "consumer": {
+    "phase": "implementation"
+  },
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "c550f900168a3e35e06987a4737ec0ae8b824e2c28f70dd65f0c6f1f40f571bc",
+    "bytes": 18231
+  },
+  "policy": {
+    "projection": "approved-summary",
+    "preserve": [
+      "Test strategy",
+      "Risks and rollback"
+    ],
+    "maximumSummaryBytes": 24576,
+    "expansion": "hash-bound-reference",
+    "fallback": "block"
+  },
+  "policySha256": "8c5a791d726ae572bf97fd0139dc9cde5eb51e4c2299c73932aa6860d56e7407",
+  "status": "ready",
+  "summary": {
+    "heading": "Agent brief"
+  },
+  "preserved": [
+    "Test strategy",
+    "Risks and rollback"
+  ],
+  "rendered": {
+    "path": "context/briefs/planning-gen1-for-implementation.md",
+    "sha256": "038e84a162f19e9131a46b4d551df2489a8d866ba8c7ac17fe127c4d87ed1995",
+    "bytes": 4066
+  },
+  "generatedAt": "2026-12-21T13:43:51.996Z",
+  "integritySha256": "0cc4688e856d36b2eb54eecfe1a5a2941bdb15167495b6d7eac419c17da3c326"
+}

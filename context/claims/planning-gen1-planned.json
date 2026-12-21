@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-21T13:43:52.018Z",
+  "claims": {
+    "X-MAN:AC-001": {
+      "expectedPaths": [
+        "src/rule_engine/app.py",
+        "src/rule_engine/evaluator.py",
+        "src/rule_engine/repository.py",
+        "src/rule_engine/validator.py"
+      ],
+      "tests": [
+        "tests/test_api.py",
+        "tests/test_batch.py",
+        "tests/test_evaluator.py",
+        "tests/test_operators.py",
+        "tests/test_reference_api.py",
+        "tests/test_stored_rules.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Ported reference cases and added public-contract/behavior parity tests pass."
+    },
+    "X-MAN:REQ-001": {
+      "expectedPaths": [
+        "src/rule_engine/app.py",
+        "src/rule_engine/models.py",
+        "src/rule_engine/service.py"
+      ],
+      "tests": [
+        "tests/test_api.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Every reference route returns expected status and JSON contract."
+    },
+    "X-MAN:REQ-002": {
+      "expectedPaths": [
+        "src/rule_engine/evaluator.py",
+        "src/rule_engine/field_resolver.py",
+        "src/rule_engine/output_template_resolver.py",
+        "src/rule_engine/validator.py",
+        "src/rule_engine/value_comparator.py"
+      ],
+      "tests": [
+        "tests/test_evaluator.py",
+        "tests/test_field_resolution.py",
+        "tests/test_property_evaluator.py",
+        "tests/test_validation.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Logical/operator/path/output/trace and missing/null semantics match the reference."
+    },
+    "X-MAN:REQ-003": {
+      "expectedPaths": [
+        "src/rule_engine/app.py",
+        "src/rule_engine/repository.py",
+        "src/rule_engine/service.py"
+      ],
+      "tests": [
+        "tests/test_stored_rules.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Create/list/get/update/delete/evaluate preserve IDs, validation, ordering and not-found outcomes."
+    },
+    "X-MAN:REQ-004": {
+      "expectedPaths": [
+        "src/rule_engine/evaluator.py",
+        "src/rule_engine/service.py"
+      ],
+      "tests": [
+        "tests/test_batch.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Upfront validation, stable priority, summaries, traces and early stop match the contract."
+    },
+    "X-MAN:REQ-005": {
+      "expectedPaths": [
+        "src/rule_engine/app.py",
+        "src/rule_engine/validator.py",
+        "src/rule_engine/value_comparator.py"
+      ],
+      "tests": [
+        "tests/test_operators.py",
+        "tests/test_validation.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Validation and operator metadata match the reference, including aliases and value requirements."
+    },
+    "X-MAN:REQ-006": {
+      "expectedPaths": [],
+      "tests": [
+        "tests/test_reference_api.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Five existing API cases are ported and pass with their expected outcomes."
+    }
+  },
+  "supportingFiles": [
+    "pyproject.toml"
+  ],
+  "supportingFileDetails": [
+    {
+      "path": "pyproject.toml",
+      "class": "build-configuration",
+      "reason": "defines the new Python package, runtime dependencies, and pytest/test-client configuration."
+    }
+  ],
+  "verificationContracts": [
+    {
+      "clauseId": "X-MAN:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "api-parity",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "tests/test_reference_api.py"
+          },
+          "requiredAssurance": "module-observed"
+        }
+      ]
+    }
+  ],
+  "workId": "x-man",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "c550f900168a3e35e06987a4737ec0ae8b824e2c28f70dd65f0c6f1f40f571bc",
+    "bytes": 18231
+  }
+}

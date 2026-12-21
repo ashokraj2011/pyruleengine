@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "workId": "x-man",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "when-needed",
+  "promptPath": "context/prompts/planning-gen1.md",
+  "promptSha256": "2b7d4834b6f2cf10b9e28081469a2cec0fc84088ae386a84a82b5c06e375bdda",
+  "groundingRecordPath": "context/planning-gen1.json",
+  "groundingRecordSha256": "50de2f6abca66c4613ed7ae707b4f1d9cc41c1a06577031773f98c27b9541cf9",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Which framework should the implementation plan target? My proposal is FastAPI for the JSON API; this is a planning choice, not a requirement already fixed by the specification.",
+      "answer": "FastAPI",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-21T13:40:35.919Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "agent": "architect"
+}
