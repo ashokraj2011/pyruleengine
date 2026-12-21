@@ -760,17 +760,6 @@ phases:
     because:
       approval.automatic: Release changes no code, so SFlow approves it when its reviewer says ready, every check passed and nothing is open; anything else goes to a person, and a team keeps a person with automatic off.
       clarification.mode: Release compiles final evidence and conformance verdicts without asking new questions.
-  careful-change:
-    intent: code
-    label: Careful change
-    description: Runs Careful change, the user-defined agent from the careful-change folder.
-    defaultTemplate: common/careful-change.md
-    artifact: { path: artifacts/careful-change/careful-change.md, kind: careful-change, minimumBytes: 200 }
-    generation: { task: code }
-    writeScope: source-and-artifact
-    inputs: []
-    approval: { authorities: [engineering-reviewers], minimum: 1 }
-    clarification: { mode: when-needed, maxQuestions: 5 }
   test-run:
     intent: test
     label: Run the tests
