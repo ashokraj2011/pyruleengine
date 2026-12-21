@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "kind": "return-locator",
+  "workId": "x-man",
+  "capabilityId": "pythonr-ruleegine",
+  "originRepositoryId": "pyruleengine",
+  "repositories": [
+    {
+      "id": "pyruleengine",
+      "remote": "origin",
+      "required": true,
+      "url": "https://github.com/ashokraj2011/pyruleengine.git",
+      "fingerprint": "075cf5dcc00458f98d5b9c53d5e2a895ae182993206c8dca093e35fc7ea13534",
+      "portability": "portable"
+    }
+  ],
+  "lifecycleRef": "refs/heads/x-man",
+  "workBranchRef": "refs/heads/x-man",
+  "configuration": {
+    "sha256": "031d5cf54d1f7265d87ef5f05216a397c6b61abd5647c6a631d3bc584ec3bfda",
+    "branch": "sflow/config",
+    "commit": "8049a08138ea5c3a40ef9bc0d804f4201d1f7ca5"
+  },
+  "cloneStrategy": "existing-or-clone",
+  "integritySha256": "e8841dcd8410cabc6cc06c062a26cb2e188cadb2c1844be1b9a1f61b194d1a21"
+}
