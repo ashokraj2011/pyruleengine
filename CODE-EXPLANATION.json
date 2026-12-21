@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 1,
+  "kind": "sflow-code-explanation-artifact",
+  "workId": "conert-pyhton",
+  "phase": "implementation",
+  "baseline": "66eb7151a21ab24209e8bc4fa4802cfd8ffd1e4c",
+  "explanationSetSha256": "sha256:4201a9d636812a7eae5d8049180522346ea495e8f45ec445f8ece6725ac81c85",
+  "explanation": {
+    "schemaVersion": 1,
+    "kind": "comprehension-code-explanation",
+    "mode": "observe-only",
+    "authoritative": false,
+    "authority": "none",
+    "lifecycleGate": false,
+    "status": "available",
+    "reason": null,
+    "candidate": {
+      "binding": "repository-change-set-compatibility",
+      "sha256": "sha256:9e058207762daed7128e5bcf9da430f46a336ebab0b2e2f7ef7213aeb3fdce75",
+      "truth": "working-tree",
+      "context": {
+        "workId": "conert-pyhton",
+        "phase": "implementation",
+        "base": "66eb7151a21ab24209e8bc4fa4802cfd8ffd1e4c",
+        "source": "generation-intent"
+      }
+    },
+    "scope": {
+      "policy": "application-code",
+      "hiddenEntries": 24,
+      "hiddenGroups": [
+        {
+          "group": "app/__pycache__",
+          "entries": 2
+        },
+        {
+          "group": "conert_pyhton.egg-info/dependency_links.txt",
+          "entries": 1
+        },
+        {
+          "group": "conert_pyhton.egg-info/PKG-INFO",
+          "entries": 1
+        },
+        {
+          "group": "conert_pyhton.egg-info/requires.txt",
+          "entries": 1
+        },
+        {
+          "group": "conert_pyhton.egg-info/SOURCES.txt",
+          "entries": 1
+        },
+        {
+          "group": "conert_pyhton.egg-info/top_level.txt",
+          "entries": 1
+        },
+        {
+          "group": "pyruleengine.egg-info/dependency_links.txt",
+          "entries": 1
+        },
+        {
+          "group": "pyruleengine.egg-info/PKG-INFO",
+          "entries": 1
+        },
+        {
+          "group": "pyruleengine.egg-info/requires.txt",
+          "entries": 1
+        },
+        {
+          "group": "pyruleengine.egg-info/SOURCES.txt",
+          "entries": 1
+        },
+        {
+          "group": "pyruleengine.egg-info/top_level.txt",
+          "entries": 1
+        },
+        {
+          "group": "python_rule_engine.egg-info/dependency_links.txt",
+          "entries": 1
+        },
+        {
+          "group": "python_rule_engine.egg-info/PKG-INFO",
+          "entries": 1
+        },
+        {
+          "group": "python_rule_engine.egg-info/requires.txt",
+          "entries": 1
+        },
+        {
+          "group": "python_rule_engine.egg-info/SOURCES.txt",
+          "entries": 1
+        },
+        {
+          "group": "python_rule_engine.egg-info/top_level.txt",
+          "entries": 1
+        },
+        {
+          "group": "ruleengine/__pycache__",
+          "entries": 5
+        },
+        {
+          "group": "tests/__pycache__",
+          "entries": 2
+        }
+      ]
+    },
+    "query": {
+      "type": "all",
+      "value": null,
+      "status": "available",
+      "reason": null
+    },
+    "sources": {
+      "manifestSha256": "sha256:489d252630a54cb63ce25d93092a3feae5d7c9a5789d4b0851be9b0f5a7d6ec7",
+      "diffPreviewSha256": null,
+      "cachedStructureSha256": "sha256:92dcbfbe5012256d8143405e7e262780fe7c295a2377912cce5013585fe72cbc",
+      "evidenceProjectionSha256": "sha256:0464312289d5f5bc742253614c5bf7c29b77e569e5a89714df777285908563f6",
+      "graphSha256": "sha256:8d0248f25e8ff1231ce09b04cad172b2b6a6d7d5e9331cfdc257624c597a4b9c"
+    },
+    "whyEachChange": [
+      {
+        "unitId": "O-001",
+        "unitKind": "untracked-region-opaque",
+        "explanationStatus": "opaque",
+        "regionId": "REG-BD963570A80F13BA4E44",
+        "regionSha256": "sha256:bd963570a80f13ba4e44baaf78df56fb8f4afa21a39b34fadfd32fb03177f135",
+        "sourceChangeId": "sha256:4ccafbd2d3ed37ca14f0fbb6a9dd1d8655ee61d32af516d6ff1f3e7f7ae32959",
+        "operation": "added",
+        "location": {
+          "pathBefore": null,
+          "pathAfter": "app/__init__.py"
+        },
+        "hunk": null,
+        "opacity": {
+          "status": "opaque",
+          "reason": "untracked-content-not-projected"
+        },
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "opaque-change-unit"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:89d058e9ee1a3ed5eb76b8c561ec721001c98f62b10ac93161b1f8bb01914765"
+      },
+      {
+        "unitId": "O-002",
+        "unitKind": "untracked-region-opaque",
+        "explanationStatus": "opaque",
+        "regionId": "REG-1E11740F5C30652664B8",
+        "regionSha256": "sha256:1e11740f5c30652664b855e9b3702fc95351b9263f5df3bbc46389635174bf26",
+        "sourceChangeId": "sha256:f1283662ce78b2a0e82ea5cb43a54dc95cba67005a84c784af28bc1b69d96d32",
+        "operation": "added",
+        "location": {
+          "pathBefore": null,
+          "pathAfter": "app/main.py"
+        },
+        "hunk": null,
+        "opacity": {
+          "status": "opaque",
+          "reason": "untracked-content-not-projected"
+        },
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "opaque-change-unit"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:89f1e5e2c06e26b6671976bcbbc44e1fe120dd2bd16fa999ac2d58e4aff09ae6"
+      },
+      {
+        "unitId": "O-003",
+        "unitKind": "untracked-region-opaque",
+        "explanationStatus": "opaque",
+        "regionId": "REG-1EF43A672A2E61BFAD7F",
+        "regionSha256": "sha256:1ef43a672a2e61bfad7f42af632b4738134c384eeb617977aee64f24111d20d7",
+        "sourceChangeId": "sha256:777c70d8bdd652f7c0c5f8e0e5fbbda05618332293447cf426ac6fc78c98de85",
+        "operation": "added",
+        "location": {
+          "pathBefore": null,
+          "pathAfter": "pytest.ini"
+        },
+        "hunk": null,
+        "opacity": {
+          "status": "opaque",
+          "reason": "untracked-content-not-projected"
+        },
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "opaque-change-unit"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:78648f4148cc631d588cdc0dce34493ac530af44d7c08f03c55dfa14eae7b5e9"
+      },
+      {
+        "unitId": "O-004",
+        "unitKind": "untracked-region-opaque",
+        "explanationStatus": "opaque",
+        "regionId": "REG-F76B6333EAACCB536C6B",
+        "regionSha256": "sha256:f76b6333eaaccb536c6b939621275b6e8372f3ba197c7975523b0983d3f5c920",
+        "sourceChangeId": "sha256:f15841ca427ef4c24ad010ecf65f4f86ce4f2e25d5eb9c9eadca863b59a80a4a",
+        "operation": "added",
+        "location": {
+          "pathBefore": null,
+          "pathAfter": "ruleengine/__init__.py"
+        },
+        "hunk": null,
+        "opacity": {
+          "status": "opaque",
+          "reason": "untracked-content-not-projected"
+        },
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "opaque-change-unit"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:45ce771562fa9d8ec06fcbf7afec8993a90109e533c8a2d27ecf74a325e3b4eb"
+      },
+      {
+        "unitId": "O-005",
+        "unitKind": "untracked-region-opaque",
+        "explanationStatus": "opaque",
+        "regionId": "REG-1C369650CC487FC011C3",
+        "regionSha256": "sha256:1c369650cc487fc011c3db72b056dceb13bba58b788d70ca3071d63c41099d9d",
+        "sourceChangeId": "sha256:12089ac594b2edf7a050997cd1483997d75228e0191da70041e5514d91d4d5c7",
+        "operation": "added",
+        "location": {
+          "pathBefore": null,
+          "pathAfter": "ruleengine/evaluator.py"
+        },
+        "hunk": null,
+        "opacity": {
+          "status": "opaque",
+          "reason": "untracked-content-not-projected"
+        },
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "opaque-change-unit"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:09aa8119aef5684c5c347ee74ed4df75b5e96a94ae56d1b282d5c6b5c3d1c38a"
+      },
+      {
+        "unitId": "O-006",
+        "unitKind": "untracked-region-opaque",
+        "explanationStatus": "opaque",
+        "regionId": "REG-4571DCD6EBF04C66AE31",
+        "regionSha256": "sha256:4571dcd6ebf04c66ae31e36ba601883fac7ac96acde485d76586cfe04dc500d8",
+        "sourceChangeId": "sha256:0d8fbf80e68f826c37c51d63dca41e0ce344b06ac6f0ccde69778a10575feb38",
+        "operation": "added",
+        "location": {
+          "pathBefore": null,
+          "pathAfter": "ruleengine/models.py"
+        },
+        "hunk": null,
+        "opacity": {
+          "status": "opaque",
+          "reason": "untracked-content-not-projected"
+        },
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "opaque-change-unit"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:5c0555697230d7efd4865f53b091f86c958de4228f0ccea4b5916efc38c66eb7"
+      },
+      {
+        "unitId": "O-007",
+        "unitKind": "untracked-region-opaque",
+        "explanationStatus": "opaque",
+        "regionId": "REG-29DB628B701593391F77",
+        "regionSha256": "sha256:29db628b701593391f77a39eedb354cd7e259b2faf80f5cd46775fbda7fcae3b",
+        "sourceChangeId": "sha256:2a0dedb70b45fb560053ac9751362e6e3473d6712dbf40aa3666236ee406553a",
+        "operation": "added",
+        "location": {
+          "pathBefore": null,
+          "pathAfter": "ruleengine/repository.py"
+        },
+        "hunk": null,
+        "opacity": {
+          "status": "opaque",
+          "reason": "untracked-content-not-projected"
+        },
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "opaque-change-unit"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:c5b617aaa161b4bf9511f5916273290c2b18f0424dac512ad1428b3827baf59f"
+      },
+      {
+        "unitId": "O-008",
+        "unitKind": "untracked-region-opaque",
+        "explanationStatus": "opaque",
+        "regionId": "REG-92E96D61688BD5FA9BB1",
+        "regionSha256": "sha256:92e96d61688bd5fa9bb193cd31ddfe0667e6af24eaa0cb06764b87fd9a72f5c9",
+        "sourceChangeId": "sha256:2851782399a312721a092e47ab5d1e0feecb05a1e6d917164b78471bf5ffa506",
+        "operation": "added",
+        "location": {
+          "pathBefore": null,
+          "pathAfter": "ruleengine/service.py"
+        },
+        "hunk": null,
+        "opacity": {
+          "status": "opaque",
+          "reason": "untracked-content-not-projected"
+        },
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "opaque-change-unit"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:6fa685d8316dbb9c7fc0b42836a41c54f994a80071b6631fd6c9609ca656fd1c"
+      },
+      {
+        "unitId": "O-009",
+        "unitKind": "untracked-region-opaque",
+        "explanationStatus": "opaque",
+        "regionId": "REG-0CD2E6FE359FA06F5194",
+        "regionSha256": "sha256:0cd2e6fe359fa06f519498fe45454312234f5bb218887e3b739852165c054f05",
+        "sourceChangeId": "sha256:79ccda9f900ac0af10216b1bd77b03e636183bf5b6912c72f6f5c27b6e082101",
+        "operation": "added",
+        "location": {
+          "pathBefore": null,
+          "pathAfter": "tests/test_api.py"
+        },
+        "hunk": null,
+        "opacity": {
+          "status": "opaque",
+          "reason": "untracked-content-not-projected"
+        },
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "opaque-change-unit"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:c8d798759e4ebb4d2a9243cad7d1444cf62a5202e4034e6a72728ac2f56dc387"
+      },
+      {
+        "unitId": "O-010",
+        "unitKind": "untracked-region-opaque",
+        "explanationStatus": "opaque",
+        "regionId": "REG-D584DE10B50C4321220E",
+        "regionSha256": "sha256:d584de10b50c4321220e28e8963f2f4f37ba335fffbf7b49c2ea4deeaa562857",
+        "sourceChangeId": "sha256:658fbc7921ba4f4bafdf59c1deecc6d1e0b985779da9a118ad385574eee399b5",
+        "operation": "added",
+        "location": {
+          "pathBefore": null,
+          "pathAfter": "tests/test_rule_evaluator.py"
+        },
+        "hunk": null,
+        "opacity": {
+          "status": "opaque",
+          "reason": "untracked-content-not-projected"
+        },
+        "declarations": [],
+        "structure": {
+          "status": "unavailable",
+          "reason": "opaque-change-unit"
+        },
+        "cause": {
+          "status": "unavailable",
+          "reason": "hunk-cause-authority-unavailable",
+          "clauseIds": [],
+          "references": []
+        },
+        "explanationUnitSha256": "sha256:5c6f3d19ae121f7d51fcdab642fbb8a067eefd7b6138a009cbe85a3c6e846e49"
+      }
+    ],
+    "impact": {
+      "status": "unavailable",
+      "reason": "repository-impact-not-projected",
+      "truth": null,
+      "callers": [],
+      "importers": [],
+      "tests": [],
+      "contracts": []
+    },
+    "proof": {
+      "status": "unavailable",
+      "reason": "candidate-bound-hunk-proof-not-projected",
+      "vocabulary": [
+        "passed-current",
+        "ready",
+        "owed",
+        "stale"
+      ],
+      "clauses": [],
+      "records": []
+    },
+    "counts": {
+      "regions": 10,
+      "trackedFiles": 0,
+      "untrackedRegions": 10,
+      "unclassifiedRegions": 0,
+      "diffHunks": 0,
+      "opaqueUnits": 10,
+      "explanationUnits": 10,
+      "declarationLinks": 0,
+      "causeBoundHunks": 0,
+      "unexplainedHunks": 0,
+      "returnedUnits": 10,
+      "returnedHunks": 0,
+      "returnedOpaqueUnits": 10
+    },
+    "availability": {
+      "diff": {
+        "status": "unavailable",
+        "reason": "no-tracked-regions"
+      },
+      "structure": {
+        "status": "not-applicable",
+        "reason": "no-text-hunks",
+        "sourceStatus": "unavailable"
+      },
+      "cause": {
+        "status": "unavailable",
+        "reason": "hunk-cause-authority-unavailable"
+      },
+      "impact": {
+        "status": "unavailable",
+        "reason": "repository-impact-not-projected",
+        "truth": null
+      },
+      "proof": {
+        "status": "unavailable",
+        "reason": "candidate-bound-hunk-proof-not-projected"
+      }
+    },
+    "unexplained": {
+      "reason": "durable-hunk-cause-authority-unavailable",
+      "hunkIds": [],
+      "opaqueUnitIds": [
+        "O-001",
+        "O-002",
+        "O-003",
+        "O-004",
+        "O-005",
+        "O-006",
+        "O-007",
+        "O-008",
+        "O-009",
+        "O-010"
+      ]
+    },
+    "explanationSetSha256": "sha256:4201a9d636812a7eae5d8049180522346ea495e8f45ec445f8ece6725ac81c85",
+    "explanationSha256": "sha256:a236490414fe9ca33fd98beaf0f21cc367ef9d2312230076b95281ef95b6e063"
+  }
+}

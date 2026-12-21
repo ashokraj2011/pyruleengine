@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 5,
+  "kind": "test-execution",
+  "attemptId": "TA-7834bf44f67b98f01fd8",
+  "nonce": "3262faba4259f657c2aab73d7c1671c7",
+  "parentAttemptId": null,
+  "purpose": "preflight",
+  "workId": "conert-pyhton",
+  "phase": "implementation",
+  "generation": 1,
+  "actionId": "fe5cf477-c540-4258-91d0-f2385910492d",
+  "commandId": ".-python-tests",
+  "commandSha256": "sha256:1eecf8a15bc45b8f0d2150bbb41456ce80e4bc87661c9cc6673197b218060dbb",
+  "argvSha256": "e61e5da91a49effcd0102e68bd8f2b338c3bf39502bc3aa364849607d613e7cc",
+  "selection": {
+    "selection": "module",
+    "gaps": [],
+    "selectionSha256": "sha256:45ae9b24895798276e6ad7901fbf26227f4ce86d412c7159260d7e079b6e7a0f"
+  },
+  "environment": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "ci": "1",
+    "removed": [],
+    "declaredSha256": null,
+    "toolchain": {
+      "pytest": "9.0.3",
+      "python": "3.12.8"
+    },
+    "host": "node 26.12.0"
+  },
+  "environmentSha256": "sha256:f9e094524b58e92f29d0fec51866fbebd6471e9687baf813e6528e934596efb6",
+  "platform": "darwin",
+  "workingDirectory": ".",
+  "affectedRoots": [
+    "."
+  ],
+  "adapter": "junit-xml",
+  "profile": "pytest-junit-v1",
+  "candidate": {
+    "commit": "66eb7151a21ab24209e8bc4fa4802cfd8ffd1e4c",
+    "treeSha256": "sha256:587877811a23f40c4227f8b915fa4df374de2b241a08b8c8a14d76614aba81f4",
+    "codeTreeSha256": "sha256:587877811a23f40c4227f8b915fa4df374de2b241a08b8c8a14d76614aba81f4"
+  },
+  "process": {
+    "status": "passed",
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "infrastructureUnavailable": false,
+    "startedAt": "2026-12-21T03:19:37.766Z",
+    "completedAt": "2026-12-21T03:19:40.729Z"
+  },
+  "status": "passed",
+  "terminal": true,
+  "exitCode": 0,
+  "timedOut": false,
+  "skipped": false,
+  "suppressed": false,
+  "tests": {
+    "discovered": 8,
+    "passed": 8,
+    "failed": 0,
+    "skipped": 0
+  },
+  "result": {
+    "path": ".sflow/results/python-tests.xml",
+    "sha256": "c64c9aed4f40fed58c897aae66c0bae234787a5c984876e6348a9e6f257f3223",
+    "bytes": 1017,
+    "files": [
+      {
+        "sourcePath": ".sflow/results/python-tests.xml",
+        "sha256": "c64c9aed4f40fed58c897aae66c0bae234787a5c984876e6348a9e6f257f3223",
+        "bytes": 1017
+      }
+    ]
+  },
+  "rawReports": [
+    {
+      "path": "context/code-delivery/tests/raw/c64c9aed4f40fed58c897aae66c0bae234787a5c984876e6348a9e6f257f3223.xml",
+      "sha256": "c64c9aed4f40fed58c897aae66c0bae234787a5c984876e6348a9e6f257f3223",
+      "bytes": 1017
+    }
+  ],
+  "occurrences": [
+    {
+      "className": "tests.test_api",
+      "name": "test_matches_nested_rule_and_resolves_output",
+      "outcome": "passed",
+      "durationMs": 41
+    },
+    {
+      "className": "tests.test_api",
+      "name": "test_invalid_rule_returns_400",
+      "outcome": "passed",
+      "durationMs": 1
+    },
+    {
+      "className": "tests.test_api",
+      "name": "test_stored_rule_lifecycle",
+      "outcome": "passed",
+      "durationMs": 5
+    },
+    {
+      "className": "tests.test_rule_evaluator",
+      "name": "test_nested_rule_and_output",
+      "outcome": "passed",
+      "durationMs": 0
+    },
+    {
+      "className": "tests.test_rule_evaluator",
+      "name": "test_no_match_output",
+      "outcome": "passed",
+      "durationMs": 0
+    },
+    {
+      "className": "tests.test_rule_evaluator",
+      "name": "test_wildcard_and_contains",
+      "outcome": "passed",
+      "durationMs": 0
+    },
+    {
+      "className": "tests.test_rule_evaluator",
+      "name": "test_invalid_rule",
+      "outcome": "passed",
+      "durationMs": 0
+    },
+    {
+      "className": "tests.test_rule_evaluator",
+      "name": "test_comparator_property_200_runs",
+      "outcome": "passed",
+      "durationMs": 0
+    }
+  ],
+  "reportError": null,
+  "assurance": "module-executed",
+  "dependencies": {
+    "lockfiles": [],
+    "runtime": {
+      "pytest": "9.0.3",
+      "python": "3.12.8"
+    },
+    "sha256": "sha256:9c8f2f39a15828771af2158c245a119c92f670f79ed88cf33816156e8f662f59"
+  },
+  "testPolicySha256": "sha256:ef89a8a3d0fa9fe6021cdd8f016f90ccbcb6b26fadc8f4c8e7318eefe0986a8f",
+  "coverage": {
+    "status": "measured",
+    "format": "lcov",
+    "sourcePath": "python:stdlib-coverage",
+    "capturedBy": "zero-edit-python",
+    "lines": {
+      "executable": 603,
+      "covered": 439
+    },
+    "changed": {
+      "base": "66eb7151a21ab24209e8bc4fa4802cfd8ffd1e4c",
+      "files": [
+        {
+          "path": "app/__init__.py",
+          "inReport": true,
+          "executable": 1,
+          "covered": 1,
+          "coveredLines": "1",
+          "uncoveredLines": ""
+        },
+        {
+          "path": "app/main.py",
+          "inReport": true,
+          "executable": 73,
+          "covered": 41,
+          "coveredLines": "3,5,16,18-19,22-23,27-28,32-37,40-41,48-49,53-56,61-62,66-67,74-75,84-85,93-98,101-102,106-107",
+          "uncoveredLines": "24,29,42-45,50,57-58,63,68-71,76-81,86-90,103,108-113"
+        },
+        {
+          "path": "ruleengine/__init__.py",
+          "inReport": true,
+          "executable": 1,
+          "covered": 1,
+          "coveredLines": "1",
+          "uncoveredLines": ""
+        },
+        {
+          "path": "ruleengine/evaluator.py",
+          "inReport": true,
+          "executable": 317,
+          "covered": 213,
+          "coveredLines": "4-8,10,20-23,25,27-33,36-40,42-43,46-47,53-54,56-62,64-65,67-74,76-77,80-86,88,91-94,96,99-100,102-105,107,109,111-116,118,120-123,126-129,131-137,148-160,163-168,170-176,178-182,186,188-189,191-197,200,202-208,210-218,220,222-223,230,247-252,254-266,268,270-278,280-284,291,293-295,303-305,312-318,320-322,329-331,345,347-351",
+          "uncoveredLines": "24,34-35,44,48-50,55,63,66,75,87,95,97,106,108,110,117,119,138-146,169,183-185,209,219,221,224-228,231-245,285-288,290,296-301,306-310,323-327,332-340,342-343,352-368"
+        },
+        {
+          "path": "ruleengine/models.py",
+          "inReport": true,
+          "executable": 57,
+          "covered": 57,
+          "coveredLines": "2-3,6-14,16-17,20-27,30-33,36-44,47-51,54-59,62-64,67-69,72-75,78-79",
+          "uncoveredLines": ""
+        },
+        {
+          "path": "ruleengine/repository.py",
+          "inReport": true,
+          "executable": 15,
+          "covered": 12,
+          "coveredLines": "2,5-7,9-10,12-13,15-16,18,21",
+          "uncoveredLines": "11,19,22"
+        },
+        {
+          "path": "ruleengine/service.py",
+          "inReport": true,
+          "executable": 55,
+          "covered": 31,
+          "coveredLines": "3-4,6-7,18,21-25,27-28,30,42,45-47,49,51,53,56-60,62,71,75-77,79",
+          "uncoveredLines": "31-39,43,48,50,54,63-69,72-73,80-81"
+        }
+      ]
+    },
+    "report": {
+      "path": "context/code-delivery/tests/raw/b6c40997ac2709fe353353b5929276171146cb7939fb294cec774f7ad6f01285.info",
+      "sha256": "b6c40997ac2709fe353353b5929276171146cb7939fb294cec774f7ad6f01285",
+      "bytes": 5384
+    }
+  },
+  "pin": {
+    "commandId": ".-python-tests",
+    "source": {
+      "kind": "inferred"
+    },
+    "argv": [
+      "python3",
+      "-B",
+      "-m",
+      "pytest",
+      "-p",
+      "no:cacheprovider",
+      "--junitxml=.sflow/results/python-tests.xml"
+    ],
+    "workingDirectory": ".",
+    "affectedRoots": [
+      "."
+    ],
+    "adapter": "junit-xml",
+    "definition": [
+      {
+        "path": "pytest.ini",
+        "selector": null,
+        "sha256": "efcce6f55356a0fdaf6f9631b9d9a9a92fd1caba8ddce5809b8a77bb998cc3ba"
+      }
+    ],
+    "definitionVersion": 3,
+    "sha256": "sha256:c14e13f4cae9b852a9b86077492b8f341682afba0ab42735fb936ea8035247a2"
+  },
+  "narrowing": {
+    "reasons": [],
+    "filters": [],
+    "focused": [],
+    "skipped": 0,
+    "discovered": 8,
+    "baseline": null,
+    "shortfall": 0
+  }
+}

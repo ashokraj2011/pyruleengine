@@ -1,0 +1,422 @@
+{
+  "schema": "step-dependencies/v1",
+  "workId": "conert-pyhton",
+  "phase": "implementation",
+  "generation": 1,
+  "publishedAt": "2026-12-21T03:21:55.299Z",
+  "scopeRevision": {
+    "revision": 1,
+    "revisionSha256": "sha256:1790ed32ef08369c8172f03e6163278937a015e9aa187e8e9ba6e8e20be91e69"
+  },
+  "receipt": {
+    "path": "context/implementation-gen1.json",
+    "sha256": "sha256:d1a68605913f3b64f9707c6f6fe7392e9ad954bf426a00c07d40eaece23a5991"
+  },
+  "claimMaps": [
+    {
+      "phase": "planning",
+      "kind": "planned",
+      "generation": 1,
+      "path": "context/claims/planning-gen1-planned.json",
+      "sha256": "15cf892697842db12cac9eabf7818076446028d006d1cac8cb9d41c93f024b33"
+    }
+  ],
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:bdcaa2fac53bc4a2c2ca0bc44d4b556e807685170d28976239363dbfc9b1b47e"
+  },
+  "edges": [
+    {
+      "kind": "input",
+      "clause": "CONERT-PYHTON:AC-001",
+      "statementSha256": "767d2f17b9ac41b5a8e13b4cbcffe2725b0ac0728bb2b7d96ade336faf393bb3"
+    },
+    {
+      "kind": "input",
+      "clause": "CONERT-PYHTON:AC-002",
+      "statementSha256": "cab30d3b42e4e24f4931b2fd308183fa2ac6d8dde214a352c81ceef270a470e8"
+    },
+    {
+      "kind": "input",
+      "clause": "CONERT-PYHTON:BEH-001",
+      "statementSha256": "375ec2bb801f625dcb73a5b5ecfab4fb16961bda8795523ccbb6979dc1a43a25"
+    },
+    {
+      "kind": "input",
+      "clause": "CONERT-PYHTON:CON-001",
+      "statementSha256": "49e800309d146be1280d6ca0473f277c3e2e0e0f67a3b98001293cef91ad4b64"
+    },
+    {
+      "kind": "input",
+      "clause": "CONERT-PYHTON:IFC-001",
+      "statementSha256": "a4364f1230ccb1fdb325941f60d179d05ea421b64da673308c2cf2dca7807325"
+    },
+    {
+      "kind": "input",
+      "clause": "CONERT-PYHTON:REQ-001",
+      "statementSha256": "432b0cdc11be4b788b75901e746a0dbeb83520e983a4da824a5d8ad2e651e8e6"
+    },
+    {
+      "kind": "input",
+      "clause": "CONERT-PYHTON:REQ-002",
+      "statementSha256": "95ded84cee487e81a30ce10809cdaaab708e938f180fbe40a7d158379e1019de"
+    },
+    {
+      "kind": "input",
+      "clause": "CONERT-PYHTON:REQ-003",
+      "statementSha256": "a900c7993df7154ef8c64db1b50b749f32cea4052e1a41417cb8f4a0f5422045"
+    },
+    {
+      "kind": "input",
+      "clause": "CONERT-PYHTON:REQ-004",
+      "statementSha256": "5ef8b23729e55b283d06a03d9899d11beef04d6393527746f7816b0e265086d6"
+    },
+    {
+      "kind": "claim",
+      "clause": "CONERT-PYHTON:AC-001"
+    },
+    {
+      "kind": "claim",
+      "clause": "CONERT-PYHTON:AC-002"
+    },
+    {
+      "kind": "claim",
+      "clause": "CONERT-PYHTON:BEH-001"
+    },
+    {
+      "kind": "claim",
+      "clause": "CONERT-PYHTON:CON-001"
+    },
+    {
+      "kind": "claim",
+      "clause": "CONERT-PYHTON:IFC-001"
+    },
+    {
+      "kind": "claim",
+      "clause": "CONERT-PYHTON:REQ-001"
+    },
+    {
+      "kind": "claim",
+      "clause": "CONERT-PYHTON:REQ-002"
+    },
+    {
+      "kind": "claim",
+      "clause": "CONERT-PYHTON:REQ-003"
+    },
+    {
+      "kind": "claim",
+      "clause": "CONERT-PYHTON:REQ-004"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:AC-001",
+      "path": "ruleengine/evaluator.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:AC-001",
+      "path": "ruleengine/service.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:AC-001",
+      "path": "tests/test_api.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:AC-001",
+      "path": "tests/test_rule_evaluator.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:AC-002",
+      "path": "app/main.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:AC-002",
+      "path": "ruleengine/evaluator.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:AC-002",
+      "path": "ruleengine/service.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:AC-002",
+      "path": "tests/test_api.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:AC-002",
+      "path": "tests/test_rule_evaluator.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:BEH-001",
+      "path": "app/main.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:BEH-001",
+      "path": "ruleengine/evaluator.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:BEH-001",
+      "path": "ruleengine/service.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:BEH-001",
+      "path": "tests/test_api.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:BEH-001",
+      "path": "tests/test_rule_evaluator.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:IFC-001",
+      "path": "app/main.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:IFC-001",
+      "path": "tests/test_api.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-001",
+      "path": "ruleengine/evaluator.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-001",
+      "path": "ruleengine/models.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-001",
+      "path": "ruleengine/repository.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-001",
+      "path": "ruleengine/service.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-001",
+      "path": "tests/test_api.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-001",
+      "path": "tests/test_rule_evaluator.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-002",
+      "path": "app/main.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-002",
+      "path": "ruleengine/models.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-002",
+      "path": "ruleengine/service.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-002",
+      "path": "tests/test_api.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-002",
+      "path": "tests/test_rule_evaluator.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-003",
+      "path": "ruleengine/evaluator.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-003",
+      "path": "ruleengine/models.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-003",
+      "path": "tests/test_rule_evaluator.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-004",
+      "path": "app/main.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-004",
+      "path": "ruleengine/evaluator.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-004",
+      "path": "ruleengine/service.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-004",
+      "path": "tests/test_api.py"
+    },
+    {
+      "kind": "path",
+      "clause": "CONERT-PYHTON:REQ-004",
+      "path": "tests/test_rule_evaluator.py"
+    },
+    {
+      "kind": "test",
+      "clause": "CONERT-PYHTON:AC-001",
+      "test": "tests/test_rule_evaluator.py"
+    },
+    {
+      "kind": "test",
+      "clause": "CONERT-PYHTON:AC-002",
+      "test": "tests/test_api.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:AC-001",
+      "path": "ruleengine/evaluator.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:AC-001",
+      "path": "ruleengine/service.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:AC-002",
+      "path": "app/main.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:AC-002",
+      "path": "ruleengine/evaluator.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:AC-002",
+      "path": "ruleengine/service.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:BEH-001",
+      "path": "app/main.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:BEH-001",
+      "path": "ruleengine/evaluator.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:BEH-001",
+      "path": "ruleengine/service.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:IFC-001",
+      "path": "app/main.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:REQ-001",
+      "path": "ruleengine/evaluator.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:REQ-001",
+      "path": "ruleengine/models.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:REQ-001",
+      "path": "ruleengine/repository.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:REQ-001",
+      "path": "ruleengine/service.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:REQ-002",
+      "path": "app/main.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:REQ-002",
+      "path": "ruleengine/models.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:REQ-002",
+      "path": "ruleengine/service.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:REQ-003",
+      "path": "ruleengine/evaluator.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:REQ-003",
+      "path": "ruleengine/models.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:REQ-004",
+      "path": "app/main.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:REQ-004",
+      "path": "ruleengine/evaluator.py"
+    },
+    {
+      "kind": "binding",
+      "clause": "CONERT-PYHTON:REQ-004",
+      "path": "ruleengine/service.py"
+    },
+    {
+      "kind": "citation",
+      "clause": "CONERT-PYHTON:CON-001",
+      "path": ".sflow-state/artifacts/evidence/conert-pyhton-con-001.txt"
+    },
+    {
+      "kind": "citation",
+      "clause": "CONERT-PYHTON:CON-001",
+      "path": ".sflow-state/artifacts/implementation/implementation-summary.md"
+    }
+  ],
+  "unclaimedPaths": [],
+  "supportingPaths": [
+    "app/__init__.py",
+    "pytest.ini",
+    "ruleengine/__init__.py"
+  ],
+  "coverage": {
+    "state": "resolved",
+    "reasons": []
+  },
+  "recordSha256": "sha256:d61767a07a1d28f0f41fa0e658547d1bec21f2d25ce6c060f411c25024a3a3ad"
+}

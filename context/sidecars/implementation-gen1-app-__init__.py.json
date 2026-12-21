@@ -1,0 +1,46 @@
+{
+  "artifact": {
+    "bytes": 35,
+    "path": "app/__init__.py",
+    "role": "code",
+    "sha256": "45390889d8a4a81a685fa8f8fb38422e5f6ff8840d7df1405f088ab5347ae8e2"
+  },
+  "configuration": {
+    "revision": "9f163c069ba0cdb50044833741578349a1b54551",
+    "sha256": "7d5e9f202128ae31f2c33702a860d87d81a17b0649dfe8db7fdb0d54fcc43222"
+  },
+  "generation": 1,
+  "inputs": [
+    {
+      "kind": null,
+      "path": "artifacts/planning/plan.md",
+      "sha256": null
+    },
+    {
+      "kind": null,
+      "path": "artifacts/specification/spec.md",
+      "sha256": null
+    }
+  ],
+  "integritySha256": "8988ae2173c702ed990025aec3b9c3398e0aacdee7a4215f38f6938e706d4159",
+  "phase": "implementation",
+  "producer": {
+    "actor": "88361104+ashokraj2011@users.noreply.github.com",
+    "agent": "developer",
+    "kind": "governed-agent"
+  },
+  "publication": {
+    "branch": "conert-pyhton",
+    "commit": null,
+    "publishedAt": "2026-12-21T03:21:55.299Z"
+  },
+  "schemaVersion": 1,
+  "subject": {
+    "id": "conert-pyhton",
+    "kind": "story"
+  },
+  "template": {
+    "path": "config/wfa/blobs/sha256/1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+    "sha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f"
+  }
+}

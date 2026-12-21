@@ -1,0 +1,2273 @@
+{
+  "schemaVersion": 2,
+  "kind": "code-delivery",
+  "workId": "conert-pyhton",
+  "phase": "implementation",
+  "generation": 1,
+  "generationIntentId": "909d9822-bd6e-4a03-a486-c6bfce273798",
+  "changeSet": {
+    "path": "context/code-delivery/implementation-gen1-changes.json",
+    "digest": "sha256:bdcaa2fac53bc4a2c2ca0bc44d4b556e807685170d28976239363dbfc9b1b47e",
+    "sourcePaths": [
+      "app/__init__.py",
+      "app/main.py",
+      "ruleengine/__init__.py",
+      "ruleengine/evaluator.py",
+      "ruleengine/models.py",
+      "ruleengine/repository.py",
+      "ruleengine/service.py"
+    ],
+    "deletedSourcePaths": [],
+    "configurationPaths": [
+      "pytest.ini"
+    ],
+    "executableTestPaths": [
+      "tests/test_api.py",
+      "tests/test_rule_evaluator.py"
+    ],
+    "supportingTestPaths": []
+  },
+  "changeClassification": {
+    "schemaVersion": 1,
+    "inference": "path-policy",
+    "declaredOrigins": [
+      "copilot"
+    ],
+    "generatedRoots": [],
+    "counts": {
+      "build-configuration": 1,
+      "product-source": 7,
+      "test-source": 2
+    },
+    "entries": [
+      {
+        "changeId": "sha256:4ccafbd2d3ed37ca14f0fbb6a9dd1d8655ee61d32af516d6ff1f3e7f7ae32959",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "app/__init__.py",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:f1283662ce78b2a0e82ea5cb43a54dc95cba67005a84c784af28bc1b69d96d32",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "app/main.py",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:777c70d8bdd652f7c0c5f8e0e5fbbda05618332293447cf426ac6fc78c98de85",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "pytest.ini",
+        "role": "build-configuration",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:f15841ca427ef4c24ad010ecf65f4f86ce4f2e25d5eb9c9eadca863b59a80a4a",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "ruleengine/__init__.py",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:12089ac594b2edf7a050997cd1483997d75228e0191da70041e5514d91d4d5c7",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "ruleengine/evaluator.py",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:0d8fbf80e68f826c37c51d63dca41e0ce344b06ac6f0ccde69778a10575feb38",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "ruleengine/models.py",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:2a0dedb70b45fb560053ac9751362e6e3473d6712dbf40aa3666236ee406553a",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "ruleengine/repository.py",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:2851782399a312721a092e47ab5d1e0feecb05a1e6d917164b78471bf5ffa506",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "ruleengine/service.py",
+        "role": "product-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:79ccda9f900ac0af10216b1bd77b03e636183bf5b6912c72f6f5c27b6e082101",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "tests/test_api.py",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      },
+      {
+        "changeId": "sha256:658fbc7921ba4f4bafdf59c1deecc6d1e0b985779da9a118ad385574eee399b5",
+        "status": "added",
+        "oldPath": null,
+        "newPath": "tests/test_rule_evaluator.py",
+        "role": "test-source",
+        "generated": false,
+        "likelyOrigin": "authorship-declared",
+        "inference": "path-policy"
+      }
+    ]
+  },
+  "traceability": {
+    "required": [
+      "CONERT-PYHTON:AC-001",
+      "CONERT-PYHTON:AC-002"
+    ],
+    "bound": [
+      "CONERT-PYHTON:AC-001",
+      "CONERT-PYHTON:AC-002"
+    ],
+    "missing": [],
+    "ambiguous": [],
+    "bindings": [
+      {
+        "clauseId": "CONERT-PYHTON:AC-001",
+        "testSource": "tests/test_rule_evaluator.py",
+        "bindingAssurance": "namespace-qualified"
+      },
+      {
+        "clauseId": "CONERT-PYHTON:AC-002",
+        "testSource": "tests/test_api.py",
+        "bindingAssurance": "namespace-qualified"
+      }
+    ],
+    "witnesses": [],
+    "unattachedTags": [
+      {
+        "testSource": "tests/test_api.py",
+        "line": 1,
+        "clauseIds": [
+          "CONERT-PYHTON:AC-002"
+        ],
+        "code": "AC_TAG_NOT_ATTACHED",
+        "message": "the tag is not directly above a test declaration"
+      },
+      {
+        "testSource": "tests/test_rule_evaluator.py",
+        "line": 1,
+        "clauseIds": [
+          "CONERT-PYHTON:AC-001"
+        ],
+        "code": "AC_TAG_NOT_ATTACHED",
+        "message": "the tag is not directly above a test declaration"
+      }
+    ],
+    "adapterProfiles": [
+      {
+        "testSource": "tests/test_api.py",
+        "profile": "pytest-junit-v1",
+        "commandId": ".-python-tests",
+        "resultAdapter": "junit-xml",
+        "ceiling": "exact-local-observed"
+      },
+      {
+        "testSource": "tests/test_rule_evaluator.py",
+        "profile": "pytest-junit-v1",
+        "commandId": ".-python-tests",
+        "resultAdapter": "junit-xml",
+        "ceiling": "exact-local-observed"
+      }
+    ],
+    "sourceRequired": [
+      {
+        "clauseId": "CONERT-PYHTON:AC-001",
+        "expectedPaths": [
+          "ruleengine/evaluator.py",
+          "ruleengine/service.py"
+        ]
+      },
+      {
+        "clauseId": "CONERT-PYHTON:AC-002",
+        "expectedPaths": [
+          "app/main.py",
+          "ruleengine/evaluator.py",
+          "ruleengine/service.py"
+        ]
+      },
+      {
+        "clauseId": "CONERT-PYHTON:BEH-001",
+        "expectedPaths": [
+          "app/main.py",
+          "ruleengine/evaluator.py",
+          "ruleengine/service.py"
+        ]
+      },
+      {
+        "clauseId": "CONERT-PYHTON:IFC-001",
+        "expectedPaths": [
+          "app/main.py"
+        ]
+      },
+      {
+        "clauseId": "CONERT-PYHTON:REQ-001",
+        "expectedPaths": [
+          "ruleengine/evaluator.py",
+          "ruleengine/models.py",
+          "ruleengine/repository.py",
+          "ruleengine/service.py"
+        ]
+      },
+      {
+        "clauseId": "CONERT-PYHTON:REQ-002",
+        "expectedPaths": [
+          "app/main.py",
+          "ruleengine/models.py",
+          "ruleengine/service.py"
+        ]
+      },
+      {
+        "clauseId": "CONERT-PYHTON:REQ-003",
+        "expectedPaths": [
+          "ruleengine/evaluator.py",
+          "ruleengine/models.py"
+        ]
+      },
+      {
+        "clauseId": "CONERT-PYHTON:REQ-004",
+        "expectedPaths": [
+          "app/main.py",
+          "ruleengine/evaluator.py",
+          "ruleengine/service.py"
+        ]
+      }
+    ],
+    "sourceBindings": [
+      {
+        "clauseId": "CONERT-PYHTON:BEH-001",
+        "sourcePath": "app/main.py",
+        "line": 2,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CONERT-PYHTON:BEH-001",
+        "sourcePath": "ruleengine/evaluator.py",
+        "line": 3,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CONERT-PYHTON:IFC-001",
+        "sourcePath": "app/main.py",
+        "line": 1,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CONERT-PYHTON:REQ-001",
+        "sourcePath": "ruleengine/evaluator.py",
+        "line": 1,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CONERT-PYHTON:REQ-001",
+        "sourcePath": "ruleengine/models.py",
+        "line": 1,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CONERT-PYHTON:REQ-001",
+        "sourcePath": "ruleengine/repository.py",
+        "line": 1,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CONERT-PYHTON:REQ-001",
+        "sourcePath": "ruleengine/service.py",
+        "line": 1,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CONERT-PYHTON:REQ-002",
+        "sourcePath": "ruleengine/service.py",
+        "line": 2,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CONERT-PYHTON:REQ-003",
+        "sourcePath": "ruleengine/evaluator.py",
+        "line": 2,
+        "tag": "clause"
+      },
+      {
+        "clauseId": "CONERT-PYHTON:REQ-004",
+        "sourcePath": "app/main.py",
+        "line": null,
+        "tag": "plan-diff",
+        "origin": "plan-shared-file",
+        "granularity": "file",
+        "planSha256": "sha256:15cf892697842db12cac9eabf7818076446028d006d1cac8cb9d41c93f024b33",
+        "executableChangedLines": 84
+      }
+    ]
+  },
+  "fulfillment": {
+    "obligations": [
+      {
+        "clauseId": "CONERT-PYHTON:CON-001",
+        "fulfillment": "evidence",
+        "paths": [
+          {
+            "path": ".sflow-state/artifacts/evidence/conert-pyhton-con-001.txt",
+            "state": "present",
+            "sha256": "7e2cf097d580151ef219bbc66cd28ff5b9525e1c209e1af32bcdf2fa77b37c14"
+          }
+        ]
+      }
+    ]
+  },
+  "implementationBindings": {
+    "bindings": [
+      {
+        "clauseId": "CONERT-PYHTON:AC-001",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "ruleengine/evaluator.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 369
+              }
+            ],
+            "symbols": [
+              {
+                "name": "ValueComparator",
+                "kind": "class",
+                "line": 20
+              },
+              {
+                "name": "are_equal",
+                "kind": "method",
+                "line": 22
+              },
+              {
+                "name": "compare",
+                "kind": "method",
+                "line": 28
+              },
+              {
+                "name": "is_empty",
+                "kind": "method",
+                "line": 43
+              },
+              {
+                "name": "size_of",
+                "kind": "method",
+                "line": 47
+              },
+              {
+                "name": "resolve_field",
+                "kind": "function",
+                "line": 53
+              },
+              {
+                "name": "resolve_template",
+                "kind": "function",
+                "line": 80
+              },
+              {
+                "name": "RuleValidator",
+                "kind": "class",
+                "line": 91
+              },
+              {
+                "name": "validate",
+                "kind": "method",
+                "line": 92
+              },
+              {
+                "name": "RuleEvaluator",
+                "kind": "class",
+                "line": 126
+              },
+              {
+                "name": "evaluate",
+                "kind": "method",
+                "line": 131
+              },
+              {
+                "name": "evaluate_node",
+                "kind": "method",
+                "line": 163
+              },
+              {
+                "name": "evaluate_batch",
+                "kind": "method",
+                "line": 345
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "ruleengine/service.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 81
+              }
+            ],
+            "symbols": [
+              {
+                "name": "RuleService",
+                "kind": "class",
+                "line": 21
+              },
+              {
+                "name": "evaluate_ad_hoc",
+                "kind": "method",
+                "line": 27
+              },
+              {
+                "name": "evaluate_batch",
+                "kind": "method",
+                "line": 30
+              },
+              {
+                "name": "validate_rule",
+                "kind": "method",
+                "line": 42
+              },
+              {
+                "name": "create_rule",
+                "kind": "method",
+                "line": 45
+              },
+              {
+                "name": "list_rules",
+                "kind": "method",
+                "line": 53
+              },
+              {
+                "name": "get_rule",
+                "kind": "method",
+                "line": 56
+              },
+              {
+                "name": "update_rule",
+                "kind": "method",
+                "line": 62
+              },
+              {
+                "name": "delete_rule",
+                "kind": "method",
+                "line": 71
+              },
+              {
+                "name": "evaluate_stored",
+                "kind": "method",
+                "line": 75
+              },
+              {
+                "name": "evaluate_all_stored",
+                "kind": "method",
+                "line": 79
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CONERT-PYHTON:AC-002",
+        "explanation": null,
+        "regions": [
+          {
+            "path": "app/main.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 114
+              }
+            ],
+            "symbols": [
+              {
+                "name": "validation_exception_handler",
+                "kind": "function",
+                "line": 23
+              },
+              {
+                "name": "not_found_exception_handler",
+                "kind": "function",
+                "line": 28
+              },
+              {
+                "name": "evaluate",
+                "kind": "function",
+                "line": 33
+              },
+              {
+                "name": "evaluate_batch",
+                "kind": "function",
+                "line": 41
+              },
+              {
+                "name": "validate",
+                "kind": "function",
+                "line": 49
+              },
+              {
+                "name": "create_rule",
+                "kind": "function",
+                "line": 54
+              },
+              {
+                "name": "list_rules",
+                "kind": "function",
+                "line": 62
+              },
+              {
+                "name": "get_rule",
+                "kind": "function",
+                "line": 67
+              },
+              {
+                "name": "update_rule",
+                "kind": "function",
+                "line": 75
+              },
+              {
+                "name": "delete_rule",
+                "kind": "function",
+                "line": 85
+              },
+              {
+                "name": "evaluate_stored",
+                "kind": "function",
+                "line": 94
+              },
+              {
+                "name": "evaluate_all_stored",
+                "kind": "function",
+                "line": 102
+              },
+              {
+                "name": "operators",
+                "kind": "function",
+                "line": 107
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "ruleengine/evaluator.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 369
+              }
+            ],
+            "symbols": [
+              {
+                "name": "ValueComparator",
+                "kind": "class",
+                "line": 20
+              },
+              {
+                "name": "are_equal",
+                "kind": "method",
+                "line": 22
+              },
+              {
+                "name": "compare",
+                "kind": "method",
+                "line": 28
+              },
+              {
+                "name": "is_empty",
+                "kind": "method",
+                "line": 43
+              },
+              {
+                "name": "size_of",
+                "kind": "method",
+                "line": 47
+              },
+              {
+                "name": "resolve_field",
+                "kind": "function",
+                "line": 53
+              },
+              {
+                "name": "resolve_template",
+                "kind": "function",
+                "line": 80
+              },
+              {
+                "name": "RuleValidator",
+                "kind": "class",
+                "line": 91
+              },
+              {
+                "name": "validate",
+                "kind": "method",
+                "line": 92
+              },
+              {
+                "name": "RuleEvaluator",
+                "kind": "class",
+                "line": 126
+              },
+              {
+                "name": "evaluate",
+                "kind": "method",
+                "line": 131
+              },
+              {
+                "name": "evaluate_node",
+                "kind": "method",
+                "line": 163
+              },
+              {
+                "name": "evaluate_batch",
+                "kind": "method",
+                "line": 345
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "ruleengine/service.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 81
+              }
+            ],
+            "symbols": [
+              {
+                "name": "RuleService",
+                "kind": "class",
+                "line": 21
+              },
+              {
+                "name": "evaluate_ad_hoc",
+                "kind": "method",
+                "line": 27
+              },
+              {
+                "name": "evaluate_batch",
+                "kind": "method",
+                "line": 30
+              },
+              {
+                "name": "validate_rule",
+                "kind": "method",
+                "line": 42
+              },
+              {
+                "name": "create_rule",
+                "kind": "method",
+                "line": 45
+              },
+              {
+                "name": "list_rules",
+                "kind": "method",
+                "line": 53
+              },
+              {
+                "name": "get_rule",
+                "kind": "method",
+                "line": 56
+              },
+              {
+                "name": "update_rule",
+                "kind": "method",
+                "line": 62
+              },
+              {
+                "name": "delete_rule",
+                "kind": "method",
+                "line": 71
+              },
+              {
+                "name": "evaluate_stored",
+                "kind": "method",
+                "line": 75
+              },
+              {
+                "name": "evaluate_all_stored",
+                "kind": "method",
+                "line": 79
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CONERT-PYHTON:BEH-001",
+        "explanation": {
+          "text": "Preserves Java-compatible API behavior",
+          "path": "app/main.py",
+          "line": 2
+        },
+        "regions": [
+          {
+            "path": "app/main.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 114
+              }
+            ],
+            "symbols": [
+              {
+                "name": "validation_exception_handler",
+                "kind": "function",
+                "line": 23
+              },
+              {
+                "name": "not_found_exception_handler",
+                "kind": "function",
+                "line": 28
+              },
+              {
+                "name": "evaluate",
+                "kind": "function",
+                "line": 33
+              },
+              {
+                "name": "evaluate_batch",
+                "kind": "function",
+                "line": 41
+              },
+              {
+                "name": "validate",
+                "kind": "function",
+                "line": 49
+              },
+              {
+                "name": "create_rule",
+                "kind": "function",
+                "line": 54
+              },
+              {
+                "name": "list_rules",
+                "kind": "function",
+                "line": 62
+              },
+              {
+                "name": "get_rule",
+                "kind": "function",
+                "line": 67
+              },
+              {
+                "name": "update_rule",
+                "kind": "function",
+                "line": 75
+              },
+              {
+                "name": "delete_rule",
+                "kind": "function",
+                "line": 85
+              },
+              {
+                "name": "evaluate_stored",
+                "kind": "function",
+                "line": 94
+              },
+              {
+                "name": "evaluate_all_stored",
+                "kind": "function",
+                "line": 102
+              },
+              {
+                "name": "operators",
+                "kind": "function",
+                "line": 107
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "ruleengine/evaluator.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 369
+              }
+            ],
+            "symbols": [
+              {
+                "name": "ValueComparator",
+                "kind": "class",
+                "line": 20
+              },
+              {
+                "name": "are_equal",
+                "kind": "method",
+                "line": 22
+              },
+              {
+                "name": "compare",
+                "kind": "method",
+                "line": 28
+              },
+              {
+                "name": "is_empty",
+                "kind": "method",
+                "line": 43
+              },
+              {
+                "name": "size_of",
+                "kind": "method",
+                "line": 47
+              },
+              {
+                "name": "resolve_field",
+                "kind": "function",
+                "line": 53
+              },
+              {
+                "name": "resolve_template",
+                "kind": "function",
+                "line": 80
+              },
+              {
+                "name": "RuleValidator",
+                "kind": "class",
+                "line": 91
+              },
+              {
+                "name": "validate",
+                "kind": "method",
+                "line": 92
+              },
+              {
+                "name": "RuleEvaluator",
+                "kind": "class",
+                "line": 126
+              },
+              {
+                "name": "evaluate",
+                "kind": "method",
+                "line": 131
+              },
+              {
+                "name": "evaluate_node",
+                "kind": "method",
+                "line": 163
+              },
+              {
+                "name": "evaluate_batch",
+                "kind": "method",
+                "line": 345
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "ruleengine/service.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 81
+              }
+            ],
+            "symbols": [
+              {
+                "name": "RuleService",
+                "kind": "class",
+                "line": 21
+              },
+              {
+                "name": "evaluate_ad_hoc",
+                "kind": "method",
+                "line": 27
+              },
+              {
+                "name": "evaluate_batch",
+                "kind": "method",
+                "line": 30
+              },
+              {
+                "name": "validate_rule",
+                "kind": "method",
+                "line": 42
+              },
+              {
+                "name": "create_rule",
+                "kind": "method",
+                "line": 45
+              },
+              {
+                "name": "list_rules",
+                "kind": "method",
+                "line": 53
+              },
+              {
+                "name": "get_rule",
+                "kind": "method",
+                "line": 56
+              },
+              {
+                "name": "update_rule",
+                "kind": "method",
+                "line": 62
+              },
+              {
+                "name": "delete_rule",
+                "kind": "method",
+                "line": 71
+              },
+              {
+                "name": "evaluate_stored",
+                "kind": "method",
+                "line": 75
+              },
+              {
+                "name": "evaluate_all_stored",
+                "kind": "method",
+                "line": 79
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CONERT-PYHTON:IFC-001",
+        "explanation": {
+          "text": "Exposes the converted engine through FastAPI",
+          "path": "app/main.py",
+          "line": 1
+        },
+        "regions": [
+          {
+            "path": "app/main.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 114
+              }
+            ],
+            "symbols": [
+              {
+                "name": "validation_exception_handler",
+                "kind": "function",
+                "line": 23
+              },
+              {
+                "name": "not_found_exception_handler",
+                "kind": "function",
+                "line": 28
+              },
+              {
+                "name": "evaluate",
+                "kind": "function",
+                "line": 33
+              },
+              {
+                "name": "evaluate_batch",
+                "kind": "function",
+                "line": 41
+              },
+              {
+                "name": "validate",
+                "kind": "function",
+                "line": 49
+              },
+              {
+                "name": "create_rule",
+                "kind": "function",
+                "line": 54
+              },
+              {
+                "name": "list_rules",
+                "kind": "function",
+                "line": 62
+              },
+              {
+                "name": "get_rule",
+                "kind": "function",
+                "line": 67
+              },
+              {
+                "name": "update_rule",
+                "kind": "function",
+                "line": 75
+              },
+              {
+                "name": "delete_rule",
+                "kind": "function",
+                "line": 85
+              },
+              {
+                "name": "evaluate_stored",
+                "kind": "function",
+                "line": 94
+              },
+              {
+                "name": "evaluate_all_stored",
+                "kind": "function",
+                "line": 102
+              },
+              {
+                "name": "operators",
+                "kind": "function",
+                "line": 107
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CONERT-PYHTON:REQ-001",
+        "explanation": {
+          "text": "Implements the Java rule behavior in Python",
+          "path": "ruleengine/evaluator.py",
+          "line": 1
+        },
+        "regions": [
+          {
+            "path": "ruleengine/evaluator.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 369
+              }
+            ],
+            "symbols": [
+              {
+                "name": "ValueComparator",
+                "kind": "class",
+                "line": 20
+              },
+              {
+                "name": "are_equal",
+                "kind": "method",
+                "line": 22
+              },
+              {
+                "name": "compare",
+                "kind": "method",
+                "line": 28
+              },
+              {
+                "name": "is_empty",
+                "kind": "method",
+                "line": 43
+              },
+              {
+                "name": "size_of",
+                "kind": "method",
+                "line": 47
+              },
+              {
+                "name": "resolve_field",
+                "kind": "function",
+                "line": 53
+              },
+              {
+                "name": "resolve_template",
+                "kind": "function",
+                "line": 80
+              },
+              {
+                "name": "RuleValidator",
+                "kind": "class",
+                "line": 91
+              },
+              {
+                "name": "validate",
+                "kind": "method",
+                "line": 92
+              },
+              {
+                "name": "RuleEvaluator",
+                "kind": "class",
+                "line": 126
+              },
+              {
+                "name": "evaluate",
+                "kind": "method",
+                "line": 131
+              },
+              {
+                "name": "evaluate_node",
+                "kind": "method",
+                "line": 163
+              },
+              {
+                "name": "evaluate_batch",
+                "kind": "method",
+                "line": 345
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "ruleengine/models.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 79
+              }
+            ],
+            "symbols": [
+              {
+                "name": "ConditionNode",
+                "kind": "class",
+                "line": 6
+              },
+              {
+                "name": "is_logical",
+                "kind": "method",
+                "line": 16
+              },
+              {
+                "name": "RuleDefinition",
+                "kind": "class",
+                "line": 20
+              },
+              {
+                "name": "EvaluationRequest",
+                "kind": "class",
+                "line": 30
+              },
+              {
+                "name": "EvaluationResponse",
+                "kind": "class",
+                "line": 36
+              },
+              {
+                "name": "BatchEvaluationRequest",
+                "kind": "class",
+                "line": 47
+              },
+              {
+                "name": "BatchEvaluationResponse",
+                "kind": "class",
+                "line": 54
+              },
+              {
+                "name": "SavedRuleEvaluationRequest",
+                "kind": "class",
+                "line": 62
+              },
+              {
+                "name": "ValidationResult",
+                "kind": "class",
+                "line": 67
+              },
+              {
+                "name": "RuleValidationException",
+                "kind": "class",
+                "line": 72
+              },
+              {
+                "name": "RuleNotFoundException",
+                "kind": "class",
+                "line": 78
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "ruleengine/repository.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 22
+              }
+            ],
+            "symbols": [
+              {
+                "name": "InMemoryRuleRepository",
+                "kind": "class",
+                "line": 5
+              },
+              {
+                "name": "save",
+                "kind": "method",
+                "line": 9
+              },
+              {
+                "name": "find_by_id",
+                "kind": "method",
+                "line": 15
+              },
+              {
+                "name": "find_all_sorted",
+                "kind": "method",
+                "line": 18
+              },
+              {
+                "name": "delete",
+                "kind": "method",
+                "line": 21
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "ruleengine/service.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 81
+              }
+            ],
+            "symbols": [
+              {
+                "name": "RuleService",
+                "kind": "class",
+                "line": 21
+              },
+              {
+                "name": "evaluate_ad_hoc",
+                "kind": "method",
+                "line": 27
+              },
+              {
+                "name": "evaluate_batch",
+                "kind": "method",
+                "line": 30
+              },
+              {
+                "name": "validate_rule",
+                "kind": "method",
+                "line": 42
+              },
+              {
+                "name": "create_rule",
+                "kind": "method",
+                "line": 45
+              },
+              {
+                "name": "list_rules",
+                "kind": "method",
+                "line": 53
+              },
+              {
+                "name": "get_rule",
+                "kind": "method",
+                "line": 56
+              },
+              {
+                "name": "update_rule",
+                "kind": "method",
+                "line": 62
+              },
+              {
+                "name": "delete_rule",
+                "kind": "method",
+                "line": 71
+              },
+              {
+                "name": "evaluate_stored",
+                "kind": "method",
+                "line": 75
+              },
+              {
+                "name": "evaluate_all_stored",
+                "kind": "method",
+                "line": 79
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CONERT-PYHTON:REQ-002",
+        "explanation": {
+          "text": "Adapts Java rule service behavior to Python",
+          "path": "ruleengine/service.py",
+          "line": 2
+        },
+        "regions": [
+          {
+            "path": "app/main.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 114
+              }
+            ],
+            "symbols": [
+              {
+                "name": "validation_exception_handler",
+                "kind": "function",
+                "line": 23
+              },
+              {
+                "name": "not_found_exception_handler",
+                "kind": "function",
+                "line": 28
+              },
+              {
+                "name": "evaluate",
+                "kind": "function",
+                "line": 33
+              },
+              {
+                "name": "evaluate_batch",
+                "kind": "function",
+                "line": 41
+              },
+              {
+                "name": "validate",
+                "kind": "function",
+                "line": 49
+              },
+              {
+                "name": "create_rule",
+                "kind": "function",
+                "line": 54
+              },
+              {
+                "name": "list_rules",
+                "kind": "function",
+                "line": 62
+              },
+              {
+                "name": "get_rule",
+                "kind": "function",
+                "line": 67
+              },
+              {
+                "name": "update_rule",
+                "kind": "function",
+                "line": 75
+              },
+              {
+                "name": "delete_rule",
+                "kind": "function",
+                "line": 85
+              },
+              {
+                "name": "evaluate_stored",
+                "kind": "function",
+                "line": 94
+              },
+              {
+                "name": "evaluate_all_stored",
+                "kind": "function",
+                "line": 102
+              },
+              {
+                "name": "operators",
+                "kind": "function",
+                "line": 107
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "ruleengine/models.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 79
+              }
+            ],
+            "symbols": [
+              {
+                "name": "ConditionNode",
+                "kind": "class",
+                "line": 6
+              },
+              {
+                "name": "is_logical",
+                "kind": "method",
+                "line": 16
+              },
+              {
+                "name": "RuleDefinition",
+                "kind": "class",
+                "line": 20
+              },
+              {
+                "name": "EvaluationRequest",
+                "kind": "class",
+                "line": 30
+              },
+              {
+                "name": "EvaluationResponse",
+                "kind": "class",
+                "line": 36
+              },
+              {
+                "name": "BatchEvaluationRequest",
+                "kind": "class",
+                "line": 47
+              },
+              {
+                "name": "BatchEvaluationResponse",
+                "kind": "class",
+                "line": 54
+              },
+              {
+                "name": "SavedRuleEvaluationRequest",
+                "kind": "class",
+                "line": 62
+              },
+              {
+                "name": "ValidationResult",
+                "kind": "class",
+                "line": 67
+              },
+              {
+                "name": "RuleValidationException",
+                "kind": "class",
+                "line": 72
+              },
+              {
+                "name": "RuleNotFoundException",
+                "kind": "class",
+                "line": 78
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "ruleengine/service.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 81
+              }
+            ],
+            "symbols": [
+              {
+                "name": "RuleService",
+                "kind": "class",
+                "line": 21
+              },
+              {
+                "name": "evaluate_ad_hoc",
+                "kind": "method",
+                "line": 27
+              },
+              {
+                "name": "evaluate_batch",
+                "kind": "method",
+                "line": 30
+              },
+              {
+                "name": "validate_rule",
+                "kind": "method",
+                "line": 42
+              },
+              {
+                "name": "create_rule",
+                "kind": "method",
+                "line": 45
+              },
+              {
+                "name": "list_rules",
+                "kind": "method",
+                "line": 53
+              },
+              {
+                "name": "get_rule",
+                "kind": "method",
+                "line": 56
+              },
+              {
+                "name": "update_rule",
+                "kind": "method",
+                "line": 62
+              },
+              {
+                "name": "delete_rule",
+                "kind": "method",
+                "line": 71
+              },
+              {
+                "name": "evaluate_stored",
+                "kind": "method",
+                "line": 75
+              },
+              {
+                "name": "evaluate_all_stored",
+                "kind": "method",
+                "line": 79
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CONERT-PYHTON:REQ-003",
+        "explanation": {
+          "text": "Adapts Java constructs to Python without losing observable outcomes",
+          "path": "ruleengine/evaluator.py",
+          "line": 2
+        },
+        "regions": [
+          {
+            "path": "ruleengine/evaluator.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 369
+              }
+            ],
+            "symbols": [
+              {
+                "name": "ValueComparator",
+                "kind": "class",
+                "line": 20
+              },
+              {
+                "name": "are_equal",
+                "kind": "method",
+                "line": 22
+              },
+              {
+                "name": "compare",
+                "kind": "method",
+                "line": 28
+              },
+              {
+                "name": "is_empty",
+                "kind": "method",
+                "line": 43
+              },
+              {
+                "name": "size_of",
+                "kind": "method",
+                "line": 47
+              },
+              {
+                "name": "resolve_field",
+                "kind": "function",
+                "line": 53
+              },
+              {
+                "name": "resolve_template",
+                "kind": "function",
+                "line": 80
+              },
+              {
+                "name": "RuleValidator",
+                "kind": "class",
+                "line": 91
+              },
+              {
+                "name": "validate",
+                "kind": "method",
+                "line": 92
+              },
+              {
+                "name": "RuleEvaluator",
+                "kind": "class",
+                "line": 126
+              },
+              {
+                "name": "evaluate",
+                "kind": "method",
+                "line": 131
+              },
+              {
+                "name": "evaluate_node",
+                "kind": "method",
+                "line": 163
+              },
+              {
+                "name": "evaluate_batch",
+                "kind": "method",
+                "line": 345
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "ruleengine/models.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 79
+              }
+            ],
+            "symbols": [
+              {
+                "name": "ConditionNode",
+                "kind": "class",
+                "line": 6
+              },
+              {
+                "name": "is_logical",
+                "kind": "method",
+                "line": 16
+              },
+              {
+                "name": "RuleDefinition",
+                "kind": "class",
+                "line": 20
+              },
+              {
+                "name": "EvaluationRequest",
+                "kind": "class",
+                "line": 30
+              },
+              {
+                "name": "EvaluationResponse",
+                "kind": "class",
+                "line": 36
+              },
+              {
+                "name": "BatchEvaluationRequest",
+                "kind": "class",
+                "line": 47
+              },
+              {
+                "name": "BatchEvaluationResponse",
+                "kind": "class",
+                "line": 54
+              },
+              {
+                "name": "SavedRuleEvaluationRequest",
+                "kind": "class",
+                "line": 62
+              },
+              {
+                "name": "ValidationResult",
+                "kind": "class",
+                "line": 67
+              },
+              {
+                "name": "RuleValidationException",
+                "kind": "class",
+                "line": 72
+              },
+              {
+                "name": "RuleNotFoundException",
+                "kind": "class",
+                "line": 78
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      },
+      {
+        "clauseId": "CONERT-PYHTON:REQ-004",
+        "explanation": {
+          "text": "No author note — plan observable result: Corresponding Java and Python parity cases produce equivalent outcomes for covered behavior. (app/main.py:1-114; ruleengine/evaluator.py:1-369; ruleengine/service.py:1-81)",
+          "path": null,
+          "line": null,
+          "source": "plan-observable-result"
+        },
+        "bindingOrigin": "plan-shared-file",
+        "granularity": "file",
+        "explanationSource": "plan-observable-result",
+        "regions": [
+          {
+            "path": "app/main.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 114
+              }
+            ],
+            "symbols": [
+              {
+                "name": "validation_exception_handler",
+                "kind": "function",
+                "line": 23
+              },
+              {
+                "name": "not_found_exception_handler",
+                "kind": "function",
+                "line": 28
+              },
+              {
+                "name": "evaluate",
+                "kind": "function",
+                "line": 33
+              },
+              {
+                "name": "evaluate_batch",
+                "kind": "function",
+                "line": 41
+              },
+              {
+                "name": "validate",
+                "kind": "function",
+                "line": 49
+              },
+              {
+                "name": "create_rule",
+                "kind": "function",
+                "line": 54
+              },
+              {
+                "name": "list_rules",
+                "kind": "function",
+                "line": 62
+              },
+              {
+                "name": "get_rule",
+                "kind": "function",
+                "line": 67
+              },
+              {
+                "name": "update_rule",
+                "kind": "function",
+                "line": 75
+              },
+              {
+                "name": "delete_rule",
+                "kind": "function",
+                "line": 85
+              },
+              {
+                "name": "evaluate_stored",
+                "kind": "function",
+                "line": 94
+              },
+              {
+                "name": "evaluate_all_stored",
+                "kind": "function",
+                "line": 102
+              },
+              {
+                "name": "operators",
+                "kind": "function",
+                "line": 107
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "ruleengine/evaluator.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 369
+              }
+            ],
+            "symbols": [
+              {
+                "name": "ValueComparator",
+                "kind": "class",
+                "line": 20
+              },
+              {
+                "name": "are_equal",
+                "kind": "method",
+                "line": 22
+              },
+              {
+                "name": "compare",
+                "kind": "method",
+                "line": 28
+              },
+              {
+                "name": "is_empty",
+                "kind": "method",
+                "line": 43
+              },
+              {
+                "name": "size_of",
+                "kind": "method",
+                "line": 47
+              },
+              {
+                "name": "resolve_field",
+                "kind": "function",
+                "line": 53
+              },
+              {
+                "name": "resolve_template",
+                "kind": "function",
+                "line": 80
+              },
+              {
+                "name": "RuleValidator",
+                "kind": "class",
+                "line": 91
+              },
+              {
+                "name": "validate",
+                "kind": "method",
+                "line": 92
+              },
+              {
+                "name": "RuleEvaluator",
+                "kind": "class",
+                "line": 126
+              },
+              {
+                "name": "evaluate",
+                "kind": "method",
+                "line": 131
+              },
+              {
+                "name": "evaluate_node",
+                "kind": "method",
+                "line": 163
+              },
+              {
+                "name": "evaluate_batch",
+                "kind": "method",
+                "line": 345
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          },
+          {
+            "path": "ruleengine/service.py",
+            "change": "added",
+            "hunks": [
+              {
+                "beforeStart": 0,
+                "beforeLines": 0,
+                "afterStart": 1,
+                "afterLines": 81
+              }
+            ],
+            "symbols": [
+              {
+                "name": "RuleService",
+                "kind": "class",
+                "line": 21
+              },
+              {
+                "name": "evaluate_ad_hoc",
+                "kind": "method",
+                "line": 27
+              },
+              {
+                "name": "evaluate_batch",
+                "kind": "method",
+                "line": 30
+              },
+              {
+                "name": "validate_rule",
+                "kind": "method",
+                "line": 42
+              },
+              {
+                "name": "create_rule",
+                "kind": "method",
+                "line": 45
+              },
+              {
+                "name": "list_rules",
+                "kind": "method",
+                "line": 53
+              },
+              {
+                "name": "get_rule",
+                "kind": "method",
+                "line": 56
+              },
+              {
+                "name": "update_rule",
+                "kind": "method",
+                "line": 62
+              },
+              {
+                "name": "delete_rule",
+                "kind": "method",
+                "line": 71
+              },
+              {
+                "name": "evaluate_stored",
+                "kind": "method",
+                "line": 75
+              },
+              {
+                "name": "evaluate_all_stored",
+                "kind": "method",
+                "line": 79
+              }
+            ],
+            "symbolAssurance": "heuristic"
+          }
+        ]
+      }
+    ],
+    "bindingsSha256": "sha256:032b38231d19b105289970216ab12f0eff019fa4b311152433e58aecde05a0a7"
+  },
+  "advisoryMode": true,
+  "advisoryFindings": [
+    {
+      "code": "code.delivery.acceptance-tag-unattached",
+      "message": "@ac:CONERT-PYHTON:AC-001 is not on a test: tests/test_rule_evaluator.py:1 (the tag is not directly above a test declaration). Put the tag in a comment on the line directly above the test that verifies CONERT-PYHTON:AC-001."
+    },
+    {
+      "code": "code.delivery.acceptance-tag-unattached",
+      "message": "@ac:CONERT-PYHTON:AC-002 is not on a test: tests/test_api.py:1 (the tag is not directly above a test declaration). Put the tag in a comment on the line directly above the test that verifies CONERT-PYHTON:AC-002."
+    },
+    {
+      "code": "code.delivery.source-clause-tag-missing",
+      "message": "planned product source does not contain required clause comments: @clause:CONERT-PYHTON:AC-001 in ruleengine/evaluator.py or ruleengine/service.py; @clause:CONERT-PYHTON:AC-002 in app/main.py or ruleengine/evaluator.py or ruleengine/service.py. A tag goes in a # comment (standalone or trailing) or a docstring in .py files, one tag per clause, for example # @clause:CONERT-PYHTON:AC-001 how the code meets it"
+    },
+    {
+      "code": "spec.coverage.incomplete",
+      "message": "Planned delivery is incomplete: CONERT-PYHTON:AC-001 (test paths/bindings: tests/test_api.py); CONERT-PYHTON:AC-002 (test paths/bindings: tests/test_rule_evaluator.py). Flagged for review (Story gate mode: Flag & continue)."
+    },
+    {
+      "code": "draft.test-gap.missing-test",
+      "check": "tests",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "CONERT-PYHTON:AC-001",
+      "message": "CONERT-PYHTON:AC-001 has no test that proves it. Tag the test that verifies it with @ac:CONERT-PYHTON:AC-001.",
+      "why": "A required criterion with no test that proves it is unproven; the code author adds the test. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    },
+    {
+      "code": "draft.test-gap.missing-test",
+      "check": "tests",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "CONERT-PYHTON:AC-002",
+      "message": "CONERT-PYHTON:AC-002 has no test that proves it. Tag the test that verifies it with @ac:CONERT-PYHTON:AC-002.",
+      "why": "A required criterion with no test that proves it is unproven; the code author adds the test. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    },
+    {
+      "code": "draft.test-gap.property",
+      "check": "property",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "CONERT-PYHTON:AC-002",
+      "message": "Property P1 for CONERT-PYHTON:AC-002 is uncovered: Package evaluation and FastAPI evaluation produce the same matched value and resolved output for the same input..",
+      "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    },
+    {
+      "code": "draft.test-gap.property",
+      "check": "property",
+      "owner": "code-author",
+      "enforced": false,
+      "clauseId": "CONERT-PYHTON:REQ-004",
+      "path": "tests/test_rule_evaluator.py",
+      "line": 63,
+      "message": "Property P3 for CONERT-PYHTON:REQ-004 is hollow: Cannot fail — Property test passed against all 3 challenge(s) (planted bugs and/or pre-Story code) without failing..",
+      "why": "The plan names this property, so its test is due; the code author adds or strengthens it. It is advisory under this Story's policy, so publication goes ahead and the reviewer sees it on the card."
+    }
+  ],
+  "testExecutions": [],
+  "security": {
+    "status": "attention",
+    "message": "Security · 2 findings to review.",
+    "action": "publish",
+    "owner": "code-author",
+    "passed": 4,
+    "required": 4,
+    "findings": 2,
+    "issues": [
+      {
+        "id": "a4e1d1abbc55b0319b0e6a41a9ef9bf0fa25df08c6bf7166e4d6c29baa27c443",
+        "rule": "SEC-EVAL-001",
+        "clause": null,
+        "owner": "code-author",
+        "confidence": "review",
+        "message": "Review this change against the approved behavior.",
+        "fix": "Use a data parser for supplied values.",
+        "file": "ruleengine/service.py",
+        "line": 28
+      },
+      {
+        "id": "3ad76457cb6bb10d18c856fc701fbafbb9a0df732c2e5e3e4f2800f75a6ce6ad",
+        "rule": "SEC-EVAL-001",
+        "clause": null,
+        "owner": "code-author",
+        "confidence": "review",
+        "message": "Review this change against the approved behavior.",
+        "fix": "Use a data parser for supplied values.",
+        "file": "ruleengine/service.py",
+        "line": 77
+      }
+    ],
+    "withheld": [],
+    "digest": "88d39582acafcd8a2b99c2ba66b7bdd3cad9d567e8a4a18c44735a0d9aab0531",
+    "check": {
+      "id": "security",
+      "label": "Security",
+      "stage": "draft",
+      "outcome": "attention",
+      "why": "Security · 2 findings to review.",
+      "receipt": "88d39582acafcd8a2b99c2ba66b7bdd3cad9d567e8a4a18c44735a0d9aab0531",
+      "coverage": [
+        "SEC-SECRET-001 · passed",
+        "SEC-SQLI-001 · unavailable · review-only",
+        "SEC-CMD-001 · unavailable · review-only",
+        "SEC-EVAL-001 · failed · review-only",
+        "SEC-XSS-001 · unavailable · review-only",
+        "SEC-DESER-001 · unavailable · review-only",
+        "SEC-TLS-001 · passed",
+        "SEC-AUTH-001 · passed",
+        "SEC-CRYPTO-001 · unavailable · review-only",
+        "SEC-COOKIE-001 · unavailable · review-only",
+        "SEC-PATH-001 · unavailable · review-only",
+        "SEC-BIND-001 · unavailable · review-only",
+        "SEC-SUPPRESS-001 · passed",
+        "SEC-PACKAGE-001 · not-applicable",
+        "SEC-TOOL-SEMGREP · unavailable · not-authorized",
+        "SEC-TOOL-BANDIT · unavailable · not-authorized",
+        "SEC-TOOL-GOSEC · not-applicable · outside-scope",
+        "SEC-TOOL-OSV · not-applicable · outside-scope"
+      ]
+    },
+    "checks": [
+      {
+        "rule": "SEC-SECRET-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-SQLI-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-CMD-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-EVAL-001",
+        "status": "failed",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-XSS-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-DESER-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-TLS-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-AUTH-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-CRYPTO-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-COOKIE-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-PATH-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-BIND-001",
+        "status": "unavailable",
+        "required": false,
+        "reason": "review-only",
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-SUPPRESS-001",
+        "status": "passed",
+        "required": true,
+        "reason": null,
+        "expected": 1,
+        "executed": 1
+      },
+      {
+        "rule": "SEC-PACKAGE-001",
+        "status": "not-applicable",
+        "required": false,
+        "reason": null,
+        "expected": 0,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-SEMGREP",
+        "status": "unavailable",
+        "required": false,
+        "reason": "not-authorized",
+        "expected": 9,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-BANDIT",
+        "status": "unavailable",
+        "required": false,
+        "reason": "not-authorized",
+        "expected": 9,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-GOSEC",
+        "status": "not-applicable",
+        "required": false,
+        "reason": "outside-scope",
+        "expected": 0,
+        "executed": 0
+      },
+      {
+        "rule": "SEC-TOOL-OSV",
+        "status": "not-applicable",
+        "required": false,
+        "reason": "outside-scope",
+        "expected": 0,
+        "executed": 0
+      }
+    ]
+  },
+  "tree": {
+    "workingStateDigest": "sha256:587877811a23f40c4227f8b915fa4df374de2b241a08b8c8a14d76614aba81f4",
+    "codeTreeSha256": "sha256:587877811a23f40c4227f8b915fa4df374de2b241a08b8c8a14d76614aba81f4",
+    "generationCommit": null,
+    "generationTree": null
+  },
+  "model": {
+    "task": "code",
+    "required": true,
+    "authorshipProducer": "governed-agent",
+    "minimumAssurance": "unavailable",
+    "mappingRevision": null,
+    "provider": null,
+    "requestedModel": null,
+    "resolvedModel": null,
+    "assurance": "unavailable",
+    "invocationIds": [],
+    "host": null,
+    "observationSource": null,
+    "observationIntegrity": "unverified-local",
+    "observedAt": null,
+    "generation": null
+  },
+  "status": "pending-tests",
+  "capturedAt": "2026-12-21T03:21:55.299Z"
+}

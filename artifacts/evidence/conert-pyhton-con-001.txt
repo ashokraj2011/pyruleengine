@@ -1,0 +1,4 @@
+CONERT-PYHTON:CON-001
+Observed checkout boundary: implementation source and tests are in the current Story checkout.
+Pinned Java reference repository: read-only input at .singularity-flow/reference-repositories/conert-pyhton/java-rule.
+No file under the pinned reference repository was changed by this implementation.
