@@ -2000,7 +2000,7 @@
     "policySha256": "sha256:347bdc708e22cd3bcc2ff0a85e1da08fbd517e3ffbceda9e078e521cfcf4c1db"
   },
   "status": "in_progress",
-  "currentPhase": "planning",
+  "currentPhase": "implementation",
   "phaseOrder": [
     "specification",
     "planning",
@@ -2382,6 +2382,25 @@
         "at": "2026-12-21T13:39:47.338Z",
         "reviewPacketSha256": "1e408e45b5ce3e3d79de43d19b8e8c4c3141ea7b01554b157d466f10388b3df4",
         "evidenceCommit": "ca7f36b1b886523ec37ea5af52676a2981d7ae54"
+      },
+      "planningClarificationsSync": {
+        "planningPhase": "planning",
+        "planningGeneration": 1,
+        "syncedAt": "2026-12-21T13:44:02.275Z",
+        "sourcePath": ".sflow-state/artifacts/specification/spec.md",
+        "approvedSha256": "5d4e3b67d29c5a5daead9b6405a1155d537055a0901e6bce4baa50571b9c9aaa",
+        "approvedBytes": 9929,
+        "baseBytes": 9929,
+        "clarifiedSha256": "d018a0893d173a4ed83f5166b3da50ca3551e091ae1309c3fd6f821ff953ea10",
+        "clarifiedBytes": 10478,
+        "blockSha256": "7b4fe843b3ccddc52cb5143a1cd4745378697da1366327c3746055bfeb2d1572",
+        "count": 1,
+        "answers": [
+          {
+            "id": "Q-001",
+            "generation": 1
+          }
+        ]
       }
     },
     "planning": {
@@ -2389,7 +2408,7 @@
       "label": "Planning",
       "order": 1,
       "defaultAgent": "architect",
-      "status": "awaiting_approval",
+      "status": "approved",
       "requiredArtifact": {
         "kind": "design",
         "path": "artifacts/planning/plan.md",
@@ -2463,7 +2482,7 @@
       "qualityCommands": [],
       "startedAt": "2026-12-21T13:39:47.338Z",
       "submittedAt": "2026-12-21T13:43:57.670Z",
-      "approvedAt": null,
+      "approvedAt": "2026-12-21T13:44:02.275Z",
       "approvedBy": null,
       "rejectedAt": null,
       "rejectedBy": null,
@@ -2581,12 +2600,14 @@
         {
           "path": ".sflow-state/artifacts/planning/plan.md",
           "kind": "document",
-          "status": "pending",
+          "status": "approved",
           "exists": true,
           "size": 18231,
           "sha256": "c550f900168a3e35e06987a4737ec0ae8b824e2c28f70dd65f0c6f1f40f571bc",
           "registeredAt": "2026-12-21T13:43:50.747Z",
-          "updatedAt": "2026-12-21T13:43:57.671Z"
+          "updatedAt": "2026-12-21T13:43:57.671Z",
+          "approvedAt": "2026-12-21T13:44:02.275Z",
+          "approvedBy": null
         }
       ],
       "checks": [],
@@ -2706,14 +2727,69 @@
       ],
       "generationCommit": "6a5653f9b02568eaea7c624dffc7dff7efeddfa3",
       "publicationCommit": "6a5653f9b02568eaea7c624dffc7dff7efeddfa3",
-      "validationVerdict": "not-required"
+      "validationVerdict": "not-required",
+      "approvalDisposition": "approved_automatically",
+      "automaticApproval": {
+        "verificationDecision": {
+          "kind": "DecisionV1",
+          "story": "x-man",
+          "phase": "planning",
+          "generation": 1,
+          "action": "approve",
+          "requirements": "38f4674f30a49c5a0ad9770ef5419141d14f384384f713bb3362af95ea8d67ff",
+          "candidate": null,
+          "evidence": [],
+          "review": null,
+          "autonomy": "hands-free",
+          "permitted": true,
+          "approvalActor": "SFlow",
+          "flags": [],
+          "route": {
+            "actionId": "approve",
+            "args": {
+              "workId": "x-man",
+              "phase": "planning"
+            },
+            "prerequisites": []
+          },
+          "id": "79bb8343294288d5b0603b0f4bd514677f92dc31ce65241b84862ecd40ec845a"
+        },
+        "rule": "when-ready-v1",
+        "predicates": {
+          "reviewReady": true,
+          "checksPassed": true,
+          "nothingOpen": true,
+          "selfApprovalAllowed": true,
+          "outcomeNext": true,
+          "noSourceChange": true,
+          "noSignatureRequired": true
+        },
+        "checked": [
+          "no reviewer reviews this step (hands-free)",
+          "its checks passed",
+          "nothing was open for it"
+        ],
+        "handsFree": true,
+        "review": {
+          "status": "not-required",
+          "reportSha256": null,
+          "reportPath": null
+        },
+        "checksSha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "decisionListSha256": "sha256:f9bba5b41f74b437b5eb010a04dcf85bdc68d2667de275863c2a9fe946577efb",
+        "ranBy": "ashokraj2011",
+        "generation": 1,
+        "at": "2026-12-21T13:44:02.275Z",
+        "reviewPacketSha256": "0ce9929fe2d8cf15d2079290df70108e750aa4dc67e05cbdbb8bb33440ae3eb7",
+        "evidenceCommit": "bbf58ce605407fbfe6360f489d8bb8bcc3de8fb6"
+      }
     },
     "implementation": {
       "id": "implementation",
       "label": "Build & review",
       "order": 2,
       "defaultAgent": "developer",
-      "status": "not_started",
+      "status": "in_progress",
       "requiredArtifact": {
         "kind": "implementation-summary",
         "path": "artifacts/implementation/implementation-summary.md",
@@ -2800,7 +2876,7 @@
         }
       },
       "qualityCommands": [],
-      "startedAt": null,
+      "startedAt": "2026-12-21T13:44:02.275Z",
       "submittedAt": null,
       "approvedAt": null,
       "approvedBy": null,
@@ -3070,6 +3146,45 @@
       "event": "phase_submitted",
       "phase": "planning",
       "detail": "1 artifacts"
+    },
+    {
+      "at": "2026-12-21T13:44:02.275Z",
+      "actor": "sflow-approved-automatically",
+      "agent": null,
+      "event": "phase-approved-automatically",
+      "phase": "planning",
+      "generation": 1,
+      "rule": "when-ready-v1",
+      "reviewPacketSha256": "0ce9929fe2d8cf15d2079290df70108e750aa4dc67e05cbdbb8bb33440ae3eb7",
+      "predicates": {
+        "reviewReady": true,
+        "checksPassed": true,
+        "nothingOpen": true,
+        "selfApprovalAllowed": true,
+        "outcomeNext": true,
+        "noSourceChange": true,
+        "noSignatureRequired": true
+      },
+      "detail": "approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; advanced to implementation"
+    },
+    {
+      "at": "2026-12-21T13:44:02.275Z",
+      "actor": null,
+      "agent": null,
+      "event": "planning_clarifications_synced",
+      "phase": "specification",
+      "planningPhase": "planning",
+      "planningGeneration": 1,
+      "path": ".sflow-state/artifacts/specification/spec.md",
+      "detail": "planning version 1 added 1 answer after the approved text of .sflow-state/artifacts/specification/spec.md; the approved specification text and its hash (5d4e3b67d29c) are unchanged."
+    },
+    {
+      "at": "2026-12-21T13:44:02.334Z",
+      "actor": "system",
+      "agent": null,
+      "event": "work_interval_started",
+      "phase": "implementation",
+      "detail": "baseline f45715f9482a at 66eb7151a21a"
     }
   ],
   "measurement": {
@@ -3897,13 +4012,171 @@
         },
         "createdAt": "2026-12-21T13:43:56.792Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "20bbc980-b0ab-4c7b-b752-4a1e8ff1500c",
+        "type": "phase-approved",
+        "subject": {
+          "kind": "story",
+          "id": "x-man",
+          "branch": "x-man"
+        },
+        "phaseId": "planning",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": "approved",
+          "reviewPacketSha256": "0ce9929fe2d8cf15d2079290df70108e750aa4dc67e05cbdbb8bb33440ae3eb7",
+          "automatic": true,
+          "rule": "when-ready-v1"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-21T13:44:00.983Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "20bbc980-b0ab-4c7b-b752-4a1e8ff1500c",
+        "eventType": "phase-approved",
+        "capabilityId": "pythonr-ruleegine",
+        "subject": {
+          "aliases": [
+            "x-man"
+          ],
+          "branch": "x-man",
+          "canonicalBranch": "x-man",
+          "createdAt": "2026-12-21T13:34:57.628Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 1,
+          "phase": "planning",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "convert tp puthon",
+          "updatedAt": "2026-12-21T13:44:02.334Z",
+          "workId": "x-man",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "automatic"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a552850007ea4ca8dbbcf0cb430c48db429992437535445a4098d16ac8bc28e1",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "031d5cf54d1f7265d87ef5f05216a397c6b61abd5647c6a631d3bc584ec3bfda",
+          "lifecycleEventId": "20bbc980-b0ab-4c7b-b752-4a1e8ff1500c",
+          "lifecyclePayload": {
+            "decision": "approved",
+            "reviewPacketSha256": "0ce9929fe2d8cf15d2079290df70108e750aa4dc67e05cbdbb8bb33440ae3eb7",
+            "automatic": true,
+            "rule": "when-ready-v1"
+          },
+          "templateSha256": "16cc2e1ee25e715d3589399c31ae8c06871cd8b2fb2952412ceb156ce300def5",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "20bbc980-b0ab-4c7b-b752-4a1e8ff1500c",
+            "type": "phase-approved",
+            "subject": {
+              "kind": "story",
+              "id": "x-man",
+              "branch": "x-man"
+            },
+            "phaseId": "planning",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": "approved",
+              "reviewPacketSha256": "0ce9929fe2d8cf15d2079290df70108e750aa4dc67e05cbdbb8bb33440ae3eb7",
+              "automatic": true,
+              "rule": "when-ready-v1"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-21T13:44:00.983Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/x-man",
+            "parent": "bbf58ce605407fbfe6360f489d8bb8bcc3de8fb6"
+          }
+        },
+        "createdAt": "2026-12-21T13:44:00.983Z"
+      }
     }
   ],
   "repairBudgets": {},
   "workIntervals": {
     "schemaVersion": 1,
-    "current": null,
-    "history": [],
+    "current": {
+      "intervalId": "INT-implementation-G1-001",
+      "phaseId": "implementation",
+      "generation": 1,
+      "baselineSha256": "f45715f9482aa7b9036e813f116c73162486fe2e3435116bae32259f195de2b3",
+      "sourceBaseCommit": "66eb7151a21ab24209e8bc4fa4802cfd8ffd1e4c",
+      "escalationTarget": null,
+      "path": "context/work-intervals/implementation-gen1-baseline.json",
+      "status": "open"
+    },
+    "history": [
+      {
+        "intervalId": "INT-implementation-G1-001",
+        "phaseId": "implementation",
+        "generation": 1,
+        "baselineSha256": "f45715f9482aa7b9036e813f116c73162486fe2e3435116bae32259f195de2b3",
+        "sourceBaseCommit": "66eb7151a21ab24209e8bc4fa4802cfd8ffd1e4c",
+        "escalationTarget": null,
+        "path": "context/work-intervals/implementation-gen1-baseline.json",
+        "status": "open"
+      }
+    ],
     "escalations": []
   },
   "taskOperations": {

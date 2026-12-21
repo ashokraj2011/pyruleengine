@@ -159,3 +159,12 @@ None: this Story pinned no constitution.
 ## Open questions
 
 None material to this specification remain; framework choice and unspecified non-functional limits are implementation decisions, not additional acceptance requirements.
+
+<!-- singularity-flow:planning-clarifications:start -->
+## Planning clarifications
+
+> Answers people gave during `planning` (through version 1), recorded with `clarification record`. SFlow writes this block; a new answer is a new clarification, never an edit here.
+
+- **Q-001:** Which framework should the implementation plan target? My proposal is FastAPI for the JSON API; this is a planning choice, not a requirement already fixed by the specification. _(version 1)_
+  - **Answer:** FastAPI
+<!-- singularity-flow:planning-clarifications:end -->
