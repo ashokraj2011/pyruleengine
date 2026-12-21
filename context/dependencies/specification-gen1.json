@@ -1,0 +1,21 @@
+{
+  "schema": "step-dependencies/v1",
+  "workId": "migration",
+  "phase": "specification",
+  "generation": 1,
+  "publishedAt": "2026-12-21T12:26:28.964Z",
+  "scopeRevision": null,
+  "receipt": {
+    "path": "context/specification-gen1.json",
+    "sha256": "sha256:d8e68f47ad5569bb07d7af702248abe8c585f8f123c3be87c205e63e2438dba2"
+  },
+  "claimMaps": [],
+  "changeSet": null,
+  "edges": [],
+  "unclaimedPaths": [],
+  "coverage": {
+    "state": "resolved",
+    "reasons": []
+  },
+  "recordSha256": "sha256:0b1b247df0b055f73221dce3447641918d8ce79be995cb9d7cb6c2b53501f91e"
+}

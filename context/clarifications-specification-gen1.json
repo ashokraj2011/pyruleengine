@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workId": "migration",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "12e0620d2e9220952fc6ad3b0e97939c84a4f59fbf714ca4dc639d2265a69684",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "d8e68f47ad5569bb07d7af702248abe8c585f8f123c3be87c205e63e2438dba2",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Should the conversion cover the complete Java rule engine in the pinned reference repository, including its public API/CLI and tests, or a specific subset?",
+      "answer": "Complete engine behavior and public interfaces represented by the pinned reference repository; implementation and tests in this Story checkout.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "What compatibility should tests enforce?",
+      "answer": "Preserve the reference engine’s observable behavior, including successful results and defined error/boundary behavior, except where Python platform conventions must be documented as assumptions.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "What test evidence is required for acceptance?",
+      "answer": "Automated tests covering each converted public behavior and representative failure/boundary cases, with the test suite passing.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-004",
+      "question": "Who uses or invokes the converted rule engine?",
+      "answer": "A Python application or developer invoking the engine through the converted public interfaces.",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-005",
+      "question": "Are there performance, compatibility, deployment, or security constraints to preserve?",
+      "answer": "No additional non-functional constraints beyond functional parity and a runnable, maintainable Python implementation.",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-21T12:23:01.573Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}

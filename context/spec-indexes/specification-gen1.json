@@ -1,0 +1,158 @@
+{
+  "clauses": [
+    {
+      "anchor": "[MIGRATION:REQ-001]",
+      "body": "The Python implementation shall expose the complete observable rule-engine behavior represented by the pinned reference interfaces: ad-hoc evaluation, batch evaluation, rule validation, stored-rule CRUD, stored-rule evaluation, evaluation of all stored rules, and operator discovery. The externally observable request and response shapes shall remain compatible with the reference. *(S1, S2, S3)* [scope:SRI-e155647bff9b]",
+      "bodySha256": "b4ee50bfd4d6e76e89a71aad821e693ceb8cdf1d2bf495d95249725ad14c2923",
+      "dependsOn": [],
+      "id": "MIGRATION:REQ-001",
+      "namespace": "MIGRATION",
+      "number": 1,
+      "source": {
+        "line": 107,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "MIGRATION:AC-001",
+        "methods": [
+          "inspection",
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[MIGRATION:REQ-002]",
+      "body": "The evaluator shall preserve the reference semantics for logical nodes, all supported comparison operators and aliases, nested field resolution, wildcard projections, output-template resolution, enabled/disabled rules, traces, ordering, missing/null values, invalid types, validation errors, and boundary conditions. Python platform conventions may differ only where recorded as an assumption. *(S1, S3)* [scope:SRI-93da3c2af482]",
+      "bodySha256": "98cfeb34e8484a3eb9085732e95358f8bc5c95240d9e8a1dfd141efa5bf3f064",
+      "dependsOn": [],
+      "id": "MIGRATION:REQ-002",
+      "namespace": "MIGRATION",
+      "number": 2,
+      "source": {
+        "line": 108,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "MIGRATION:AC-001",
+        "methods": [
+          "inspection",
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[MIGRATION:REQ-003]",
+      "body": "The stored-rule interface shall validate on create and update, generate an identifier when absent, preserve an update path identifier, maintain in-memory rules, sort lists and batches by descending priority with stable ties, and report unknown identifiers as not found. *(S2)*",
+      "bodySha256": "b003c5c4c9538d4e6b902d5477916ba74f5227c20af084aa1ec308dc284b0c54",
+      "dependsOn": [],
+      "id": "MIGRATION:REQ-003",
+      "namespace": "MIGRATION",
+      "number": 3,
+      "source": {
+        "line": 109,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[MIGRATION:REQ-004]",
+      "body": "The engine shall provide deterministic empty, failure, partial, and disabled-rule outcomes described in this specification without silently coercing invalid input or hiding validation errors. *(S2, S3)*",
+      "bodySha256": "9a7d467b1850396f89887de882b7d13227d7cb138b24018d2154f9c3dd89d3e8",
+      "dependsOn": [],
+      "id": "MIGRATION:REQ-004",
+      "namespace": "MIGRATION",
+      "number": 4,
+      "source": {
+        "line": 110,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[MIGRATION:REQ-005]",
+      "body": "The converted implementation shall include automated tests for every converted public behavior, including successful evaluation, nested and wildcard conditions, output resolution, stored-rule lifecycle, batch ordering/early stop, operator discovery, validation rejection, missing/null values, incompatible types, and representative boundary cases. *(S1, S2, S3)*",
+      "bodySha256": "e5783177fdb0c7c435d3a71cfab55cafef347e068bd35232260390e63b381439",
+      "dependsOn": [],
+      "id": "MIGRATION:REQ-005",
+      "namespace": "MIGRATION",
+      "number": 5,
+      "source": {
+        "line": 111,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": "MIGRATION:AC-001",
+        "methods": [
+          "inspection",
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[MIGRATION:REQ-006]",
+      "body": "The automated test suite shall pass against the converted implementation before acceptance; a passing suite is evidence of the requested `test cases` outcome, not a substitute for preserving the specified behavior. *(S1, S2, S3)*",
+      "bodySha256": "02bc6f528be029c92445cec9c6057154ae19b8cd1bec24b3021a1b5490d43eea",
+      "dependsOn": [],
+      "id": "MIGRATION:REQ-006",
+      "namespace": "MIGRATION",
+      "number": 6,
+      "source": {
+        "line": 112,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[MIGRATION:AC-001]",
+      "body": "Automated tests demonstrate that the Python implementation reproduces the pinned reference's public rule-engine behavior and the tests pass, with failures identifying the affected behavior or boundary case. *(S1, S2, S3)*",
+      "bodySha256": "2683965d382989b574d89ab13c7f91591e46497c8b78269d238c88db8d757f34",
+      "dependsOn": [],
+      "id": "MIGRATION:AC-001",
+      "namespace": "MIGRATION",
+      "number": 1,
+      "source": {
+        "line": 114,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "MIGRATION:AC-001",
+        "methods": [
+          "inspection",
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "165f614ca3719cdafa9618ef228a772b9f5bdbda1f8c89eaf77b150680373ada",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 13650,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "f2a9c48869dbf6fb2d1867afe160696cc385e54b8fe69ba35e86c473dd62d955"
+  },
+  "workId": "migration"
+}
