@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 3,
+  "workId": "x-man",
+  "epicId": null,
+  "planId": null,
+  "jiraIssueId": "x-man",
+  "initialJiraKey": null,
+  "currentJiraKey": null,
+  "canonicalBranch": "x-man",
+  "submittedBranch": "x-man",
+  "submissionCommit": "6a5653f9b02568eaea7c624dffc7dff7efeddfa3",
+  "sourceCommit": "6a5653f9b02568eaea7c624dffc7dff7efeddfa3",
+  "sourceTreeSha256": "sha256:d9275c5be6e6c326cf7f87755220b60295e4592fcb6b7c49808c9cf9d6c2e9b4",
+  "codeTreeSha256": "sha256:d9275c5be6e6c326cf7f87755220b60295e4592fcb6b7c49808c9cf9d6c2e9b4",
+  "phase": "planning",
+  "generation": 1,
+  "authorship": {
+    "schemaVersion": 1,
+    "producer": "governed-agent",
+    "channel": "copilot-host",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "governedAgentContext": {
+      "agentId": "architect"
+    },
+    "kernelModel": {
+      "invoked": false,
+      "status": "exact",
+      "invocationIds": []
+    },
+    "externalAiUse": {
+      "value": "unknown",
+      "status": "unavailable"
+    },
+    "changeOrigins": [
+      "copilot"
+    ],
+    "source": {
+      "kind": "in-place",
+      "filename": "plan.md",
+      "mediaType": "text/markdown",
+      "sha256": "dabaa8567a4aca6908d5b28471f9bfe697d5f6dc43f314242506dd1cbbe1cb42",
+      "bytes": 9261
+    },
+    "generation": 1,
+    "publishedAt": "2026-12-21T13:43:51.954Z"
+  },
+  "artifacts": [
+    {
+      "path": ".sflow-state/artifacts/planning/plan.md",
+      "kind": "document",
+      "sha256": "c550f900168a3e35e06987a4737ec0ae8b824e2c28f70dd65f0c6f1f40f571bc",
+      "size": 18231,
+      "reference": {
+        "handle": "sfref:v1:story:x-man:794498ea866ad9128f555782dba4d109bd53a4c173a9a501d0a37e46cd94d42f",
+        "recordHash": "794498ea866ad9128f555782dba4d109bd53a4c173a9a501d0a37e46cd94d42f"
+      }
+    }
+  ],
+  "references": [
+    {
+      "handle": "sfref:v1:story:x-man:794498ea866ad9128f555782dba4d109bd53a4c173a9a501d0a37e46cd94d42f",
+      "recordHash": "794498ea866ad9128f555782dba4d109bd53a4c173a9a501d0a37e46cd94d42f",
+      "purpose": "review-evidence",
+      "required": true
+    }
+  ],
+  "agentBriefs": [
+    {
+      "consumerPhase": "implementation",
+      "status": "ready",
+      "path": "context/briefs/planning-gen1-for-implementation.json",
+      "renderedPath": "context/briefs/planning-gen1-for-implementation.md",
+      "sourceSha256": "c550f900168a3e35e06987a4737ec0ae8b824e2c28f70dd65f0c6f1f40f571bc",
+      "sourceBytes": 18231,
+      "renderedSha256": "038e84a162f19e9131a46b4d551df2489a8d866ba8c7ac17fe127c4d87ed1995",
+      "integritySha256": "0cc4688e856d36b2eb54eecfe1a5a2941bdb15167495b6d7eac419c17da3c326"
+    },
+    {
+      "consumerPhase": "release",
+      "status": "ready",
+      "path": "context/briefs/planning-gen1-for-release.json",
+      "renderedPath": "context/briefs/planning-gen1-for-release.md",
+      "sourceSha256": "c550f900168a3e35e06987a4737ec0ae8b824e2c28f70dd65f0c6f1f40f571bc",
+      "sourceBytes": 18231,
+      "renderedSha256": "c9327d31741f91e9ebd93355c99f736e2e4de31dd18cad386e915712011be109",
+      "integritySha256": "ceb59e662eb83209e5a099ea83ca049db66116cad5655354317fea3d7d037987"
+    }
+  ],
+  "checks": [],
+  "usage": [
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-12-21T13:43:51.954Z",
+      "completedAt": "2026-12-21T13:43:51.954Z",
+      "agent": "architect",
+      "generation": 1
+    }
+  ],
+  "approvals": [],
+  "visualAssurance": null,
+  "submissionEvidence": {
+    "architectureIntent": null,
+    "architectureDecision": null,
+    "testExecutions": [],
+    "claimMaps": [
+      {
+        "kind": "planned",
+        "generation": 1,
+        "path": "context/claims/planning-gen1-planned.json",
+        "sha256": "6408c713f7c1962f8eeb2a9298ad2d774b24aa0b62caf0fd6a87017341bc0d45"
+      }
+    ],
+    "checksSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "artifactSetSha256": "bb30db137e0f03f1d70f596a845584214447a4359be46cc75623d4e8a67e196c"
+  },
+  "witnessReview": {
+    "enrollment": {
+      "schemaVersion": 1,
+      "mode": "disabled",
+      "witnessedClauses": {
+        "enabled": false,
+        "profiles": []
+      },
+      "testcaseExact": {
+        "mode": "disabled",
+        "profile": null,
+        "requiredAssurance": "unavailable",
+        "policySha256": "sha256:12b50a34a1f03338377ecd76f44b20cbee83e7b91a0b07392ef08e3d8fd60800"
+      },
+      "claimMapContractVersion": 2,
+      "cab": null,
+      "sgos": null,
+      "rollout": {
+        "id": "wel-v0.2-observe",
+        "version": 1,
+        "enrollment": "new-story-only"
+      },
+      "configurationAuthority": {
+        "repository": "https://github.com/ashokraj2011/pyruleengine.git",
+        "branch": "sflow/config",
+        "commit": "8049a08138ea5c3a40ef9bc0d804f4201d1f7ca5",
+        "projectionSha256": "8999eab227fa37b4552984ccf8f1e3713f8c5da065d1da23ee36891a20313cbf"
+      }
+    },
+    "enrollmentClassification": "enrolled",
+    "enrollmentReason": null,
+    "clauseMappings": [],
+    "testcaseObservations": []
+  },
+  "submittedAt": "2026-12-21T13:43:57.670Z",
+  "submittedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "status": "awaiting_review",
+  "packetSha256": "0ce9929fe2d8cf15d2079290df70108e750aa4dc67e05cbdbb8bb33440ae3eb7"
+}

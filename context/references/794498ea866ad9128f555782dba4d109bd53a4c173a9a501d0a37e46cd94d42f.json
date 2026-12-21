@@ -1,0 +1,28 @@
+{
+  "artifact": {
+    "generation": 1,
+    "mediaType": "text/markdown",
+    "outputId": "document",
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "phaseId": "planning"
+  },
+  "createdAt": "2026-12-21T13:43:57.736Z",
+  "kind": "governed-reference",
+  "repository": {
+    "id": ".w-5d92e3976c139fbebb28f1bc",
+    "origin": "https://github.com/ashokraj2011/pyruleengine.git"
+  },
+  "revision": {
+    "bytes": 18231,
+    "commitSha": "6a5653f9b02568eaea7c624dffc7dff7efeddfa3",
+    "sha256": "c550f900168a3e35e06987a4737ec0ae8b824e2c28f70dd65f0c6f1f40f571bc"
+  },
+  "schemaVersion": 1,
+  "subject": {
+    "branch": "x-man",
+    "id": "x-man",
+    "kind": "story",
+    "subjectRevision": 1
+  },
+  "visibility": "model"
+}
