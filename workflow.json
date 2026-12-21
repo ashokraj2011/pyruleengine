@@ -3251,6 +3251,22 @@
       "event": "decision_settled",
       "phase": "implementation",
       "detail": "STL-003 (plan-accounting) settled by SFlow: Listed pytest.ini in the plan as a supporting test file: it is pytest's own configuration, for every requirement's tests. Evidence: pytest.ini is pytest's own configuration: it says how the tests run, not what the product does (pytest.ini); every test run is still checked for a narrowed run (the step's test runs)"
+    },
+    {
+      "at": "2026-12-21T03:18:37.441Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "decision_settled",
+      "phase": "implementation",
+      "detail": "STL-004 (plan-accounting) settled by SFlow: Listed app/__init__.py in the plan as a supporting change (Python package marker): it declares the planned folder app without adding behavior. Evidence: app/__init__.py is a boilerplate Python package marker with no executable logic (app/__init__.py); app/main.py is planned in the same folder (the approved plan)"
+    },
+    {
+      "at": "2026-12-21T03:18:37.441Z",
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "event": "decision_settled",
+      "phase": "implementation",
+      "detail": "STL-005 (plan-accounting) settled by SFlow: Listed ruleengine/__init__.py in the plan as a supporting change (Python package marker): it declares the planned folder ruleengine without adding behavior. Evidence: ruleengine/__init__.py is a boilerplate Python package marker with no executable logic (ruleengine/__init__.py); ruleengine/evaluator.py is planned in the same folder (the approved plan)"
     }
   ],
   "measurement": {
@@ -4795,6 +4811,153 @@
         },
         "createdAt": "2026-12-20T22:33:07.476Z"
       }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "1bdd4168-3fa7-469c-af36-469815a090a2",
+        "type": "decision-made",
+        "subject": {
+          "kind": "story",
+          "id": "conert-pyhton",
+          "branch": "conert-pyhton"
+        },
+        "phaseId": "implementation",
+        "generation": 0,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "decision": "settled",
+          "reviewPacketSha256": null,
+          "settledIds": [
+            "STL-004",
+            "STL-005"
+          ],
+          "kind": "plan-accounting"
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-21T03:18:37.468Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "1bdd4168-3fa7-469c-af36-469815a090a2",
+        "eventType": "decision-made",
+        "capabilityId": "pythonr-ruleegine",
+        "subject": {
+          "aliases": [
+            "conert-pyhton"
+          ],
+          "branch": "conert-pyhton",
+          "canonicalBranch": "conert-pyhton",
+          "createdAt": "2026-12-20T22:15:03.975Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "implementation",
+          "generation": 0,
+          "phase": "implementation",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 2,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 1,
+              "in_progress": 1,
+              "awaiting_approval": 0,
+              "approved": 2,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "implementation",
+              "status": "in_progress",
+              "generation": 0
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "convert tp puthon",
+          "updatedAt": "2026-12-21T03:18:37.441Z",
+          "workId": "conert-pyhton",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": "developer",
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a552850007ea4ca8dbbcf0cb430c48db429992437535445a4098d16ac8bc28e1",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "7d5e9f202128ae31f2c33702a860d87d81a17b0649dfe8db7fdb0d54fcc43222",
+          "lifecycleEventId": "1bdd4168-3fa7-469c-af36-469815a090a2",
+          "lifecyclePayload": {
+            "decision": "settled",
+            "reviewPacketSha256": null,
+            "settledIds": [
+              "STL-004",
+              "STL-005"
+            ],
+            "kind": "plan-accounting"
+          },
+          "templateSha256": "1cc0c6965520e3062c435ee126ee0779bcef23637ffc092f4508755162eca27f",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "1bdd4168-3fa7-469c-af36-469815a090a2",
+            "type": "decision-made",
+            "subject": {
+              "kind": "story",
+              "id": "conert-pyhton",
+              "branch": "conert-pyhton"
+            },
+            "phaseId": "implementation",
+            "generation": 0,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": "developer",
+            "authorityGroup": null,
+            "payload": {
+              "decision": "settled",
+              "reviewPacketSha256": null,
+              "settledIds": [
+                "STL-004",
+                "STL-005"
+              ],
+              "kind": "plan-accounting"
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-21T03:18:37.468Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/conert-pyhton",
+            "parent": "da860dcec42fea3d30fddd69c467e57ebab405c0"
+          }
+        },
+        "createdAt": "2026-12-21T03:18:37.468Z"
+      }
     }
   ],
   "repairBudgets": {},
@@ -4929,8 +5092,8 @@
       "storyIdentity": "e805dbe09de8d8b556a67aea298af9527decc330345bebaa282371e875b93193",
       "id": "WT-791af0b55b28e9323f5176168ea1337f2fec1bcc747f4130e59b377aba08c22c",
       "inputSha256": "b04a0164c70b2946fb3aa232d3379a496626add96490894bf3bd4775b6c20e9c",
-      "revision": 7,
-      "state": "validate-draft",
+      "revision": 8,
+      "state": "publish-ready",
       "continuations": 0,
       "maximumContinuations": 3,
       "repairConsumed": 0,
@@ -4947,11 +5110,11 @@
         {
           "kind": "validation",
           "inputSha256": "b04a0164c70b2946fb3aa232d3379a496626add96490894bf3bd4775b6c20e9c",
-          "fingerprint": "0346b5ed9638adef0584427e3afcd2a61922f8837f8a301e3f5f92f6dde28204"
+          "fingerprint": "b1fc0624fcc722da3295b818342773548939001557f101f56e000c76397d47f2"
         }
       ],
       "blockedCode": null,
-      "recordSha256": "161ca82af4cb16f49ad083a22b020bad8f6a54a0ced654d9b541b984b7fafd1c"
+      "recordSha256": "fc1e5cf9bbd66b5764ef01dc60dfea19326d4612699bfb6c9364fbcbd8aa1597"
     }
   },
   "scopeRevisions": [
@@ -5157,6 +5320,62 @@
       "actor": "ashokraj2011",
       "agent": "developer",
       "at": "2026-12-20T22:33:07.450Z"
+    },
+    {
+      "id": "STL-004",
+      "kind": "plan-accounting",
+      "subject": "file:app/__init__.py",
+      "phase": "implementation",
+      "answer": "Listed app/__init__.py in the plan as a supporting change (Python package marker): it declares the planned folder app without adding behavior.",
+      "evidence": [
+        {
+          "what": "app/__init__.py is a boilerplate Python package marker with no executable logic",
+          "where": "app/__init__.py"
+        },
+        {
+          "what": "app/main.py is planned in the same folder",
+          "where": "the approved plan"
+        }
+      ],
+      "by": "sflow",
+      "effect": {
+        "file": "app/__init__.py",
+        "class": "repository-metadata",
+        "rule": "package-marker",
+        "writer": "person",
+        "basis": "not-recorded"
+      },
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "at": "2026-12-21T03:18:37.441Z"
+    },
+    {
+      "id": "STL-005",
+      "kind": "plan-accounting",
+      "subject": "file:ruleengine/__init__.py",
+      "phase": "implementation",
+      "answer": "Listed ruleengine/__init__.py in the plan as a supporting change (Python package marker): it declares the planned folder ruleengine without adding behavior.",
+      "evidence": [
+        {
+          "what": "ruleengine/__init__.py is a boilerplate Python package marker with no executable logic",
+          "where": "ruleengine/__init__.py"
+        },
+        {
+          "what": "ruleengine/evaluator.py is planned in the same folder",
+          "where": "the approved plan"
+        }
+      ],
+      "by": "sflow",
+      "effect": {
+        "file": "ruleengine/__init__.py",
+        "class": "repository-metadata",
+        "rule": "package-marker",
+        "writer": "person",
+        "basis": "not-recorded"
+      },
+      "actor": "ashokraj2011",
+      "agent": "developer",
+      "at": "2026-12-21T03:18:37.441Z"
     }
   ],
   "departures": [
