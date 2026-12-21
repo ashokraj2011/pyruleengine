@@ -1,0 +1,35 @@
+{
+  "artifact": {
+    "bytes": 9929,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "role": "document",
+    "sha256": "5d4e3b67d29c5a5daead9b6405a1155d537055a0901e6bce4baa50571b9c9aaa"
+  },
+  "configuration": {
+    "revision": "8049a08138ea5c3a40ef9bc0d804f4201d1f7ca5",
+    "sha256": "031d5cf54d1f7265d87ef5f05216a397c6b61abd5647c6a631d3bc584ec3bfda"
+  },
+  "generation": 1,
+  "inputs": [],
+  "integritySha256": "12f89b830d02106cfc919892dbee1b0489158dd49c537f283db65aca11625f62",
+  "phase": "specification",
+  "producer": {
+    "actor": "88361104+ashokraj2011@users.noreply.github.com",
+    "agent": "product-owner",
+    "kind": "governed-agent"
+  },
+  "publication": {
+    "branch": "x-man",
+    "commit": null,
+    "publishedAt": "2026-12-21T13:39:38.215Z"
+  },
+  "schemaVersion": 1,
+  "subject": {
+    "id": "x-man",
+    "kind": "story"
+  },
+  "template": {
+    "path": "config/wfa/blobs/sha256/c880e8e5563e3d4e9ca7a0effd903b4a7eacd87a75fd46b064a8d1b4fdb1cd7c",
+    "sha256": "c880e8e5563e3d4e9ca7a0effd903b4a7eacd87a75fd46b064a8d1b4fdb1cd7c"
+  }
+}

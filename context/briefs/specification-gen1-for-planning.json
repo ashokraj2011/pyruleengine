@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "workId": "x-man",
+  "producer": {
+    "phase": "specification",
+    "generation": 1
+  },
+  "consumer": {
+    "phase": "planning"
+  },
+  "source": {
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "5d4e3b67d29c5a5daead9b6405a1155d537055a0901e6bce4baa50571b9c9aaa",
+    "bytes": 9929
+  },
+  "policy": {
+    "projection": "approved-summary",
+    "preserve": [
+      "Actors",
+      "User scenarios",
+      "Failure and empty states",
+      "Permissions",
+      "Boundary conditions",
+      "Requirements",
+      "Non-functional requirements",
+      "Assumptions",
+      "Out of scope"
+    ],
+    "maximumSummaryBytes": 32768,
+    "expansion": "hash-bound-reference",
+    "fallback": "block"
+  },
+  "policySha256": "ad9f77ec2409a7c7e71d3a2e6e96018c815245c3c21845f78d811f212b7d1db7",
+  "status": "ready",
+  "summary": {
+    "heading": "Agent brief"
+  },
+  "preserved": [
+    "Actors",
+    "User scenarios",
+    "Failure and empty states",
+    "Permissions",
+    "Boundary conditions",
+    "Requirements",
+    "Non-functional requirements",
+    "Assumptions",
+    "Out of scope"
+  ],
+  "rendered": {
+    "path": "context/briefs/specification-gen1-for-planning.md",
+    "sha256": "b1aa65db5fcf8111385b6a0e86e982c3422655df0729e2dfca20d3bce62e9096",
+    "bytes": 7548
+  },
+  "generatedAt": "2026-12-21T13:39:38.261Z",
+  "integritySha256": "41ed30bfff90c6aeb05d642d029a2dae9ea2047df64d1ece64fe17edef74b27e"
+}

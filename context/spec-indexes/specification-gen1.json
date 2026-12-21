@@ -1,0 +1,154 @@
+{
+  "clauses": [
+    {
+      "anchor": "[X-MAN:REQ-001]",
+      "body": "The Python service MUST expose the reference REST API routes and preserve externally visible request/response JSON fields and corresponding HTTP outcomes for ad-hoc evaluation, batch evaluation, rule validation, stored-rule create/list/get/update/delete/evaluation, evaluation of all stored rules, and operator discovery. The operator catalog and rule JSON cover the reference comparison operators, aliases, logical ALL/ANY/NOT nodes, value-field comparisons, case sensitivity, nested/wildcard field paths, traces, and output templates. *(S1, S2, S3)*",
+      "bodySha256": "96ce4e8555666b4bd3a211684ecbca5c783ff12358af35c1f6e823bb49499eec",
+      "dependsOn": [],
+      "id": "X-MAN:REQ-001",
+      "namespace": "X-MAN",
+      "number": 1,
+      "source": {
+        "line": 109,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[X-MAN:REQ-002]",
+      "body": "Rule evaluation MUST preserve the reference behavior for valid, invalid, enabled and disabled rules; logical conditions; field resolution; comparison operators; match/no-match outputs; and optional condition traces. *(S1)*",
+      "bodySha256": "1ec5516c9ccd73c088664130c0b3b9ab7af73248ea99f0c4158514ef4de45635",
+      "dependsOn": [],
+      "id": "X-MAN:REQ-002",
+      "namespace": "X-MAN",
+      "number": 2,
+      "source": {
+        "line": 110,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[X-MAN:REQ-003]",
+      "body": "Stored-rule operations MUST preserve the reference lifecycle, generated IDs when omitted, priority-sorted listing, validation on create/update, and not-found behavior for unknown IDs. *(S2)*",
+      "bodySha256": "fef135a14152df4a4c0068fff360a0352188f9c4235e7d4ed08ec206686fbd95",
+      "dependsOn": [],
+      "id": "X-MAN:REQ-003",
+      "namespace": "X-MAN",
+      "number": 3,
+      "source": {
+        "line": 111,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[X-MAN:REQ-004]",
+      "body": "Batch evaluation MUST validate all rules before evaluation, order by descending priority stably, honor stop-on-first-match and trace options, and report the reference result list and match summaries. *(S3)*",
+      "bodySha256": "23bb02c08260a2ca7b76b2d1577a9ba7f76e2bfa6722c3ba1deacfbff67b7a0e",
+      "dependsOn": [],
+      "id": "X-MAN:REQ-004",
+      "namespace": "X-MAN",
+      "number": 4,
+      "source": {
+        "line": 112,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[X-MAN:REQ-005]",
+      "body": "The API MUST provide validation results and operator metadata, including each operator's name, aliases, whether it requires a value, and description. *(S3)*",
+      "bodySha256": "78afc75273baca5033732a78890b18ce3ccc4386197862edcdf69e08c8862696",
+      "dependsOn": [],
+      "id": "X-MAN:REQ-005",
+      "namespace": "X-MAN",
+      "number": 5,
+      "source": {
+        "line": 113,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[X-MAN:REQ-006]",
+      "body": "The reference's existing API test cases MUST be ported and pass against the Python implementation, covering nested matching/output resolution, non-match output, wildcard paths/operator aliases, invalid-rule rejection, and stored-rule create/evaluate/not-found behavior. *(S1, S2)* [scope:SRI-e155647bff9b]",
+      "bodySha256": "3be379d302102c477cde0fa4117d10934f5e3a722f6bf859f942d0d641fddd07",
+      "dependsOn": [],
+      "id": "X-MAN:REQ-006",
+      "namespace": "X-MAN",
+      "number": 6,
+      "source": {
+        "line": 114,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "REQ",
+      "verification": {
+        "criterionId": null,
+        "methods": [
+          "test"
+        ]
+      }
+    },
+    {
+      "anchor": "[X-MAN:AC-001]",
+      "body": "**Acceptance criterion:** The ported reference test cases pass, and added parity tests verify the public API/data contract and the behaviors specified above, including batch order/tie/stop behavior, validation, disabled rules and optional traces. *(S1, S2, S3)*",
+      "bodySha256": "1385432f79d120e815e3218ec1b823fd677c49d51345d6decdc16fbff6ae1f5d",
+      "dependsOn": [],
+      "id": "X-MAN:AC-001",
+      "namespace": "X-MAN",
+      "number": 1,
+      "source": {
+        "line": 116,
+        "path": ".sflow-state/artifacts/specification/spec.md"
+      },
+      "type": "AC",
+      "verification": {
+        "criterionId": "X-MAN:AC-001",
+        "methods": [
+          "test"
+        ]
+      }
+    }
+  ],
+  "generation": 1,
+  "indexSha256": "9a9dd7d8b1add8f7699dbe08ed001211ebea9a9f33a379a334faa992da82a45b",
+  "phase": "specification",
+  "schemaVersion": 1,
+  "source": {
+    "bytes": 9929,
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "sha256": "5d4e3b67d29c5a5daead9b6405a1155d537055a0901e6bce4baa50571b9c9aaa"
+  },
+  "workId": "x-man"
+}

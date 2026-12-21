@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "workId": "x-man",
+  "phase": "specification",
+  "generation": 1,
+  "mode": "required",
+  "promptPath": "context/prompts/specification-gen1.md",
+  "promptSha256": "081cf18ddff6ba0105f0ea7ab8d736963fba5c5465f70c59e52d503ce897c43e",
+  "groundingRecordPath": "context/specification-gen1.json",
+  "groundingRecordSha256": "46ca642b811cdcdc448be7e6e0a3d0360e42a7252eb3667fcd23d244d3631a5a",
+  "responses": [
+    {
+      "id": "Q-001",
+      "question": "Choose or describe what should be converted. You can answer unknown/defer.",
+      "answer": "Complete engine and its existing behavior",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-002",
+      "question": "What should demonstrate success? E.g. port/reference test parity, Python-specific tests, or both. You can answer unknown/defer.",
+      "answer": "Equivalent behavior, demonstrated by ported tests",
+      "status": "answered",
+      "blocking": false
+    },
+    {
+      "id": "Q-003",
+      "question": "Should Python preserve the reference's public API/data formats, or may those be redesigned? You can answer unknown/defer.",
+      "answer": "Preserve externally visible API and data formats where present",
+      "status": "answered",
+      "blocking": false
+    }
+  ],
+  "completed": true,
+  "recordedAt": "2026-12-21T13:38:37.295Z",
+  "recordedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": null,
+    "githubLookup": "not-checked"
+  },
+  "agent": "product-owner"
+}

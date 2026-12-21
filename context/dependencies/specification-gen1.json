@@ -1,0 +1,21 @@
+{
+  "schema": "step-dependencies/v1",
+  "workId": "x-man",
+  "phase": "specification",
+  "generation": 1,
+  "publishedAt": "2026-12-21T13:39:38.215Z",
+  "scopeRevision": null,
+  "receipt": {
+    "path": "context/specification-gen1.json",
+    "sha256": "sha256:46ca642b811cdcdc448be7e6e0a3d0360e42a7252eb3667fcd23d244d3631a5a"
+  },
+  "claimMaps": [],
+  "changeSet": null,
+  "edges": [],
+  "unclaimedPaths": [],
+  "coverage": {
+    "state": "resolved",
+    "reasons": []
+  },
+  "recordSha256": "sha256:bcdd79de505384449f6b74bc8c4fb0e4101f6abc86b2093eee9fc3fda5877c7a"
+}
