@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "workId": "migration",
+  "workType": "spec-driven-standard",
+  "phase": "planning",
+  "generation": 1,
+  "mode": "enforce",
+  "recordedAt": "2026-12-21T12:29:49.109Z",
+  "renderedSha256": "e5bbc353ab2c5a249fe607937234c08df8adcafa9e2991ecc63faf25abdeb883",
+  "warnings": [],
+  "inputs": [
+    {
+      "phase": "specification",
+      "path": "artifacts/specification/spec.md",
+      "repositoryPath": ".sflow-state/artifacts/specification/spec.md",
+      "optional": false,
+      "maxBytes": null,
+      "status": "captured",
+      "producerStatus": "approved",
+      "producerGeneration": 1,
+      "approvedAt": "2026-12-21T12:26:39.043Z",
+      "approvedBy": null,
+      "approvedSha256": "f2a9c48869dbf6fb2d1867afe160696cc385e54b8fe69ba35e86c473dd62d955",
+      "sha256": "f2a9c48869dbf6fb2d1867afe160696cc385e54b8fe69ba35e86c473dd62d955",
+      "bytes": 13650,
+      "source": {
+        "path": ".sflow-state/artifacts/specification/spec.md",
+        "rawSha256": "sha256:f2a9c48869dbf6fb2d1867afe160696cc385e54b8fe69ba35e86c473dd62d955"
+      },
+      "representation": {
+        "kind": "summary",
+        "sha256": "sha256:febe6904efde08e25c73be550309f542c4bd2740cf25cbba48157191b21f39ad",
+        "bytes": 10983,
+        "complete": false,
+        "expansionHandle": "sfref:v1:story:migration:38478d0ec1775d1f151e91514a66b7ba86d4eafcfbd0726926e451cefc5a6c02"
+      },
+      "injectedBytes": 10983,
+      "truncated": false,
+      "authoredBytes": 13650,
+      "managedBytesExcluded": 0,
+      "projection": {
+        "kind": "approved-summary",
+        "preserve": [
+          "Actors",
+          "User scenarios",
+          "Failure and empty states",
+          "Permissions",
+          "Boundary conditions",
+          "Requirements",
+          "Non-functional requirements",
+          "Assumptions",
+          "Out of scope"
+        ],
+        "maximumSummaryBytes": 32768,
+        "expansion": "hash-bound-reference",
+        "fallback": "block",
+        "briefPath": "context/briefs/specification-gen1-for-planning.md",
+        "briefSha256": "febe6904efde08e25c73be550309f542c4bd2740cf25cbba48157191b21f39ad",
+        "expansionHandle": "sfref:v1:story:migration:38478d0ec1775d1f151e91514a66b7ba86d4eafcfbd0726926e451cefc5a6c02"
+      }
+    }
+  ]
+}

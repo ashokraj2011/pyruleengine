@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 2,
+  "kind": "planned",
+  "recordedAt": "2026-12-21T12:29:49.221Z",
+  "claims": {
+    "MIGRATION:AC-001": {
+      "expectedPaths": [
+        "pyruleengine/api.py",
+        "pyruleengine/evaluator.py",
+        "pyruleengine/models.py"
+      ],
+      "tests": [
+        "tests/test_api.py",
+        "tests/test_engine.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Passing package and FastAPI parity tests demonstrate reference behavior and identify failures by behavior or boundary case."
+    },
+    "MIGRATION:REQ-001": {
+      "expectedPaths": [
+        "pyruleengine/api.py",
+        "pyruleengine/models.py",
+        "pyruleengine/service.py"
+      ],
+      "tests": [
+        "tests/test_api.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "All reference operations and JSON contracts are callable through the package and `/api` interface."
+    },
+    "MIGRATION:REQ-002": {
+      "expectedPaths": [
+        "pyruleengine/comparator.py",
+        "pyruleengine/evaluator.py",
+        "pyruleengine/field_resolver.py",
+        "pyruleengine/validator.py"
+      ],
+      "tests": [
+        "tests/test_api.py",
+        "tests/test_engine.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Supported operators, paths, templates, traces, validation, ordering, and boundaries match reference outcomes."
+    },
+    "MIGRATION:REQ-003": {
+      "expectedPaths": [
+        "pyruleengine/repository.py",
+        "pyruleengine/service.py"
+      ],
+      "tests": [
+        "tests/test_api.py",
+        "tests/test_service.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Create/update/list/get/evaluate/delete and all-stored operations preserve IDs, ordering, in-memory state, and not-found behavior."
+    },
+    "MIGRATION:REQ-004": {
+      "expectedPaths": [
+        "pyruleengine/api.py",
+        "pyruleengine/evaluator.py",
+        "pyruleengine/validator.py"
+      ],
+      "tests": [
+        "tests/test_api.py",
+        "tests/test_engine.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "new",
+      "observableResult": "Empty, invalid, partial, disabled, missing, null, and incompatible-type outcomes are deterministic and visible."
+    },
+    "MIGRATION:REQ-005": {
+      "expectedPaths": [],
+      "tests": [
+        "tests/test_api.py",
+        "tests/test_engine.py",
+        "tests/test_service.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "test-only",
+      "observableResult": "Tests cover every listed public behavior and representative failure/boundary case."
+    },
+    "MIGRATION:REQ-006": {
+      "expectedPaths": [
+        "pyproject.toml"
+      ],
+      "tests": [
+        "tests/test_api.py",
+        "tests/test_engine.py",
+        "tests/test_service.py"
+      ],
+      "testDisposition": "applicable",
+      "testReason": null,
+      "deviation": null,
+      "fulfillment": "configuration",
+      "observableResult": "The declared Python test command completes successfully against the converted implementation."
+    }
+  },
+  "verificationContracts": [
+    {
+      "clauseId": "MIGRATION:AC-001",
+      "combination": "all",
+      "slots": [
+        {
+          "slot": "http-parity",
+          "method": "test",
+          "role": "supporting",
+          "witness": {
+            "path": "tests/test_api.py"
+          },
+          "requiredAssurance": "module-observed"
+        },
+        {
+          "slot": "package-parity",
+          "method": "test",
+          "role": "primary",
+          "witness": {
+            "path": "tests/test_engine.py"
+          },
+          "requiredAssurance": "module-observed"
+        },
+        {
+          "slot": "reference-contract",
+          "method": "inspection",
+          "role": "primary",
+          "witness": {
+            "path": "pyruleengine/api.py"
+          },
+          "requiredAssurance": "source-bound"
+        }
+      ]
+    }
+  ],
+  "workId": "migration",
+  "phase": "planning",
+  "generation": 1,
+  "source": {
+    "path": ".sflow-state/artifacts/planning/plan.md",
+    "sha256": "43e082daa417542b61820341d1baed364c15cd9bf698eef19c7aff642f1a2875",
+    "bytes": 31811
+  }
+}

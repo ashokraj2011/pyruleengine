@@ -1,0 +1,136 @@
+{
+  "schema": "step-dependencies/v1",
+  "workId": "migration",
+  "phase": "planning",
+  "generation": 1,
+  "publishedAt": "2026-12-21T12:29:49.161Z",
+  "scopeRevision": {
+    "revision": 1,
+    "revisionSha256": "sha256:d4e45c6bc07f35bedbc8b699811edeba0d1a796487a8d63105fb2fc7cdefeb11"
+  },
+  "receipt": {
+    "path": "context/planning-gen1.json",
+    "sha256": "sha256:ebb1003bcc39004380e7b1cb7b924cd804280a24e9fec195b525af0e72b7558e"
+  },
+  "claimMaps": [
+    {
+      "phase": "planning",
+      "kind": "planned",
+      "generation": 1,
+      "path": "context/claims/planning-gen1-planned.json",
+      "sha256": "11b42d2228b389cf0fba7606b9b11b2668d7aa9cd254527f3262c4fe8ee40dc4"
+    }
+  ],
+  "changeSet": null,
+  "edges": [
+    {
+      "kind": "input",
+      "clause": "MIGRATION:AC-001",
+      "statementSha256": "2683965d382989b574d89ab13c7f91591e46497c8b78269d238c88db8d757f34"
+    },
+    {
+      "kind": "input",
+      "clause": "MIGRATION:REQ-001",
+      "statementSha256": "b4ee50bfd4d6e76e89a71aad821e693ceb8cdf1d2bf495d95249725ad14c2923"
+    },
+    {
+      "kind": "input",
+      "clause": "MIGRATION:REQ-002",
+      "statementSha256": "98cfeb34e8484a3eb9085732e95358f8bc5c95240d9e8a1dfd141efa5bf3f064"
+    },
+    {
+      "kind": "input",
+      "clause": "MIGRATION:REQ-003",
+      "statementSha256": "b003c5c4c9538d4e6b902d5477916ba74f5227c20af084aa1ec308dc284b0c54"
+    },
+    {
+      "kind": "input",
+      "clause": "MIGRATION:REQ-004",
+      "statementSha256": "9a7d467b1850396f89887de882b7d13227d7cb138b24018d2154f9c3dd89d3e8"
+    },
+    {
+      "kind": "input",
+      "clause": "MIGRATION:REQ-005",
+      "statementSha256": "e5783177fdb0c7c435d3a71cfab55cafef347e068bd35232260390e63b381439"
+    },
+    {
+      "kind": "input",
+      "clause": "MIGRATION:REQ-006",
+      "statementSha256": "02bc6f528be029c92445cec9c6057154ae19b8cd1bec24b3021a1b5490d43eea"
+    },
+    {
+      "kind": "claim",
+      "clause": "MIGRATION:AC-001"
+    },
+    {
+      "kind": "claim",
+      "clause": "MIGRATION:REQ-001"
+    },
+    {
+      "kind": "claim",
+      "clause": "MIGRATION:REQ-002"
+    },
+    {
+      "kind": "claim",
+      "clause": "MIGRATION:REQ-003"
+    },
+    {
+      "kind": "claim",
+      "clause": "MIGRATION:REQ-004"
+    },
+    {
+      "kind": "claim",
+      "clause": "MIGRATION:REQ-005"
+    },
+    {
+      "kind": "claim",
+      "clause": "MIGRATION:REQ-006"
+    },
+    {
+      "kind": "citation",
+      "clause": "MIGRATION:AC-001",
+      "path": ".sflow-state/artifacts/planning/plan.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "MIGRATION:REQ-001",
+      "path": ".sflow-state/artifacts/planning/plan.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "MIGRATION:REQ-002",
+      "path": ".sflow-state/artifacts/planning/plan.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "MIGRATION:REQ-003",
+      "path": ".sflow-state/artifacts/planning/plan.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "MIGRATION:REQ-004",
+      "path": ".sflow-state/artifacts/planning/plan.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "MIGRATION:REQ-005",
+      "path": ".sflow-state/artifacts/planning/plan.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "MIGRATION:REQ-006",
+      "path": ".sflow-state/artifacts/planning/plan.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "SPK:CON-031",
+      "path": ".sflow-state/artifacts/planning/plan.md"
+    }
+  ],
+  "unclaimedPaths": [],
+  "coverage": {
+    "state": "resolved",
+    "reasons": []
+  },
+  "recordSha256": "sha256:c834f1935fd8892eb8ed71a8c7076fd34d0a010422b68c8ddf7f5a9491c13f66"
+}
