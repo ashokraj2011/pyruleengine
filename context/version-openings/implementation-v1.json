@@ -1,0 +1,46 @@
+{
+  "schema": "version-opening/v1",
+  "operationId": "vo-15bf281f3674e5b85de6765c65af388e",
+  "payloadDigest": "sha256:8c0bf8ae43bfb506cf17a02116d25f21f7f1bb2cc865bb274127e773c71b2481",
+  "proposal": {
+    "schema": "version-opening-proposal/v1",
+    "operation": "version-opening/v1",
+    "workId": "x-man",
+    "phase": "implementation",
+    "step": "Build & review",
+    "kind": "code",
+    "version": 1,
+    "highWatermark": 0,
+    "from": {
+      "published": 0,
+      "publicationDigest": null
+    },
+    "abandoned": null,
+    "reason": "initial",
+    "consent": "not-required",
+    "evidence": {
+      "testsRecorded": false
+    },
+    "confirmation": null,
+    "adoption": null,
+    "configurationRevision": "031d5cf54d1f7265d87ef5f05216a397c6b61abd5647c6a631d3bc584ec3bfda",
+    "lifecycleRevision": "432463d24b2a28cdbc3747a51a9091a734520af9"
+  },
+  "proposalDigest": "sha256:84cd3c0cd31f38ef6519b2357ad436dd858af24754e5d904e0ce3a13ef72c48b",
+  "consent": null,
+  "writer": {
+    "fence": 1,
+    "writerId": "vw-71ced7712d2ea2c357f2ccb810774f07",
+    "operationId": "vo-15bf281f3674e5b85de6765c65af388e",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011"
+    }
+  },
+  "intent": {
+    "id": "27fa0581-caf2-44c0-ab8c-ff7c369ff740",
+    "receiptSha256": "sha256:f92c155de757a05a49a1b32cec0a0d4c4db236cc8373351487596929fd5fa415"
+  },
+  "openedAt": "2026-12-21T13:44:11.415Z"
+}
