@@ -1,0 +1,51 @@
+{
+  "artifact": {
+    "bytes": 2285,
+    "path": ".sflow-state/artifacts/release/verification/evidence-index.md",
+    "role": "document",
+    "sha256": "0827ebdd75a49292c0f4fce307d98944db5cf93cdf5cc874c48495a015194dab"
+  },
+  "configuration": {
+    "revision": "9f163c069ba0cdb50044833741578349a1b54551",
+    "sha256": "7d5e9f202128ae31f2c33702a860d87d81a17b0649dfe8db7fdb0d54fcc43222"
+  },
+  "generation": 1,
+  "inputs": [
+    {
+      "kind": null,
+      "path": "artifacts/implementation/implementation-summary.md",
+      "sha256": null
+    },
+    {
+      "kind": null,
+      "path": "artifacts/planning/plan.md",
+      "sha256": null
+    },
+    {
+      "kind": null,
+      "path": "artifacts/specification/spec.md",
+      "sha256": null
+    }
+  ],
+  "integritySha256": "2b2ce4fa2baff1e570f36eca4db8cdc34e7848599ad68670bc7c80c661acf3e6",
+  "phase": "release",
+  "producer": {
+    "actor": "88361104+ashokraj2011@users.noreply.github.com",
+    "agent": null,
+    "kind": "deterministic"
+  },
+  "publication": {
+    "branch": "conert-pyhton",
+    "commit": null,
+    "publishedAt": "2026-12-21T03:22:18.745Z"
+  },
+  "schemaVersion": 1,
+  "subject": {
+    "id": "conert-pyhton",
+    "kind": "story"
+  },
+  "template": {
+    "path": "config/wfa/blobs/sha256/8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6",
+    "sha256": "8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6"
+  }
+}

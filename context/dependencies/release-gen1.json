@@ -1,0 +1,84 @@
+{
+  "schema": "step-dependencies/v1",
+  "workId": "conert-pyhton",
+  "phase": "release",
+  "generation": 1,
+  "publishedAt": "2026-12-21T03:22:18.745Z",
+  "scopeRevision": {
+    "revision": 1,
+    "revisionSha256": "sha256:1790ed32ef08369c8172f03e6163278937a015e9aa187e8e9ba6e8e20be91e69"
+  },
+  "receipt": null,
+  "claimMaps": [],
+  "changeSet": null,
+  "edges": [
+    {
+      "kind": "citation",
+      "clause": "CONERT-PYHTON:AC-001",
+      "path": ".sflow-state/artifacts/release/conformance.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "CONERT-PYHTON:AC-001",
+      "path": ".sflow-state/artifacts/release/verification/evidence-index.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "CONERT-PYHTON:AC-002",
+      "path": ".sflow-state/artifacts/release/conformance.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "CONERT-PYHTON:AC-002",
+      "path": ".sflow-state/artifacts/release/verification/evidence-index.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "CONERT-PYHTON:BEH-001",
+      "path": ".sflow-state/artifacts/release/conformance.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "CONERT-PYHTON:CON-001",
+      "path": ".sflow-state/artifacts/release/conformance.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "CONERT-PYHTON:IFC-001",
+      "path": ".sflow-state/artifacts/release/conformance.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "CONERT-PYHTON:REQ-001",
+      "path": ".sflow-state/artifacts/release/conformance.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "CONERT-PYHTON:REQ-002",
+      "path": ".sflow-state/artifacts/release/conformance.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "CONERT-PYHTON:REQ-003",
+      "path": ".sflow-state/artifacts/release/conformance.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "CONERT-PYHTON:REQ-004",
+      "path": ".sflow-state/artifacts/release/conformance.md"
+    },
+    {
+      "kind": "citation",
+      "clause": "CONERT-PYHTON:REQ-004",
+      "path": ".sflow-state/artifacts/release/verification/evidence-index.md"
+    }
+  ],
+  "unclaimedPaths": [],
+  "coverage": {
+    "state": "unresolved",
+    "reasons": [
+      "receipt-missing"
+    ]
+  },
+  "recordSha256": "sha256:bbe73693cc823991874c5a04220d6514af0943b9a43a39771b36d6913c3670ff"
+}

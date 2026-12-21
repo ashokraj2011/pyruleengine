@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "kind": "sflow-code-explanation-artifact",
   "workId": "conert-pyhton",
-  "phase": "implementation",
+  "phase": "release",
   "baseline": "66eb7151a21ab24209e8bc4fa4802cfd8ffd1e4c",
-  "explanationSetSha256": "sha256:3f80db46d50f4e228142ce48264b38a0fcb00d72beb5f300a13c16e357ba6e6c",
+  "explanationSetSha256": "sha256:9a0fddd7a715105322d8c3ac588659b670d0ced787640e55b82b9f96f003c790",
   "explanation": {
     "schemaVersion": 1,
     "kind": "comprehension-code-explanation",
@@ -16,13 +16,13 @@
     "reason": null,
     "candidate": {
       "binding": "repository-change-set-compatibility",
-      "sha256": "sha256:6f4e88de0191b91e9acdef49d64f7a08c827114c46d748b4297333dc960c55a9",
+      "sha256": "sha256:8181f0e8c62591ba7776962a092ad131fa6735befc9ef9df8b182a41c0d31025",
       "truth": "working-tree",
       "context": {
         "workId": "conert-pyhton",
-        "phase": "implementation",
+        "phase": "release",
         "base": "66eb7151a21ab24209e8bc4fa4802cfd8ffd1e4c",
-        "source": "generation-intent"
+        "source": "story-base"
       }
     },
     "scope": {
@@ -110,19 +110,19 @@
       "reason": null
     },
     "sources": {
-      "manifestSha256": "sha256:2372835e220b336fb7a9fde1b4a628bb8659b565112da3721f9986c43fec1a07",
+      "manifestSha256": "sha256:c77329ee1170cc861347c4eb6583a1d3e580279295058269c9ca78fae02be42b",
       "diffPreviewSha256": "sha256:cb453def55224965eb5e54cde96b34f865f67e0eb2be898965f0e77577f93c80",
       "cachedStructureSha256": "sha256:92dcbfbe5012256d8143405e7e262780fe7c295a2377912cce5013585fe72cbc",
-      "evidenceProjectionSha256": "sha256:bf91536c2a8cd1c0b1655145a1d0873cc64aa1f51ed17f11ab71989f119198ca",
-      "graphSha256": "sha256:7d390baca683b1639dfd4af28d40bd3756121ed5a3d33ab8dec7a440cb03d0a4"
+      "evidenceProjectionSha256": "sha256:d0fbb8a45a9ca35880e12e3db885419bad42038950d3cec725623c81461c7898",
+      "graphSha256": "sha256:c9b1d5802180508e06a89eeb25f11a3a0046e2b17809310147dd7496a56f9759"
     },
     "whyEachChange": [
       {
         "unitId": "H-001",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-0601F0A666A4C5A0B4E6",
-        "regionSha256": "sha256:0601f0a666a4c5a0b4e660e23e92fc6c43e071a4fa8ec262c1f0d93240d9a2ea",
+        "regionId": "REG-7CAC5D5A793BB600926B",
+        "regionSha256": "sha256:7cac5d5a793bb600926bc0805fbabb4371ad942bb2f9b7d3e5302cc60ddc8123",
         "sourceChangeId": "sha256:fd85d074c1ea8284b4d8c8f8a0c0a2336b6f1fb21573cc0d815ed112135de40c",
         "operation": "added",
         "location": {
@@ -155,14 +155,14 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:e94935bf63a589e29f4cc0f5fcb26a63c233f17728a4e8851b26f931c8bf0a88"
+        "explanationUnitSha256": "sha256:47f528469167529262de6be857859bfe8397876d5bbdc6f631348529eae123bf"
       },
       {
         "unitId": "H-002",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-0FFE1A50DD06CD05042D",
-        "regionSha256": "sha256:0ffe1a50dd06cd05042d8d8189c9db2037531e7f47cfd3132a02f9d3a4679574",
+        "regionId": "REG-0AD2718A4473AB6D8597",
+        "regionSha256": "sha256:0ad2718a4473ab6d8597a48db1a94a050e2063da35a48f15d8ed10439eefe019",
         "sourceChangeId": "sha256:11a57d224c5df4c2d50d4a659a55dd34979a53599999081a7596b4a98ebe974e",
         "operation": "added",
         "location": {
@@ -195,14 +195,14 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:f7b9d6423cc4b70bbc4b616ddd0e15a84cbd388b216f9e1e31509d21a6cfe9f3"
+        "explanationUnitSha256": "sha256:ead47514e59e18f212599ff608f12ebf6699d1bf810e7d99fa6396f83f0516ab"
       },
       {
         "unitId": "H-003",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-38A0C22724C9261084FE",
-        "regionSha256": "sha256:38a0c22724c9261084fe660662c37ce7355093f47b5f118fc933e52009cbd812",
+        "regionId": "REG-21DFE8317199372FC36D",
+        "regionSha256": "sha256:21dfe8317199372fc36d16bc1e966db3bdc5e135aa92bd07cec81ddbab6cccb8",
         "sourceChangeId": "sha256:fb4549114ad12399ad10bef63db061ae1211a80bd0f19e3d5a090f15229a91f8",
         "operation": "added",
         "location": {
@@ -235,14 +235,14 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:78e8c44bf7b37af5c9c3c678b92876f4b03434191fbb66173487f33b695721f3"
+        "explanationUnitSha256": "sha256:4303a6759aa49aa1b183dba7725daae6b41f1e62889b4eae1a96704c8364326d"
       },
       {
         "unitId": "H-004",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-31BB0AF5C901EB44841C",
-        "regionSha256": "sha256:31bb0af5c901eb44841c38f1526d60d8a4b0c948976f28b07b6efaa985bf014d",
+        "regionId": "REG-48232DE19279F63EAF06",
+        "regionSha256": "sha256:48232de19279f63eaf069143d0751757c11a4c5eaf7fc087520dd3c66a7ed418",
         "sourceChangeId": "sha256:22c4eb262314eca70651e73159fd7ce917248a3331b3b12ee94d99c642bf1be4",
         "operation": "added",
         "location": {
@@ -275,14 +275,14 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:f35d98b3b95cca35fa299e0b9103c3123c9f941ec1615fcc9caf7b3b73e719c2"
+        "explanationUnitSha256": "sha256:81e811853ddb4698f1ccc86bb20e43eb645c3a2adc066498f88247e575b5f1fa"
       },
       {
         "unitId": "H-005",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-8CAD07D362C17E0017DE",
-        "regionSha256": "sha256:8cad07d362c17e0017de18e739276e1f569772477b42d5414e030083070096e1",
+        "regionId": "REG-B874F77668BCA54A3B35",
+        "regionSha256": "sha256:b874f77668bca54a3b3555845e4ed829601ad3a265af5bcc8e230c1b11f66ae1",
         "sourceChangeId": "sha256:402def35a648160462c7b049f9c8af790b7f80cd9561a849b85b0a081e7352db",
         "operation": "added",
         "location": {
@@ -315,14 +315,14 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:4e34325b7f0a3ab9e3bbb4a3cc7ac1994a132779fcef8e4e70031a6216eebc49"
+        "explanationUnitSha256": "sha256:690e537d9d8526840ab6de9dcb86e6bd5c925081ae6bfa6fc4806a0e5d6142f0"
       },
       {
         "unitId": "H-006",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-847E1AA2E5DEAC729A60",
-        "regionSha256": "sha256:847e1aa2e5deac729a6030705910e11d97a68c17f92cffbe93973af5bc3b882a",
+        "regionId": "REG-EA189ABAF7E676BD4ACC",
+        "regionSha256": "sha256:ea189abaf7e676bd4acc76d87a0bb52d296c83b15778fa583d45adb3ebc3108b",
         "sourceChangeId": "sha256:d9e6c1540775cbd77d0204784298e09fddf306df2515621bdd5894d1f97c8df2",
         "operation": "added",
         "location": {
@@ -355,14 +355,14 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:bc5c69e46237a5aa4d8154da08da3395a895caec69be5437d4dfe42b9f96b1e0"
+        "explanationUnitSha256": "sha256:04712f1a5f2c8b2887a63f9d36cdebbbc20a0fd4b5c546d2c73a14ba91ef470c"
       },
       {
         "unitId": "H-007",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-7A917D1450231235F8C0",
-        "regionSha256": "sha256:7a917d1450231235f8c0691b04ddba5352d4f5f77320b85abfde332ce85f2a65",
+        "regionId": "REG-3317BACD59D5885EDCC5",
+        "regionSha256": "sha256:3317bacd59d5885edcc56dfd687a21cae6722afbce9a303380840001a647877d",
         "sourceChangeId": "sha256:493ec753340b790ac3be61bb226db3722dd29e80b75e256c37e5373f3efab38c",
         "operation": "added",
         "location": {
@@ -395,14 +395,14 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:ff3e54704a6fc6e7dec54c86818e6bc31ffd85120c99b457bbc8ee368ad917ce"
+        "explanationUnitSha256": "sha256:8e97a0880c987c6192a2bf66be4c6793d2f702acbc5c17928a9e49d5a1b6b4e8"
       },
       {
         "unitId": "H-008",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-89BF5D7BAD9DF6218BFF",
-        "regionSha256": "sha256:89bf5d7bad9df6218bff7c0a637c24902a06098767e87ba4a18f8955d90dbf4f",
+        "regionId": "REG-11597A539C67A7DBE4AA",
+        "regionSha256": "sha256:11597a539c67a7dbe4aa1da969a0b4ae5b79433d63ce4c4d9f69a166656c4f4a",
         "sourceChangeId": "sha256:7ac52d3c843359c733e9f91ff9ea6e2b670aaf376690daf7f972e2c0f574e7f3",
         "operation": "added",
         "location": {
@@ -435,14 +435,14 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:0361067c96a396a7f119206e08e0350c3aa50f94b439294e639e0613430038f8"
+        "explanationUnitSha256": "sha256:5854cf3ae2c133617b5c041fd68d5b4ba0fdd186d2fa65b9593dacda365e07cf"
       },
       {
         "unitId": "H-009",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-F6B3FCD53D8B709094B9",
-        "regionSha256": "sha256:f6b3fcd53d8b709094b97eae76a6eb7c634550506900e9e2980795b5afa8a5dd",
+        "regionId": "REG-FFA58FF38932BF8FB4BF",
+        "regionSha256": "sha256:ffa58ff38932bf8fb4bfb690314c9177acae42c3f9b0bd3c9102be672deef115",
         "sourceChangeId": "sha256:75ebc5d2db4b49f6885a6779d324947a516df7f5177d7b82403aac1424c34240",
         "operation": "added",
         "location": {
@@ -475,14 +475,14 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:13d4d40eaa62b7dd0540c6c4daef68b0d59f4af25b5068388dde7125957a5533"
+        "explanationUnitSha256": "sha256:b47dbb9804327b2dfe2aa96930a30215cb838b1a31b964e4cdb173858f617690"
       },
       {
         "unitId": "H-010",
         "unitKind": "diff-hunk",
         "explanationStatus": "unexplained",
-        "regionId": "REG-A7E99DF2C5394FE9F12F",
-        "regionSha256": "sha256:a7e99df2c5394fe9f12f6066a4212a0fac8d67f8f4a166a9fd3e5bb80c31435c",
+        "regionId": "REG-15823814612394BB6640",
+        "regionSha256": "sha256:15823814612394bb6640ab82c5fe92e39c0a037ec9fde0512f0d0ef4036788e0",
         "sourceChangeId": "sha256:c69f1208e018efe2224ab4b0824d84ee8bbd019a8c4e496b79ff9760b88c0c0e",
         "operation": "added",
         "location": {
@@ -515,7 +515,7 @@
           "clauseIds": [],
           "references": []
         },
-        "explanationUnitSha256": "sha256:99f60c7f124f57565647459b46fed31f1704fdcb1380401f7a3eaaaf4732e1d3"
+        "explanationUnitSha256": "sha256:c7dcaed45f1fd5ab0e03e21e8a29f0e6b7e38d490e09166b91009599cc2f6dbc"
       }
     ],
     "impact": {
@@ -594,7 +594,7 @@
       ],
       "opaqueUnitIds": []
     },
-    "explanationSetSha256": "sha256:3f80db46d50f4e228142ce48264b38a0fcb00d72beb5f300a13c16e357ba6e6c",
-    "explanationSha256": "sha256:0d41449c803825e2a783be31b722aa9b38a9c01dceef862c71c81f734d6a9869"
+    "explanationSetSha256": "sha256:9a0fddd7a715105322d8c3ac588659b670d0ced787640e55b82b9f96f003c790",
+    "explanationSha256": "sha256:c235d6d6e5d537cc9bd5bb750cf4bc8f22d20834a48c7b96c62e07aa2315f8e8"
   }
 }

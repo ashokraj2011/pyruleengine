@@ -172,3 +172,4 @@ Build & review version 1: The independent check from the approved Specification 
 - Build & review version 1: Planned property P3 (CONERT-PYHTON:REQ-004) is hollow: The Java and Python reference outcomes agree for every pinned supported comparison input.
 - Specification version 1: No independent source-grounded review report exists.
 - Planning version 1: No independent source-grounded review report exists.
+- Build & review version 1: No independent source-grounded review report exists.
