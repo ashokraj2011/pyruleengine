@@ -1,0 +1,28 @@
+{
+  "artifact": {
+    "generation": 1,
+    "mediaType": "text/markdown",
+    "outputId": "document",
+    "path": ".sflow-state/artifacts/implementation/implementation-summary.md",
+    "phaseId": "implementation"
+  },
+  "createdAt": "2026-12-21T03:22:03.183Z",
+  "kind": "governed-reference",
+  "repository": {
+    "id": ".w-ed137ceec8fad61a0f30826a",
+    "origin": "https://github.com/ashokraj2011/pyruleengine.git"
+  },
+  "revision": {
+    "bytes": 16500,
+    "commitSha": "af6a38ee1e37829f0f4281833df10719b3c60994",
+    "sha256": "5286abd5de4d3026c47dbd89062f54b57c93f14549d18ff251eded4bcde213d9"
+  },
+  "schemaVersion": 1,
+  "subject": {
+    "branch": "conert-pyhton",
+    "id": "conert-pyhton",
+    "kind": "story",
+    "subjectRevision": 1
+  },
+  "visibility": "model"
+}

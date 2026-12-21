@@ -1,0 +1,28 @@
+{
+  "artifact": {
+    "generation": 1,
+    "mediaType": "text/plain",
+    "outputId": "document",
+    "path": ".sflow-state/artifacts/evidence/conert-pyhton-con-001.txt",
+    "phaseId": "implementation"
+  },
+  "createdAt": "2026-12-21T03:22:03.138Z",
+  "kind": "governed-reference",
+  "repository": {
+    "id": ".w-ed137ceec8fad61a0f30826a",
+    "origin": "https://github.com/ashokraj2011/pyruleengine.git"
+  },
+  "revision": {
+    "bytes": 318,
+    "commitSha": "af6a38ee1e37829f0f4281833df10719b3c60994",
+    "sha256": "7e2cf097d580151ef219bbc66cd28ff5b9525e1c209e1af32bcdf2fa77b37c14"
+  },
+  "schemaVersion": 1,
+  "subject": {
+    "branch": "conert-pyhton",
+    "id": "conert-pyhton",
+    "kind": "story",
+    "subjectRevision": 1
+  },
+  "visibility": "model"
+}

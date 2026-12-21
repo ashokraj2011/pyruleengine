@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 3,
+  "workId": "conert-pyhton",
+  "epicId": null,
+  "planId": null,
+  "jiraIssueId": "conert-pyhton",
+  "initialJiraKey": null,
+  "currentJiraKey": null,
+  "canonicalBranch": "conert-pyhton",
+  "submittedBranch": "conert-pyhton",
+  "submissionCommit": "af6a38ee1e37829f0f4281833df10719b3c60994",
+  "sourceCommit": "af6a38ee1e37829f0f4281833df10719b3c60994",
+  "sourceTreeSha256": "sha256:587877811a23f40c4227f8b915fa4df374de2b241a08b8c8a14d76614aba81f4",
+  "codeTreeSha256": "sha256:587877811a23f40c4227f8b915fa4df374de2b241a08b8c8a14d76614aba81f4",
+  "phase": "implementation",
+  "generation": 1,
+  "authorship": {
+    "schemaVersion": 1,
+    "producer": "governed-agent",
+    "channel": "copilot-host",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "governedAgentContext": {
+      "agentId": "developer"
+    },
+    "kernelModel": {
+      "invoked": false,
+      "status": "exact",
+      "invocationIds": []
+    },
+    "externalAiUse": {
+      "value": "unknown",
+      "status": "unavailable"
+    },
+    "changeOrigins": [
+      "copilot"
+    ],
+    "source": {
+      "kind": "in-place",
+      "filename": "implementation-summary.md",
+      "mediaType": "text/markdown",
+      "sha256": "b6374ca96d78dce7ca25dcd6ba5190cbb44247365d85b7c4309439a4576e8df8",
+      "bytes": 4289
+    },
+    "generation": 1,
+    "publishedAt": "2026-12-21T03:21:55.299Z"
+  },
+  "artifacts": [
+    {
+      "path": ".sflow-state/artifacts/evidence/conert-pyhton-con-001.txt",
+      "kind": "document",
+      "sha256": "7e2cf097d580151ef219bbc66cd28ff5b9525e1c209e1af32bcdf2fa77b37c14",
+      "size": 318,
+      "reference": {
+        "handle": "sfref:v1:story:conert-pyhton:778555fc5daede7552a9087fcafd995d7151dc64d926b85aa70dd0b2cad61f5d",
+        "recordHash": "778555fc5daede7552a9087fcafd995d7151dc64d926b85aa70dd0b2cad61f5d"
+      }
+    },
+    {
+      "path": ".sflow-state/artifacts/implementation/implementation-summary.md",
+      "kind": "document",
+      "sha256": "5286abd5de4d3026c47dbd89062f54b57c93f14549d18ff251eded4bcde213d9",
+      "size": 16500,
+      "reference": {
+        "handle": "sfref:v1:story:conert-pyhton:dbe749078674b0ba8af141a29f80aa2be0b53281c1c1ab66fc61643c0f790ec0",
+        "recordHash": "dbe749078674b0ba8af141a29f80aa2be0b53281c1c1ab66fc61643c0f790ec0"
+      }
+    },
+    {
+      "path": "app/__init__.py",
+      "kind": "code",
+      "sha256": "45390889d8a4a81a685fa8f8fb38422e5f6ff8840d7df1405f088ab5347ae8e2",
+      "size": 35
+    },
+    {
+      "path": "app/main.py",
+      "kind": "code",
+      "sha256": "a0748717933e635b919144c0f30fd5063a319c2a833b0d1e5305ed981fbfd4ab",
+      "size": 4008
+    },
+    {
+      "path": "pytest.ini",
+      "kind": "configuration",
+      "sha256": "efcce6f55356a0fdaf6f9631b9d9a9a92fd1caba8ddce5809b8a77bb998cc3ba",
+      "size": 40
+    },
+    {
+      "path": "ruleengine/__init__.py",
+      "kind": "code",
+      "sha256": "a817dad52d94808453ea7719b64515be93f16c78f4c153df54a932150731abe8",
+      "size": 35
+    },
+    {
+      "path": "ruleengine/evaluator.py",
+      "kind": "code",
+      "sha256": "449750be722cb2e2bf16f7fe82ace1ac887d21c2d82bfacff310fb1c496e8d9c",
+      "size": 16956
+    },
+    {
+      "path": "ruleengine/models.py",
+      "kind": "code",
+      "sha256": "b496fb952f8d753cae0e199a1051ff065fc81f95049129bfbf971ab5919663df",
+      "size": 2001
+    },
+    {
+      "path": "ruleengine/repository.py",
+      "kind": "code",
+      "sha256": "41a49266c50273fd07f354e881c28dcda2fad674a5d7a0be7d5ace228f7299b4",
+      "size": 778
+    },
+    {
+      "path": "ruleengine/service.py",
+      "kind": "code",
+      "sha256": "f1553300ea3ab15119004523c5c3599f023c5b11e21995ec06ab571c1ec10a52",
+      "size": 3139
+    },
+    {
+      "path": "tests/test_api.py",
+      "kind": "test",
+      "sha256": "08590af50942bf79dfc3f7e94d5431e1f2252b7e42619bf1b4ad7a476a6c4839",
+      "size": 1859
+    },
+    {
+      "path": "tests/test_rule_evaluator.py",
+      "kind": "test",
+      "sha256": "f90ac4ea2efc4eca27f163a7be294a4c6ba5dd885dfe36b369e0cc4888a9a89e",
+      "size": 2560
+    }
+  ],
+  "references": [
+    {
+      "handle": "sfref:v1:story:conert-pyhton:778555fc5daede7552a9087fcafd995d7151dc64d926b85aa70dd0b2cad61f5d",
+      "recordHash": "778555fc5daede7552a9087fcafd995d7151dc64d926b85aa70dd0b2cad61f5d",
+      "purpose": "review-evidence",
+      "required": true
+    },
+    {
+      "handle": "sfref:v1:story:conert-pyhton:dbe749078674b0ba8af141a29f80aa2be0b53281c1c1ab66fc61643c0f790ec0",
+      "recordHash": "dbe749078674b0ba8af141a29f80aa2be0b53281c1c1ab66fc61643c0f790ec0",
+      "purpose": "review-evidence",
+      "required": true
+    }
+  ],
+  "agentBriefs": [],
+  "checks": [
+    {
+      "id": ".-python-tests",
+      "command": "python3 -B -m pytest -p no:cacheprovider --junitxml=.sflow/results/python-tests.xml",
+      "kind": "test",
+      "requirement": "required",
+      "workingDirectory": ".",
+      "resultIsolated": true,
+      "externalModelPolicy": "never",
+      "timeoutMs": 1800000,
+      "sourceCommit": "66eb7151a21ab24209e8bc4fa4802cfd8ffd1e4c",
+      "sourceTreeSha256": "sha256:587877811a23f40c4227f8b915fa4df374de2b241a08b8c8a14d76614aba81f4",
+      "codeTreeSha256": "sha256:587877811a23f40c4227f8b915fa4df374de2b241a08b8c8a14d76614aba81f4",
+      "testRuntime": {
+        "node": "v26.12.0",
+        "platform": "darwin",
+        "arch": "arm64",
+        "profile": {
+          "nodeOptions": []
+        },
+        "nodeOptionsSha256": "sha256:12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+        "sha256": "sha256:f15dcad9c80b6efa9c83161aec98ae14475b39f8c90cbe5c3c5f656cc23e1fb0"
+      },
+      "startedAt": "2026-12-21T03:19:37.766Z",
+      "completedAt": "2026-12-21T03:19:40.729Z",
+      "status": "passed",
+      "exitCode": 0,
+      "signal": null,
+      "stdout": "",
+      "stderr": "",
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutTruncated": false,
+      "stderrTruncated": false,
+      "evidenceUse": "reused",
+      "reusedFrom": {
+        "attemptId": "TA-7834bf44f67b98f01fd8",
+        "phase": "implementation",
+        "generation": 1,
+        "commit": "66eb7151a21ab24209e8bc4fa4802cfd8ffd1e4c",
+        "treeSha256": "sha256:587877811a23f40c4227f8b915fa4df374de2b241a08b8c8a14d76614aba81f4",
+        "receiptPath": "context/code-delivery/tests/attempts/implementation/TA-7834bf44f67b98f01fd8.json",
+        "receiptSha256": "01b7794372755b08c845256c20010c216c2d546566344cf5ba3432c12e2385e1",
+        "counts": {
+          "discovered": 8,
+          "passed": 8,
+          "failed": 0,
+          "skipped": 0
+        }
+      }
+    }
+  ],
+  "usage": [
+    {
+      "status": "unavailable",
+      "source": "copilot-otel-unavailable",
+      "provider": null,
+      "model": null,
+      "requestedModel": null,
+      "resolvedModel": null,
+      "resolvedModelAssurance": "unavailable",
+      "inputTokens": null,
+      "outputTokens": null,
+      "cachedInputTokens": null,
+      "cacheWriteInputTokens": null,
+      "totalTokens": null,
+      "providerCost": null,
+      "costStatus": "unavailable",
+      "spans": null,
+      "startedAt": "2026-12-21T03:21:55.299Z",
+      "completedAt": "2026-12-21T03:21:55.299Z",
+      "agent": "developer",
+      "generation": 1
+    }
+  ],
+  "approvals": [],
+  "visualAssurance": null,
+  "submissionEvidence": {
+    "architectureIntent": null,
+    "architectureDecision": null,
+    "codeDelivery": {
+      "path": "context/code-delivery/implementation-gen1.json",
+      "sha256": "4c6737d1e4ce691368f159f82c370948548947937f982af6f565367c6cc7478d",
+      "changeSetPath": "context/code-delivery/implementation-gen1-changes.json",
+      "changeSetDigest": "sha256:bdcaa2fac53bc4a2c2ca0bc44d4b556e807685170d28976239363dbfc9b1b47e",
+      "status": "ready",
+      "autoCandidate": null,
+      "autoCandidateVerification": null
+    },
+    "testExecutions": [
+      {
+        "commandId": ".-python-tests",
+        "path": "context/code-delivery/tests/attempts/implementation/TA-7834bf44f67b98f01fd8.json",
+        "sha256": "01b7794372755b08c845256c20010c216c2d546566344cf5ba3432c12e2385e1",
+        "status": "passed"
+      }
+    ],
+    "claimMaps": [
+      {
+        "kind": "observed",
+        "generation": 1,
+        "path": "context/claims/implementation-gen1-observed.json",
+        "sha256": "a42014d225dd1710db730bc97e0ad035f9fa4159e8f2fa03f1d4a5cbbd93a126"
+      }
+    ],
+    "checksSha256": "e72f9bf7b7a1c0556719321d490df50f99cf912a76eff806b86e1f86b5409602",
+    "artifactSetSha256": "7d802b04a9a515abf9e76db580ebd796258ff487094cbad6a92e3235c1e6c483"
+  },
+  "witnessReview": {
+    "enrollment": {
+      "schemaVersion": 1,
+      "mode": "disabled",
+      "witnessedClauses": {
+        "enabled": false,
+        "profiles": []
+      },
+      "testcaseExact": {
+        "mode": "disabled",
+        "profile": null,
+        "requiredAssurance": "unavailable",
+        "policySha256": "sha256:12b50a34a1f03338377ecd76f44b20cbee83e7b91a0b07392ef08e3d8fd60800"
+      },
+      "claimMapContractVersion": 2,
+      "cab": null,
+      "sgos": null,
+      "rollout": {
+        "id": "wel-v0.2-observe",
+        "version": 1,
+        "enrollment": "new-story-only"
+      },
+      "configurationAuthority": {
+        "repository": "https://github.com/ashokraj2011/pyruleengine.git",
+        "branch": "sflow/config",
+        "commit": "9f163c069ba0cdb50044833741578349a1b54551",
+        "projectionSha256": "6db6e38fcfec516aa18d089f15176ecf00027b5bb8ade24a6fc3a353e5b26123"
+      }
+    },
+    "enrollmentClassification": "enrolled",
+    "enrollmentReason": null,
+    "clauseMappings": [],
+    "testcaseObservations": []
+  },
+  "submittedAt": "2026-12-21T03:22:03.063Z",
+  "submittedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "status": "awaiting_review",
+  "packetSha256": "760d07f55d2c604dc654c4e7cbb9f73ea4cd8c6911974ee8359448b0ead72d81"
+}

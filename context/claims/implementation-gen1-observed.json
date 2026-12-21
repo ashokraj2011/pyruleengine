@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 2,
+  "kind": "observed",
+  "recordedAt": "2026-12-21T03:22:02.947Z",
+  "claims": {
+    "CONERT-PYHTON:AC-001": {
+      "observedPaths": [
+        "ruleengine/evaluator.py",
+        "ruleengine/service.py"
+      ],
+      "testResults": [
+        "tests/test_rule_evaluator.py"
+      ],
+      "commits": [
+        "af6a38ee1e37829f0f4281833df10719b3c60994"
+      ],
+      "verdict": "partial",
+      "deviation": null
+    },
+    "CONERT-PYHTON:AC-002": {
+      "observedPaths": [
+        "app/main.py",
+        "ruleengine/evaluator.py",
+        "ruleengine/service.py"
+      ],
+      "testResults": [
+        "tests/test_api.py"
+      ],
+      "commits": [
+        "af6a38ee1e37829f0f4281833df10719b3c60994"
+      ],
+      "verdict": "partial",
+      "deviation": null
+    },
+    "CONERT-PYHTON:BEH-001": {
+      "observedPaths": [
+        "app/main.py",
+        "ruleengine/evaluator.py",
+        "ruleengine/service.py"
+      ],
+      "testResults": [
+        "tests/test_api.py",
+        "tests/test_rule_evaluator.py"
+      ],
+      "commits": [
+        "af6a38ee1e37829f0f4281833df10719b3c60994"
+      ],
+      "verdict": "matched",
+      "deviation": null
+    },
+    "CONERT-PYHTON:CON-001": {
+      "observedPaths": [
+        ".sflow-state/artifacts/evidence/conert-pyhton-con-001.txt"
+      ],
+      "testResults": [],
+      "commits": [
+        "af6a38ee1e37829f0f4281833df10719b3c60994"
+      ],
+      "verdict": "matched",
+      "deviation": null
+    },
+    "CONERT-PYHTON:IFC-001": {
+      "observedPaths": [
+        "app/main.py"
+      ],
+      "testResults": [
+        "tests/test_api.py"
+      ],
+      "commits": [
+        "af6a38ee1e37829f0f4281833df10719b3c60994"
+      ],
+      "verdict": "matched",
+      "deviation": null
+    },
+    "CONERT-PYHTON:REQ-001": {
+      "observedPaths": [
+        "ruleengine/evaluator.py",
+        "ruleengine/models.py",
+        "ruleengine/repository.py",
+        "ruleengine/service.py"
+      ],
+      "testResults": [
+        "tests/test_api.py",
+        "tests/test_rule_evaluator.py"
+      ],
+      "commits": [
+        "af6a38ee1e37829f0f4281833df10719b3c60994"
+      ],
+      "verdict": "matched",
+      "deviation": null
+    },
+    "CONERT-PYHTON:REQ-002": {
+      "observedPaths": [
+        "app/main.py",
+        "ruleengine/models.py",
+        "ruleengine/service.py"
+      ],
+      "testResults": [
+        "tests/test_api.py",
+        "tests/test_rule_evaluator.py"
+      ],
+      "commits": [
+        "af6a38ee1e37829f0f4281833df10719b3c60994"
+      ],
+      "verdict": "matched",
+      "deviation": null
+    },
+    "CONERT-PYHTON:REQ-003": {
+      "observedPaths": [
+        "ruleengine/evaluator.py",
+        "ruleengine/models.py"
+      ],
+      "testResults": [
+        "tests/test_rule_evaluator.py"
+      ],
+      "commits": [
+        "af6a38ee1e37829f0f4281833df10719b3c60994"
+      ],
+      "verdict": "matched",
+      "deviation": null
+    },
+    "CONERT-PYHTON:REQ-004": {
+      "observedPaths": [
+        "app/main.py",
+        "ruleengine/evaluator.py",
+        "ruleengine/service.py"
+      ],
+      "testResults": [
+        "tests/test_api.py",
+        "tests/test_rule_evaluator.py"
+      ],
+      "commits": [
+        "af6a38ee1e37829f0f4281833df10719b3c60994"
+      ],
+      "verdict": "matched",
+      "deviation": null
+    }
+  },
+  "workId": "conert-pyhton",
+  "phase": "implementation",
+  "generation": 1,
+  "source": {
+    "path": "context/code-delivery/implementation-gen1.json",
+    "sha256": "4c6737d1e4ce691368f159f82c370948548947937f982af6f565367c6cc7478d",
+    "changeSetDigest": "sha256:bdcaa2fac53bc4a2c2ca0bc44d4b556e807685170d28976239363dbfc9b1b47e"
+  }
+}

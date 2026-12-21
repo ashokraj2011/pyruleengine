@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "kind": "work-reconciliation",
+  "workId": "conert-pyhton",
+  "workType": "spec-driven-standard",
+  "intervalId": "INT-implementation-G1-001",
+  "phaseId": "implementation",
+  "generation": 1,
+  "baselineSha256": "c9fabf4a6b45e00ad9a549a6e4358a4bde7d8cff4c292ee9b19372d983519a6f",
+  "baseline": {
+    "path": "context/work-intervals/implementation-gen1-baseline.json",
+    "sha256": "c9fabf4a6b45e00ad9a549a6e4358a4bde7d8cff4c292ee9b19372d983519a6f",
+    "verified": true,
+    "sourceBaseCommit": "66eb7151a21ab24209e8bc4fa4802cfd8ffd1e4c"
+  },
+  "sourceBaseCommit": "66eb7151a21ab24209e8bc4fa4802cfd8ffd1e4c",
+  "target": {
+    "branch": "conert-pyhton",
+    "head": "2959ed0e038522fb6b43f2da5f1574f0a9b8e3f4",
+    "includesWorktree": false,
+    "cleanApplicationTree": true,
+    "uncommittedApplicationPaths": []
+  },
+  "findings": [
+    {
+      "path": "app/__init__.py",
+      "status": "present",
+      "sha256": "45390889d8a4a81a685fa8f8fb38422e5f6ff8840d7df1405f088ab5347ae8e2",
+      "bytes": 35,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "app/main.py",
+      "status": "present",
+      "sha256": "a0748717933e635b919144c0f30fd5063a319c2a833b0d1e5305ed981fbfd4ab",
+      "bytes": 4008,
+      "verdict": "planned",
+      "clauseIds": [
+        "CONERT-PYHTON:AC-002",
+        "CONERT-PYHTON:BEH-001",
+        "CONERT-PYHTON:IFC-001",
+        "CONERT-PYHTON:REQ-002",
+        "CONERT-PYHTON:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "pytest.ini",
+      "status": "present",
+      "sha256": "efcce6f55356a0fdaf6f9631b9d9a9a92fd1caba8ddce5809b8a77bb998cc3ba",
+      "bytes": 40,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "ruleengine/__init__.py",
+      "status": "present",
+      "sha256": "a817dad52d94808453ea7719b64515be93f16c78f4c153df54a932150731abe8",
+      "bytes": 35,
+      "verdict": "unplanned",
+      "clauseIds": [],
+      "protected": false
+    },
+    {
+      "path": "ruleengine/evaluator.py",
+      "status": "present",
+      "sha256": "449750be722cb2e2bf16f7fe82ace1ac887d21c2d82bfacff310fb1c496e8d9c",
+      "bytes": 16956,
+      "verdict": "planned",
+      "clauseIds": [
+        "CONERT-PYHTON:AC-001",
+        "CONERT-PYHTON:AC-002",
+        "CONERT-PYHTON:BEH-001",
+        "CONERT-PYHTON:REQ-001",
+        "CONERT-PYHTON:REQ-003",
+        "CONERT-PYHTON:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "ruleengine/models.py",
+      "status": "present",
+      "sha256": "b496fb952f8d753cae0e199a1051ff065fc81f95049129bfbf971ab5919663df",
+      "bytes": 2001,
+      "verdict": "planned",
+      "clauseIds": [
+        "CONERT-PYHTON:REQ-001",
+        "CONERT-PYHTON:REQ-002",
+        "CONERT-PYHTON:REQ-003"
+      ],
+      "protected": false
+    },
+    {
+      "path": "ruleengine/repository.py",
+      "status": "present",
+      "sha256": "41a49266c50273fd07f354e881c28dcda2fad674a5d7a0be7d5ace228f7299b4",
+      "bytes": 778,
+      "verdict": "planned",
+      "clauseIds": [
+        "CONERT-PYHTON:REQ-001"
+      ],
+      "protected": false
+    },
+    {
+      "path": "ruleengine/service.py",
+      "status": "present",
+      "sha256": "f1553300ea3ab15119004523c5c3599f023c5b11e21995ec06ab571c1ec10a52",
+      "bytes": 3139,
+      "verdict": "planned",
+      "clauseIds": [
+        "CONERT-PYHTON:AC-001",
+        "CONERT-PYHTON:AC-002",
+        "CONERT-PYHTON:BEH-001",
+        "CONERT-PYHTON:REQ-001",
+        "CONERT-PYHTON:REQ-002",
+        "CONERT-PYHTON:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "tests/test_api.py",
+      "status": "present",
+      "sha256": "08590af50942bf79dfc3f7e94d5431e1f2252b7e42619bf1b4ad7a476a6c4839",
+      "bytes": 1859,
+      "verdict": "planned",
+      "clauseIds": [
+        "CONERT-PYHTON:AC-001",
+        "CONERT-PYHTON:AC-002",
+        "CONERT-PYHTON:BEH-001",
+        "CONERT-PYHTON:IFC-001",
+        "CONERT-PYHTON:REQ-001",
+        "CONERT-PYHTON:REQ-002",
+        "CONERT-PYHTON:REQ-004"
+      ],
+      "protected": false
+    },
+    {
+      "path": "tests/test_rule_evaluator.py",
+      "status": "present",
+      "sha256": "f90ac4ea2efc4eca27f163a7be294a4c6ba5dd885dfe36b369e0cc4888a9a89e",
+      "bytes": 2560,
+      "verdict": "planned",
+      "clauseIds": [
+        "CONERT-PYHTON:AC-001",
+        "CONERT-PYHTON:AC-002",
+        "CONERT-PYHTON:BEH-001",
+        "CONERT-PYHTON:REQ-001",
+        "CONERT-PYHTON:REQ-002",
+        "CONERT-PYHTON:REQ-003",
+        "CONERT-PYHTON:REQ-004"
+      ],
+      "protected": false
+    }
+  ],
+  "summary": {
+    "changedPaths": 10,
+    "planned": 7,
+    "unplanned": 3,
+    "protected": 0
+  },
+  "decision": {
+    "status": "review",
+    "summaryStatus": "attention",
+    "eligibleForSubmission": true,
+    "reasons": [],
+    "escalationTarget": null
+  },
+  "reconciliationSha256": "3cdf44e5711d0fa7f2cf614943397772bd1ffaf56bff745d2cd9dff1c04ef501",
+  "reconciledAt": "2026-12-21T03:22:03.062Z",
+  "final": true,
+  "recordedAt": "2026-12-21T03:22:03.063Z",
+  "path": "context/work-intervals/reconciliations/3cdf44e5711d0fa7f2cf614943397772bd1ffaf56bff745d2cd9dff1c04ef501.json"
+}
