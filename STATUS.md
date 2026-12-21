@@ -6,17 +6,19 @@
 - Capability map: `a552850007ea4ca8dbbcf0cb430c48db429992437535445a4098d16ac8bc28e1`
 - Read-only references: **java-rule** `main@b5510979b346`
 - Overall status: **in_progress**
-- Current phase: **implementation**
+- Current phase: **release**
 
 | # | Phase | Agent | Status | Generation | Approvals | Tokens |
 |---:|---|---|---|---:|---:|---:|
 | 1 | Specification (`specification`) | product-owner | **approved** | 1 | 0 | unavailable |
 | 2 | Planning (`planning`) | architect | **approved** | 1 | 0 | unavailable |
-| 3 | Build & review (`implementation`) | developer | **awaiting_approval** | 1 | 0 | unavailable |
-| 4 | Release (`release`) | qa | **not_started** | 0 | 0 | unavailable |
+| 3 | Build & review (`implementation`) | developer | **approved** | 1 | 0 | unavailable |
+| 4 | Release (`release`) | qa | **in_progress** | 0 | 0 | unavailable |
 
 ## Recent history
 
+- 2026-12-21T03:22:08.808Z — **phase-approved-automatically** (implementation) by sflow-approved-automatically: approved by SFlow (hands-free): Review this change against the approved behavior. Use a data parser for supplied values; Review this change against the approved behavior. Use a data parser for supplied values; Independent review reported 6 finding(s). Inspect the review before continuing; no independent review: flag & continue; its other checks passed; Property checks failed for CONERT-PYHTON:AC-002, CONERT-PYHTON:REQ-004; approved: 0/2 planned properties verified. Not proven: P1 (no test SFlow counts as a property test covers it (no asserting test is tagged to its requirement); SFlow counts tests using a property-testing library and seeded loops passing 20 or more inputs to the function); P3 (its property test 'test_comparator_property_200_runs' ran and failed SFlow's check: it passes whatever the code does (Cannot fail — Property test passed against all 3 challenge(s) (planted bugs and/or pre-Story code) without failing)); Bug stress test ran in part: it did not finish every planted bug; Independent check not run: The independent check did not run: the approved Specification has no rule SFlow can compute (its approval records it); Edge cases and assertions ran in part: 79 changed edge cases have no matching test (error-path in validation_exception_handler at app/main.py:24; error-path in not_found_exception_handler at app/main.py:29; error-path in evaluate at app/main.py:36; and 76 more); advanced to release
+- 2026-12-21T03:22:08.808Z — **work_interval_closed** (implementation) by sflow-approved-automatically: interval INT-implementation-G1-001 closed after phase approval
 - 2026-12-21T03:22:03.063Z — **phase_submitted** (implementation) by ashokraj2011 · agent developer: 12 artifacts
 - 2026-12-21T03:22:03.063Z — **work_interval_reconciled** (implementation) by system: review; 10 changed path(s)
 - 2026-12-21T03:21:55.485Z — **phase_generated** (implementation) by ashokraj2011 · agent developer: generation 1
@@ -30,5 +32,3 @@
 - 2026-12-20T22:23:34.681Z — **work_interval_started** (implementation) by system: baseline c9fabf4a6b45 at 66eb7151a21a
 - 2026-12-20T22:23:34.607Z — **phase-approved-automatically** (planning) by sflow-approved-automatically: approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; Independent check not run: Planning published under warn without the input it needs (The sflow-holdout block cannot run: "pythonImport" must import RuleEvaluator, as `from module import RuleEvaluator`); advanced to implementation
 - 2026-12-20T22:23:30.705Z — **phase_submitted** (planning) by ashokraj2011 · agent architect: 1 artifacts
-- 2026-12-20T22:23:25.392Z — **phase_generated** (planning) by ashokraj2011 · agent architect: generation 1
-- 2026-12-20T22:20:17.828Z — **phase-approved-automatically** (specification) by sflow-approved-automatically: approved by SFlow (hands-free): no reviewer reviews this step (hands-free); its checks passed; nothing was open for it; advanced to planning
