@@ -1,0 +1,28 @@
+{
+  "artifact": {
+    "generation": 1,
+    "mediaType": "text/markdown",
+    "outputId": "document",
+    "path": ".sflow-state/artifacts/specification/spec.md",
+    "phaseId": "specification"
+  },
+  "createdAt": "2026-12-21T13:39:43.642Z",
+  "kind": "governed-reference",
+  "repository": {
+    "id": ".w-5d92e3976c139fbebb28f1bc",
+    "origin": "https://github.com/ashokraj2011/pyruleengine.git"
+  },
+  "revision": {
+    "bytes": 9929,
+    "commitSha": "cad394ce2ea981c9d49ea9bfadcdde19934447f4",
+    "sha256": "5d4e3b67d29c5a5daead9b6405a1155d537055a0901e6bce4baa50571b9c9aaa"
+  },
+  "schemaVersion": 1,
+  "subject": {
+    "branch": "x-man",
+    "id": "x-man",
+    "kind": "story",
+    "subjectRevision": 1
+  },
+  "visibility": "model"
+}
