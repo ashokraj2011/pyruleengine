@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "kind": "return-locator",
+  "workId": "migration",
+  "capabilityId": "pythonr-ruleegine",
+  "originRepositoryId": "pyruleengine",
+  "repositories": [
+    {
+      "id": "pyruleengine",
+      "remote": "origin",
+      "required": true,
+      "url": "https://github.com/ashokraj2011/pyruleengine.git",
+      "fingerprint": "075cf5dcc00458f98d5b9c53d5e2a895ae182993206c8dca093e35fc7ea13534",
+      "portability": "portable"
+    }
+  ],
+  "lifecycleRef": "refs/heads/migration",
+  "workBranchRef": "refs/heads/migration",
+  "configuration": {
+    "sha256": "031d5cf54d1f7265d87ef5f05216a397c6b61abd5647c6a631d3bc584ec3bfda",
+    "branch": "sflow/config",
+    "commit": "8049a08138ea5c3a40ef9bc0d804f4201d1f7ca5"
+  },
+  "cloneStrategy": "existing-or-clone",
+  "integritySha256": "9feee67d2f13a2f0177c7f6c87824531d914959eee45b7a8948b617d3fa81766"
+}

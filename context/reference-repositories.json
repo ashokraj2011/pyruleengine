@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "kind": "story-reference-repository-set",
+  "workId": "migration",
+  "repositories": [
+    {
+      "schemaVersion": 1,
+      "id": "java-rule",
+      "repository": "https://github.com/ashokraj2011/springRuleEngine.git",
+      "repositorySha256": "sha256:77367659def0a5bab72b0bc9dd957cb3247477661cdf501b0ed45a302ecae2dd",
+      "requestedBranch": "main",
+      "commit": "b5510979b346186da936990613781eb71f1ac0dc",
+      "tree": "b698968cc548c9a9d368d952757042839b295768",
+      "required": true,
+      "localPath": ".singularity-flow/reference-repositories/migration/java-rule",
+      "pinnedAt": "2026-12-21T12:21:31.121Z"
+    }
+  ],
+  "setSha256": "sha256:c4e2002ff1d32e7181652a04a83fe9b33c9e57f0fd5f3ed62aea9389f2952c7a"
+}
