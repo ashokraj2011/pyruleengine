@@ -743,6 +743,156 @@
           },
           "status": "awaiting_review"
         }
+      },
+      {
+        "packetSha256": "f8498f627ba5ed4342f5d7b940c9692ed128251fa0936019ff7a9eb9779bb651",
+        "phase": "release",
+        "generation": 1,
+        "branch": "conert-pyhton",
+        "sourceTreeSha256": "sha256:587877811a23f40c4227f8b915fa4df374de2b241a08b8c8a14d76614aba81f4",
+        "path": "submissions/release/f8498f627ba5ed4342f5d7b940c9692ed128251fa0936019ff7a9eb9779bb651.json",
+        "submittedAt": "2026-12-21T03:22:26.347Z",
+        "projection": {
+          "schemaVersion": 3,
+          "workId": "conert-pyhton",
+          "epicId": null,
+          "planId": null,
+          "jiraIssueId": "conert-pyhton",
+          "initialJiraKey": null,
+          "currentJiraKey": null,
+          "canonicalBranch": "conert-pyhton",
+          "submittedBranch": "conert-pyhton",
+          "submissionCommit": "0c4938491e723d3ee6063a58c978003701580b39",
+          "sourceCommit": "0c4938491e723d3ee6063a58c978003701580b39",
+          "sourceTreeSha256": "sha256:587877811a23f40c4227f8b915fa4df374de2b241a08b8c8a14d76614aba81f4",
+          "codeTreeSha256": "sha256:587877811a23f40c4227f8b915fa4df374de2b241a08b8c8a14d76614aba81f4",
+          "phase": "release",
+          "generation": 1,
+          "authorship": {
+            "schemaVersion": 1,
+            "producer": "deterministic",
+            "channel": "kernel-generator",
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "governedAgentContext": null,
+            "kernelModel": {
+              "invoked": false,
+              "status": "exact",
+              "invocationIds": []
+            },
+            "externalAiUse": {
+              "value": "unknown",
+              "status": "unavailable"
+            },
+            "changeOrigins": [
+              "code-generator"
+            ],
+            "source": {
+              "kind": "in-place",
+              "filename": "conformance.md",
+              "mediaType": "text/markdown",
+              "sha256": "0153712fc8c31908b8e21de6dcd98f59b761521157390016199e06d76d4be683",
+              "bytes": 2467
+            },
+            "generation": 1,
+            "publishedAt": "2026-12-21T03:22:18.745Z"
+          },
+          "artifacts": [
+            {
+              "path": ".sflow-state/artifacts/release/conformance.md",
+              "kind": "document",
+              "sha256": "e060d73101b0f8054156628d7c8cde672215119cd8c9c3c49e821ec1dad67c48",
+              "size": 19679,
+              "reference": {
+                "handle": "sfref:v1:story:conert-pyhton:0ef7e085e4f801e2d2674a47b72c24c8a8ff8c077d9eaa347001228d43a45e13",
+                "recordHash": "0ef7e085e4f801e2d2674a47b72c24c8a8ff8c077d9eaa347001228d43a45e13"
+              }
+            },
+            {
+              "path": ".sflow-state/artifacts/release/verification/evidence-index.md",
+              "kind": "document",
+              "sha256": "0827ebdd75a49292c0f4fce307d98944db5cf93cdf5cc874c48495a015194dab",
+              "size": 2285,
+              "reference": {
+                "handle": "sfref:v1:story:conert-pyhton:60b8ecd08022b8e2bdb1c2bb664519ba29db6092f56963ac2a066e79879e74cd",
+                "recordHash": "60b8ecd08022b8e2bdb1c2bb664519ba29db6092f56963ac2a066e79879e74cd"
+              }
+            }
+          ],
+          "references": [
+            {
+              "handle": "sfref:v1:story:conert-pyhton:0ef7e085e4f801e2d2674a47b72c24c8a8ff8c077d9eaa347001228d43a45e13",
+              "recordHash": "0ef7e085e4f801e2d2674a47b72c24c8a8ff8c077d9eaa347001228d43a45e13",
+              "purpose": "review-evidence",
+              "required": true
+            },
+            {
+              "handle": "sfref:v1:story:conert-pyhton:60b8ecd08022b8e2bdb1c2bb664519ba29db6092f56963ac2a066e79879e74cd",
+              "recordHash": "60b8ecd08022b8e2bdb1c2bb664519ba29db6092f56963ac2a066e79879e74cd",
+              "purpose": "review-evidence",
+              "required": true
+            }
+          ],
+          "agentBriefs": [],
+          "checks": [],
+          "usage": [],
+          "approvals": [],
+          "visualAssurance": null,
+          "submissionEvidence": {
+            "architectureIntent": null,
+            "architectureDecision": null,
+            "testExecutions": [],
+            "claimMaps": [],
+            "checksSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "artifactSetSha256": "e8d2d226922a7e46a7a32b9eab65876e721fcce14a218a64f89b2e7a7043d36f"
+          },
+          "witnessReview": {
+            "enrollment": {
+              "schemaVersion": 1,
+              "mode": "disabled",
+              "witnessedClauses": {
+                "enabled": false,
+                "profiles": []
+              },
+              "testcaseExact": {
+                "mode": "disabled",
+                "profile": null,
+                "requiredAssurance": "unavailable",
+                "policySha256": "sha256:12b50a34a1f03338377ecd76f44b20cbee83e7b91a0b07392ef08e3d8fd60800"
+              },
+              "claimMapContractVersion": 2,
+              "cab": null,
+              "sgos": null,
+              "rollout": {
+                "id": "wel-v0.2-observe",
+                "version": 1,
+                "enrollment": "new-story-only"
+              },
+              "configurationAuthority": {
+                "repository": "https://github.com/ashokraj2011/pyruleengine.git",
+                "branch": "sflow/config",
+                "commit": "9f163c069ba0cdb50044833741578349a1b54551",
+                "projectionSha256": "6db6e38fcfec516aa18d089f15176ecf00027b5bb8ade24a6fc3a353e5b26123"
+              }
+            },
+            "enrollmentClassification": "enrolled",
+            "enrollmentReason": null,
+            "clauseMappings": [],
+            "testcaseObservations": []
+          },
+          "submittedAt": "2026-12-21T03:22:26.347Z",
+          "submittedBy": {
+            "name": "Ashok Raj",
+            "email": "88361104+ashokraj2011@users.noreply.github.com",
+            "login": "ashokraj2011",
+            "githubLookup": "resolved"
+          },
+          "status": "awaiting_review"
+        }
       }
     ]
   },
@@ -9743,7 +9893,7 @@
       "label": "Release",
       "order": 3,
       "defaultAgent": "qa",
-      "status": "in_progress",
+      "status": "awaiting_approval",
       "requiredArtifact": {
         "kind": "conformance-report",
         "path": "artifacts/release/conformance.md",
@@ -9839,7 +9989,7 @@
       },
       "qualityCommands": [],
       "startedAt": "2026-12-21T03:22:08.808Z",
-      "submittedAt": null,
+      "submittedAt": "2026-12-21T03:22:26.347Z",
       "approvedAt": null,
       "approvedBy": null,
       "rejectedAt": null,
@@ -9927,7 +10077,7 @@
           "size": 19679,
           "sha256": "e060d73101b0f8054156628d7c8cde672215119cd8c9c3c49e821ec1dad67c48",
           "registeredAt": "2026-12-21T03:22:15.489Z",
-          "updatedAt": "2026-12-21T03:22:18.796Z"
+          "updatedAt": "2026-12-21T03:22:26.348Z"
         },
         {
           "path": ".sflow-state/artifacts/release/verification/evidence-index.md",
@@ -10017,7 +10167,10 @@
           "path": "context/dependencies/release-gen1.json",
           "recordSha256": "sha256:bbe73693cc823991874c5a04220d6514af0943b9a43a39771b36d6913c3670ff"
         }
-      ]
+      ],
+      "generationCommit": "0c4938491e723d3ee6063a58c978003701580b39",
+      "publicationCommit": "0c4938491e723d3ee6063a58c978003701580b39",
+      "validationVerdict": "not-required"
     }
   },
   "usage": {
@@ -10301,6 +10454,14 @@
       "event": "phase_generated",
       "phase": "release",
       "detail": "generation 1"
+    },
+    {
+      "at": "2026-12-21T03:22:26.347Z",
+      "actor": "ashokraj2011",
+      "agent": "qa",
+      "event": "phase_submitted",
+      "phase": "release",
+      "detail": "2 artifacts"
     }
   ],
   "measurement": {
@@ -12546,6 +12707,138 @@
           }
         },
         "createdAt": "2026-12-21T03:22:15.558Z"
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "event": {
+        "schemaVersion": 1,
+        "eventId": "59f442ee-bf25-40fe-acf8-f0aae37bc3eb",
+        "type": "approval-requested",
+        "subject": {
+          "kind": "story",
+          "id": "conert-pyhton",
+          "branch": "conert-pyhton"
+        },
+        "phaseId": "release",
+        "generation": 1,
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "login": "ashokraj2011",
+          "githubLookup": "resolved"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "decision": null,
+          "reviewPacketSha256": null
+        },
+        "sourceCommit": null,
+        "idempotencyKey": null,
+        "idempotencyHash": null,
+        "createdAt": "2026-12-21T03:22:23.457Z"
+      },
+      "ledgerIntent": {
+        "schemaVersion": 1,
+        "eventId": "59f442ee-bf25-40fe-acf8-f0aae37bc3eb",
+        "eventType": "approval-requested",
+        "capabilityId": "pythonr-ruleegine",
+        "subject": {
+          "aliases": [
+            "conert-pyhton"
+          ],
+          "branch": "conert-pyhton",
+          "canonicalBranch": "conert-pyhton",
+          "createdAt": "2026-12-20T22:15:03.975Z",
+          "createdBy": "Ashok Raj",
+          "currentPhase": "release",
+          "generation": 1,
+          "phase": "release",
+          "progress": {
+            "schemaVersion": 1,
+            "available": true,
+            "approved": 3,
+            "total": 4,
+            "statusCounts": {
+              "not_started": 0,
+              "in_progress": 0,
+              "awaiting_approval": 1,
+              "approved": 3,
+              "cancelled": 0
+            },
+            "current": {
+              "id": "release",
+              "status": "awaiting_approval",
+              "generation": 1
+            },
+            "reason": null
+          },
+          "status": "in_progress",
+          "title": "convert tp puthon",
+          "updatedAt": "2026-12-21T03:22:26.347Z",
+          "workId": "conert-pyhton",
+          "workType": "spec-driven-standard"
+        },
+        "actor": {
+          "name": "Ashok Raj",
+          "email": "88361104+ashokraj2011@users.noreply.github.com",
+          "githubLogin": "ashokraj2011",
+          "identityAssurance": "configured-local"
+        },
+        "agent": null,
+        "authorityGroup": null,
+        "payload": {
+          "capabilityMapSha256": "a552850007ea4ca8dbbcf0cb430c48db429992437535445a4098d16ac8bc28e1",
+          "capabilityPolicy": {
+            "protectedPaths": [],
+            "qualityCommands": [],
+            "requiredAuthorityGroups": [],
+            "requiredChecks": [],
+            "requiredWorldModelViews": []
+          },
+          "configPath": "singularity/workflow.yml",
+          "configSha256": "7d5e9f202128ae31f2c33702a860d87d81a17b0649dfe8db7fdb0d54fcc43222",
+          "lifecycleEventId": "59f442ee-bf25-40fe-acf8-f0aae37bc3eb",
+          "lifecyclePayload": {
+            "decision": null,
+            "reviewPacketSha256": null
+          },
+          "templateSha256": "8f7c0be1d576e781de1724a50bc906ad8f511807e665328e753bf40fd4e881a6",
+          "lifecycleEvent": {
+            "schemaVersion": 1,
+            "eventId": "59f442ee-bf25-40fe-acf8-f0aae37bc3eb",
+            "type": "approval-requested",
+            "subject": {
+              "kind": "story",
+              "id": "conert-pyhton",
+              "branch": "conert-pyhton"
+            },
+            "phaseId": "release",
+            "generation": 1,
+            "actor": {
+              "name": "Ashok Raj",
+              "email": "88361104+ashokraj2011@users.noreply.github.com",
+              "login": "ashokraj2011",
+              "githubLookup": "resolved"
+            },
+            "agent": null,
+            "authorityGroup": null,
+            "payload": {
+              "decision": null,
+              "reviewPacketSha256": null
+            },
+            "sourceCommit": null,
+            "idempotencyKey": null,
+            "idempotencyHash": null,
+            "createdAt": "2026-12-21T03:22:23.457Z"
+          },
+          "storyState": {
+            "ref": "refs/heads/sflow/state/conert-pyhton",
+            "parent": "0c4938491e723d3ee6063a58c978003701580b39"
+          }
+        },
+        "createdAt": "2026-12-21T03:22:23.458Z"
       }
     }
   ],

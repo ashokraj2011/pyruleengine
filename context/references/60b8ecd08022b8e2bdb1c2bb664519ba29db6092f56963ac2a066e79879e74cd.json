@@ -1,0 +1,28 @@
+{
+  "artifact": {
+    "generation": 1,
+    "mediaType": "text/markdown",
+    "outputId": "document",
+    "path": ".sflow-state/artifacts/release/verification/evidence-index.md",
+    "phaseId": "release"
+  },
+  "createdAt": "2026-12-21T03:22:26.460Z",
+  "kind": "governed-reference",
+  "repository": {
+    "id": ".w-ed137ceec8fad61a0f30826a",
+    "origin": "https://github.com/ashokraj2011/pyruleengine.git"
+  },
+  "revision": {
+    "bytes": 2285,
+    "commitSha": "0c4938491e723d3ee6063a58c978003701580b39",
+    "sha256": "0827ebdd75a49292c0f4fce307d98944db5cf93cdf5cc874c48495a015194dab"
+  },
+  "schemaVersion": 1,
+  "subject": {
+    "branch": "conert-pyhton",
+    "id": "conert-pyhton",
+    "kind": "story",
+    "subjectRevision": 1
+  },
+  "visibility": "model"
+}

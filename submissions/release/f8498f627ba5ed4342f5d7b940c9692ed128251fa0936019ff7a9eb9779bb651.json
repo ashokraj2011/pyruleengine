@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 3,
+  "workId": "conert-pyhton",
+  "epicId": null,
+  "planId": null,
+  "jiraIssueId": "conert-pyhton",
+  "initialJiraKey": null,
+  "currentJiraKey": null,
+  "canonicalBranch": "conert-pyhton",
+  "submittedBranch": "conert-pyhton",
+  "submissionCommit": "0c4938491e723d3ee6063a58c978003701580b39",
+  "sourceCommit": "0c4938491e723d3ee6063a58c978003701580b39",
+  "sourceTreeSha256": "sha256:587877811a23f40c4227f8b915fa4df374de2b241a08b8c8a14d76614aba81f4",
+  "codeTreeSha256": "sha256:587877811a23f40c4227f8b915fa4df374de2b241a08b8c8a14d76614aba81f4",
+  "phase": "release",
+  "generation": 1,
+  "authorship": {
+    "schemaVersion": 1,
+    "producer": "deterministic",
+    "channel": "kernel-generator",
+    "actor": {
+      "name": "Ashok Raj",
+      "email": "88361104+ashokraj2011@users.noreply.github.com",
+      "login": "ashokraj2011",
+      "githubLookup": "resolved"
+    },
+    "governedAgentContext": null,
+    "kernelModel": {
+      "invoked": false,
+      "status": "exact",
+      "invocationIds": []
+    },
+    "externalAiUse": {
+      "value": "unknown",
+      "status": "unavailable"
+    },
+    "changeOrigins": [
+      "code-generator"
+    ],
+    "source": {
+      "kind": "in-place",
+      "filename": "conformance.md",
+      "mediaType": "text/markdown",
+      "sha256": "0153712fc8c31908b8e21de6dcd98f59b761521157390016199e06d76d4be683",
+      "bytes": 2467
+    },
+    "generation": 1,
+    "publishedAt": "2026-12-21T03:22:18.745Z"
+  },
+  "artifacts": [
+    {
+      "path": ".sflow-state/artifacts/release/conformance.md",
+      "kind": "document",
+      "sha256": "e060d73101b0f8054156628d7c8cde672215119cd8c9c3c49e821ec1dad67c48",
+      "size": 19679,
+      "reference": {
+        "handle": "sfref:v1:story:conert-pyhton:0ef7e085e4f801e2d2674a47b72c24c8a8ff8c077d9eaa347001228d43a45e13",
+        "recordHash": "0ef7e085e4f801e2d2674a47b72c24c8a8ff8c077d9eaa347001228d43a45e13"
+      }
+    },
+    {
+      "path": ".sflow-state/artifacts/release/verification/evidence-index.md",
+      "kind": "document",
+      "sha256": "0827ebdd75a49292c0f4fce307d98944db5cf93cdf5cc874c48495a015194dab",
+      "size": 2285,
+      "reference": {
+        "handle": "sfref:v1:story:conert-pyhton:60b8ecd08022b8e2bdb1c2bb664519ba29db6092f56963ac2a066e79879e74cd",
+        "recordHash": "60b8ecd08022b8e2bdb1c2bb664519ba29db6092f56963ac2a066e79879e74cd"
+      }
+    }
+  ],
+  "references": [
+    {
+      "handle": "sfref:v1:story:conert-pyhton:0ef7e085e4f801e2d2674a47b72c24c8a8ff8c077d9eaa347001228d43a45e13",
+      "recordHash": "0ef7e085e4f801e2d2674a47b72c24c8a8ff8c077d9eaa347001228d43a45e13",
+      "purpose": "review-evidence",
+      "required": true
+    },
+    {
+      "handle": "sfref:v1:story:conert-pyhton:60b8ecd08022b8e2bdb1c2bb664519ba29db6092f56963ac2a066e79879e74cd",
+      "recordHash": "60b8ecd08022b8e2bdb1c2bb664519ba29db6092f56963ac2a066e79879e74cd",
+      "purpose": "review-evidence",
+      "required": true
+    }
+  ],
+  "agentBriefs": [],
+  "checks": [],
+  "usage": [],
+  "approvals": [],
+  "visualAssurance": null,
+  "submissionEvidence": {
+    "architectureIntent": null,
+    "architectureDecision": null,
+    "testExecutions": [],
+    "claimMaps": [],
+    "checksSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "artifactSetSha256": "e8d2d226922a7e46a7a32b9eab65876e721fcce14a218a64f89b2e7a7043d36f"
+  },
+  "witnessReview": {
+    "enrollment": {
+      "schemaVersion": 1,
+      "mode": "disabled",
+      "witnessedClauses": {
+        "enabled": false,
+        "profiles": []
+      },
+      "testcaseExact": {
+        "mode": "disabled",
+        "profile": null,
+        "requiredAssurance": "unavailable",
+        "policySha256": "sha256:12b50a34a1f03338377ecd76f44b20cbee83e7b91a0b07392ef08e3d8fd60800"
+      },
+      "claimMapContractVersion": 2,
+      "cab": null,
+      "sgos": null,
+      "rollout": {
+        "id": "wel-v0.2-observe",
+        "version": 1,
+        "enrollment": "new-story-only"
+      },
+      "configurationAuthority": {
+        "repository": "https://github.com/ashokraj2011/pyruleengine.git",
+        "branch": "sflow/config",
+        "commit": "9f163c069ba0cdb50044833741578349a1b54551",
+        "projectionSha256": "6db6e38fcfec516aa18d089f15176ecf00027b5bb8ade24a6fc3a353e5b26123"
+      }
+    },
+    "enrollmentClassification": "enrolled",
+    "enrollmentReason": null,
+    "clauseMappings": [],
+    "testcaseObservations": []
+  },
+  "submittedAt": "2026-12-21T03:22:26.347Z",
+  "submittedBy": {
+    "name": "Ashok Raj",
+    "email": "88361104+ashokraj2011@users.noreply.github.com",
+    "login": "ashokraj2011",
+    "githubLookup": "resolved"
+  },
+  "status": "awaiting_review",
+  "packetSha256": "f8498f627ba5ed4342f5d7b940c9692ed128251fa0936019ff7a9eb9779bb651"
+}
